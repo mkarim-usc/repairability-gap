@@ -1,0 +1,17 @@
+{
+  "db_path": "/Users/mohammedkarim/Documents/PHD/Research/LLMSELECTOR/cache/db_simpleqa.sqlite",
+  "orig_repo_root": "/Users/mohammedkarim/Documents/PHD/Research/LLMSELECTOR",
+  "n_full": 4326,
+  "n_calib": 2163,
+  "n_test": 2163,
+  "seed": 2024,
+  "test_size": 0.5,
+  "query_col": "query",
+  "answer_col": "true_answer",
+  "id_col": "ID",
+  "files": {
+    "full": "experiments/datasets/llmselector_simpleqa/simpleqa_llmselector_full.jsonl",
+    "calib": "experiments/datasets/llmselector_simpleqa/simpleqa_llmselector_calib.jsonl",
+    "test": "experiments/datasets/llmselector_simpleqa/simpleqa_llmselector_test.jsonl"
+  }
+}

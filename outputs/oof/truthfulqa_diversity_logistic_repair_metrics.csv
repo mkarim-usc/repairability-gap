@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+truthfulqa,repair,logistic,diversity,684,107,0.1564327485380117,0.5341761285411166,0.47211276794335777,0.600182346693403,0.18624272017012702,0.145598795873471,0.2436542736380079,disagreement_flag|n_unique_answers|n_total_candidates

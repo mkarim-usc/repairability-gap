@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+fever,repair,logistic,all_no_answer_length,3000,646,0.21533333333333332,0.557582969242788,0.5314021853933357,0.5827477670957905,0.2781729510912411,0.25072364721656865,0.3094645250278657,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw|u_sc|u_judge|u_logprob|u_content|u_length|cost_tokens|latency_ms

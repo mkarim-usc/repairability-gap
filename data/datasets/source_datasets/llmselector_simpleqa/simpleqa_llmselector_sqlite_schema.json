@@ -1,0 +1,17 @@
+{
+  "unnamed": {
+    "columns": [
+      {
+        "cid": 0,
+        "name": "key",
+        "type": "TEXT"
+      },
+      {
+        "cid": 1,
+        "name": "value",
+        "type": "BLOB"
+      }
+    ],
+    "n_rows": 569180
+  }
+}

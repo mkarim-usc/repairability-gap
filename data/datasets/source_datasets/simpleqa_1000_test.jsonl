@@ -1,0 +1,500 @@
+{"id": "ex920", "task": "simpleqa", "query": "What position did the song \"Rockabye,\" featuring Anne-Marie, receive in the 2017 year-end US Billboard Hot 100 charts?", "answer_gold": "44"}
+{"id": "ex142", "task": "simpleqa", "query": "What position was John Gilbert Layton appointed to in Quebec from 1969 until 1970?", "answer_gold": "Quebec Youth Parliament prime minister"}
+{"id": "ex275", "task": "simpleqa", "query": "What day, month, and year did the Türksat 1A satellite explode before orbiting?", "answer_gold": "24 January 1994"}
+{"id": "ex138", "task": "simpleqa", "query": "In what year was the Melvin Mooney Distinguished Technology Award established?", "answer_gold": "1983"}
+{"id": "ex302", "task": "simpleqa", "query": "How many faces did the Astrarium of Giovanni Dondi dell'Orologio have?", "answer_gold": "7 faces"}
+{"id": "ex779", "task": "simpleqa", "query": "As of 2022, in which years did the Pakistani team not participate in the FIH World Cup?", "answer_gold": "2014"}
+{"id": "ex278", "task": "simpleqa", "query": "What were the names of the two streets at the intersection where the Sydenham Hospital in New York was originally located?", "answer_gold": "124th Street and Manhattan Avenue"}
+{"id": "ex461", "task": "simpleqa", "query": "On what day, month, and year was Shohidul Islam, Bangladeshi cricketer, born?", "answer_gold": "5 January 1995"}
+{"id": "ex513", "task": "simpleqa", "query": "What four health organizations wrote to President John F. Kennedy calling for a National Commission on Smoking?", "answer_gold": "American Cancer Society, the American Public Health Association, the American Heart Association, and the National Tuberculosis Association"}
+{"id": "ex46", "task": "simpleqa", "query": "What is the first and last name of the first female television meteorologist in the U.S.?", "answer_gold": "June Bacon-Bercey"}
+{"id": "ex353", "task": "simpleqa", "query": "On which day, month, and year were Alison Mori and Christian Gyrling promoted to vice presidents of Naughty Dog?", "answer_gold": "4 Dec 2020"}
+{"id": "ex349", "task": "simpleqa", "query": "Until which day, month, and year was Jules Ferry in office as the Prime Minister of France for the second time?", "answer_gold": "30 March 1885"}
+{"id": "ex329", "task": "simpleqa", "query": "On which month and year were the names of the suspects in the Sagar-Runi murder case announced by Home Minister MK Alamgir?", "answer_gold": "October 2012"}
+{"id": "ex431", "task": "simpleqa", "query": "What day, month, and year did MKA first say, \"Peace at home, peace in the world?\"", "answer_gold": "20 April 1931"}
+{"id": "ex261", "task": "simpleqa", "query": "What was the profession of Berlin's son in Money Heist?", "answer_gold": "Electronics Engineer"}
+{"id": "ex590", "task": "simpleqa", "query": "What is the name of the recipient of the Dickson Prize in Medicine in 1981?", "answer_gold": "Philip Leder"}
+{"id": "ex298", "task": "simpleqa", "query": "In the last episode of the first season of Happy Valley, in what type of mechanized vehicle does Catherine find her grandson Ryan along with his father Tommy?", "answer_gold": "narrowboat"}
+{"id": "ex332", "task": "simpleqa", "query": "Since what year has Jennifer Widom been a Fellow of the Association for Computing Machinery (ACM)?", "answer_gold": "2005"}
+{"id": "ex649", "task": "simpleqa", "query": "In which year did Clive Derby-Lewis become deputy mayor of Bedfordview?", "answer_gold": "1973"}
+{"id": "ex325", "task": "simpleqa", "query": "In which two years did Rugged Lark win the AQHA World Show Superhorse title?", "answer_gold": "1985 and 1987"}
+{"id": "ex725", "task": "simpleqa", "query": "Which day, month, and year was Ariane ECA's first successful launch?", "answer_gold": "12 February 2005"}
+{"id": "ex103", "task": "simpleqa", "query": "Which song in Alan Walker's album \"Different World\" is exactly four minutes and zero seconds long?", "answer_gold": "\"Diamond Heart\""}
+{"id": "ex748", "task": "simpleqa", "query": "Who founded the municipality of La Uvita, Boyacá, Colombia?", "answer_gold": "Vicente Ferrer del Río de Loza"}
+{"id": "ex59", "task": "simpleqa", "query": "In which year was the municipality of Santa Bárbara, Antioquia, Colombia, founded?", "answer_gold": "1774"}
+{"id": "ex872", "task": "simpleqa", "query": "In the series \"The Jeffersons,\" who called George and Louise \"Mr. J\" and \"Mrs. J\"?", "answer_gold": "Harry Bentley"}
+{"id": "ex878", "task": "simpleqa", "query": "What is the name of the eighth track on the album \"These Two Windows\" by Alec Benjamin?", "answer_gold": "Alamo"}
+{"id": "ex886", "task": "simpleqa", "query": "How many times was the first mayor of Paris, Ontario, Hugh Finlayson, elected to the Dominion Parliament?", "answer_gold": "3"}
+{"id": "ex919", "task": "simpleqa", "query": "To whom was Grete Stern married?", "answer_gold": "Horacio Coppola"}
+{"id": "ex93", "task": "simpleqa", "query": "What is Frida Kahlo's largest painting called in English?", "answer_gold": "The Two Fridas."}
+{"id": "ex961", "task": "simpleqa", "query": "How many hours of community service was W.V. Grant ordered to perform?", "answer_gold": "100 hours."}
+{"id": "ex863", "task": "simpleqa", "query": "In which year did Limpho Hani resign from her seat in the Lower House of the new South African Parliament?", "answer_gold": "1999"}
+{"id": "ex433", "task": "simpleqa", "query": "What date, month, and year was the outdoor sculpture 'Head of Franz Kafka' installed in Prague?", "answer_gold": "31 October 2014"}
+{"id": "ex528", "task": "simpleqa", "query": "What day, month, and year did Lothair I, King of Italy, become King of Middle Francia?", "answer_gold": "10 August 843"}
+{"id": "ex65", "task": "simpleqa", "query": "In what city did Marina Abramović perform Rhythm 4 (1974)?", "answer_gold": "Milan"}
+{"id": "ex205", "task": "simpleqa", "query": "How many days was school out after the fire in 1961 at Tomball High School in Harris County, Texas?", "answer_gold": "four days"}
+{"id": "ex318", "task": "simpleqa", "query": "What year was the term \"audio-animatronic\" first used by Walt Disney?", "answer_gold": "1961"}
+{"id": "ex127", "task": "simpleqa", "query": "Who played Khalib in Season 6 of Moesha?", "answer_gold": "Ginuwine"}
+{"id": "ex829", "task": "simpleqa", "query": "Name the person appointed as the Vice-Chancellor of Jamia Millia Islamia, New Delhi, in 1978.", "answer_gold": "Anwar Jamal Kidwai"}
+{"id": "ex767", "task": "simpleqa", "query": "At what age did Dick Drago, the American relief pitcher, die?", "answer_gold": "78"}
+{"id": "ex57", "task": "simpleqa", "query": "In which year did Rubén Salazar start serving as Archbishop of Barranquilla?", "answer_gold": "1999"}
+{"id": "ex766", "task": "simpleqa", "query": "On which day, month, and year was the Bazina du Gour added to the cultural category of the UNESCO World Heritage Tentative List?", "answer_gold": "July 1, 1995"}
+{"id": "ex811", "task": "simpleqa", "query": "What day, month, and year was David Richardson, the figure skater, born?", "answer_gold": "18 August 1987"}
+{"id": "ex156", "task": "simpleqa", "query": "On what date, month, and year was the Indian politician Prabhunath Singh sentenced to life imprisonment by the Hazaribagh court for his connection with the murder of MLA Ashok Singh?", "answer_gold": "23 May 2017"}
+{"id": "ex555", "task": "simpleqa", "query": "Who received the IEEE Frank Rosenblatt Award in 2019?", "answer_gold": "Erkki Oja"}
+{"id": "ex570", "task": "simpleqa", "query": "What is the name of the astronomer who discovered 86 Semele?", "answer_gold": "Friedrich Tietjen"}
+{"id": "ex980", "task": "simpleqa", "query": "Which supervillain was responsible for the death of Black Condor II?", "answer_gold": "Sinestro"}
+{"id": "ex974", "task": "simpleqa", "query": "On what month, day, and year did Google run its first live-action video doodle?", "answer_gold": "April 15, 2011"}
+{"id": "ex155", "task": "simpleqa", "query": "What university awarded the statistician Adrian Smith an honorary Doctorate of Science in 2011?", "answer_gold": "Plymouth University"}
+{"id": "ex263", "task": "simpleqa", "query": "Who was the first visual artist to be awarded the Peace Prize of the German Book Trade?", "answer_gold": "Anselm Kiefer"}
+{"id": "ex608", "task": "simpleqa", "query": "Which Terraria patch added the secret world seed Celebrationmk10?", "answer_gold": "1.4.2.3"}
+{"id": "ex288", "task": "simpleqa", "query": "What song in Beyoncé's album Lemonade is three minutes and sixteen seconds long?", "answer_gold": "Pray You Catch Me"}
+{"id": "ex764", "task": "simpleqa", "query": "What day, month, and year was Massimo Cacciari, an Italian philosopher and politician, born?", "answer_gold": "5 June 1944"}
+{"id": "ex276", "task": "simpleqa", "query": "What day, month, and year was the EverQuest II original soundtrack officially released?", "answer_gold": "8 Nov 2004"}
+{"id": "ex484", "task": "simpleqa", "query": "In what year was the Cure ADOA Foundation founded with the goal of making scientific research financially possible so that the treatment and cure of dominant optic atrophy are stimulated?", "answer_gold": "2018"}
+{"id": "ex672", "task": "simpleqa", "query": "In which season, episode number, and title of the TV series Community was Chang overthrown as the leader of Greendale?", "answer_gold": "Season 3, Episode 21, \"The First Chang Dynasty\""}
+{"id": "ex879", "task": "simpleqa", "query": "How many tons was the topsail schooner \"Lisette,\" built in 1873, which the Duke of Sutherland had formerly owned before she began working as a decoy craft in 1917?", "answer_gold": "116"}
+{"id": "ex383", "task": "simpleqa", "query": "In feet, what is the draft length of the Goderich 35 fitted with a standard keel?", "answer_gold": "4.75 ft"}
+{"id": "ex72", "task": "simpleqa", "query": "What is the name of the sole survivor of the 2008 Yeti Airlines Flight 103 crash?", "answer_gold": "Surendra Kunwar"}
+{"id": "ex347", "task": "simpleqa", "query": "What was Emma Albani’s role in “Les Huguenots” in 1891 at the Metropolitan Opera in New York?", "answer_gold": "Valentine"}
+{"id": "ex819", "task": "simpleqa", "query": "On which day, month, and year did Karl Ludwig Graf von Ficquelmont become Minister-President of the Austrian Empire?", "answer_gold": "April 4, 1848"}
+{"id": "ex396", "task": "simpleqa", "query": "How many people were killed when a tractor-trolley returning from a temple fell into a pond in Kanpur on October 2, 2022?", "answer_gold": "27"}
+{"id": "ex942", "task": "simpleqa", "query": "Who was the Scotsman that formed Clyde Pinelands Football Club in Cape Town in 1898?", "answer_gold": "Daddy McCloud"}
+{"id": "ex207", "task": "simpleqa", "query": "What year did Bill Brown start teaching at the University of Chicago?", "answer_gold": "1989."}
+{"id": "ex719", "task": "simpleqa", "query": "Who won the Anonymous Was A Woman award with a pure drawing in 2019?", "answer_gold": "Marsha Cottrell"}
+{"id": "ex168", "task": "simpleqa", "query": "For approximately how many dollars did the Society of Illustrators purchase 128 East 63rd Street, New York, NY, in 1939?", "answer_gold": "$33,000"}
+{"id": "ex419", "task": "simpleqa", "query": "When diver Vicki Manalo joined the swimming program at the Crystal Plunge in North Beach, San Francisco, CA, what were the first and last names of the man assigned as her coach?", "answer_gold": "Jimmy Hughes"}
+{"id": "ex234", "task": "simpleqa", "query": "Which newspaper said the following quote about John Lewis? \"Only former major civil rights leader who extended his fight for human rights and racial reconciliation to the halls of Congress.\"", "answer_gold": "Atlanta Journal-Constitution"}
+{"id": "ex111", "task": "simpleqa", "query": "What is the full title of Zanele Muholi's first publication?", "answer_gold": "Zanele Muholi: Only Half The Picture"}
+{"id": "ex150", "task": "simpleqa", "query": "From which dealer's shop did the Florentine authorities buy the \"Pitti Tondo\" in 1823?", "answer_gold": "Fedele Acciai"}
+{"id": "ex149", "task": "simpleqa", "query": "Which mathematician received the Carl Friedrich Gauss Prize in 2006?", "answer_gold": "Kiyosi Itô"}
+{"id": "ex34", "task": "simpleqa", "query": "According to the 2021 rules for Battle of the Nations, how long does each round last for longsword duels?", "answer_gold": "90 seconds"}
+{"id": "ex643", "task": "simpleqa", "query": "As of 2022, what is the name of the most spoken language in the Tharparkar region of Sindh, Pakistan?", "answer_gold": "Dhatki"}
+{"id": "ex372", "task": "simpleqa", "query": "In which year was Jamini Roy (an Indian painter) awarded the Padma Bhushan by the Government of India?", "answer_gold": "1954"}
+{"id": "ex471", "task": "simpleqa", "query": "What quote did Dr. Richard Trager say to Miles Upshur while opening the elevator door right before he died in the 2013 video game Outlast?", "answer_gold": "I'm not giving up on you"}
+{"id": "ex800", "task": "simpleqa", "query": "In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?", "answer_gold": "Mathematical Sciences and Economics"}
+{"id": "ex822", "task": "simpleqa", "query": "What's the full name of the MS Ramaiah Medical College founder?", "answer_gold": "Mathikere Sampige Ramaiah"}
+{"id": "ex524", "task": "simpleqa", "query": "Who organized a farewell fancy dress ball for Salvador Dalí on January 18, 1935?", "answer_gold": "Caresse Crosby"}
+{"id": "ex575", "task": "simpleqa", "query": "What is the name of May Roosevelt's third album?", "answer_gold": "Music to the poetry of Ntinos Christianopoulos"}
+{"id": "ex459", "task": "simpleqa", "query": "In the game Bloodstained: Ritual of the Night, how much gold does the Lance item cost to buy?", "answer_gold": "2,700G"}
+{"id": "ex537", "task": "simpleqa", "query": "Who was Ghana's Minister of Foreign Affairs during the Kulungugu bomb attack?", "answer_gold": "Ebenezer Ako-Adjei"}
+{"id": "ex605", "task": "simpleqa", "query": "What is the surname of the individual who won the Sir George Stokes Award (colloquially the Stokes Medal) in 2001?", "answer_gold": "Norris"}
+{"id": "ex85", "task": "simpleqa", "query": "In which year did Motaz Azaiza graduate from Al-Azhar University in Gaza?", "answer_gold": "2021"}
+{"id": "ex468", "task": "simpleqa", "query": "When (month, day, year) did the first episode of Candela Obscura premiere on Twitch?", "answer_gold": "May 25 of 2023"}
+{"id": "ex445", "task": "simpleqa", "query": "In what month and year was Kristen Nygaard awarded the Norbert Wiener Prize?", "answer_gold": "October 1990"}
+{"id": "ex42", "task": "simpleqa", "query": "What day, month, and year was Terraria desktop version 1.4.3.2 released?", "answer_gold": "November 24, 2021"}
+{"id": "ex659", "task": "simpleqa", "query": "What nationality is the engineer who financed Gaulard and his development of a transformer?", "answer_gold": "British"}
+{"id": "ex970", "task": "simpleqa", "query": "Give the name of Basanti Dulal Nag Chaudhuri's (an Indian nuclear scientist) wife.", "answer_gold": "Dipali Nag née Talukdar"}
+{"id": "ex642", "task": "simpleqa", "query": "What year did Rosemarie Trockel start to use industrial knitting machines to make large paintings?", "answer_gold": "1985"}
+{"id": "ex653", "task": "simpleqa", "query": "The first clock installed outside of the family farm of Alberto Olvera Hernández was for the Santiago Apostol Church in which small town in Mexico?", "answer_gold": "Chignahuapan"}
+{"id": "ex887", "task": "simpleqa", "query": "What was the name of the second runner-up of Miss USA 1976?", "answer_gold": "Gail Atchison"}
+{"id": "ex412", "task": "simpleqa", "query": "What was the name of the governor in Kashmir Valley who was appointed after the resignation of Dr. Farooq Abdullah?", "answer_gold": "Jagmohan."}
+{"id": "ex64", "task": "simpleqa", "query": "What was the length of Mirza Hameedullah Beg's tenure as the Chief Justice of India in years and days?", "answer_gold": "1 year and 24 days"}
+{"id": "ex28", "task": "simpleqa", "query": "From what year in the 1800s did Nikolai Christian Grove Prebensen serve as the County Governor of Aust-Agder in Norway?", "answer_gold": "1896"}
+{"id": "ex552", "task": "simpleqa", "query": "Cornelia Parker curated the \"Black and White Room\" for which exhibition?", "answer_gold": "Royal Academy Summer Exhibition"}
+{"id": "ex737", "task": "simpleqa", "query": "What is the surname of the individual who won the Meldola Medal and Prize in 1955?", "answer_gold": "Gray"}
+{"id": "ex222", "task": "simpleqa", "query": "As of August 2017, precisely how many stars were classified by the Henry Draper Catalogue?", "answer_gold": "359,083"}
+{"id": "ex339", "task": "simpleqa", "query": "What queen from RPDR is known for the quote \"Go back to Party City where you belong?\"", "answer_gold": "Phi Phi O'Hara"}
+{"id": "ex709", "task": "simpleqa", "query": "Which player character in Exandria Unlimited: Calamity was Sam Riegel's character, Loquatius, previously married to, and who was that character's player?", "answer_gold": "Laerryn Coramar-Seelie, played by Aabria Iyengar"}
+{"id": "ex700", "task": "simpleqa", "query": "What is the name of the university where Alma S. Woolley received her bachelor's degree?", "answer_gold": "Cornell University's School of Nursing"}
+{"id": "ex334", "task": "simpleqa", "query": "From what university did Bill Brown (professor at the University of Chicago and critical theorist) receive his B.A.?", "answer_gold": "Duke University"}
+{"id": "ex376", "task": "simpleqa", "query": "What were the year and month the US Food and Drug Administration (FDA) approved the first RSV vaccines?", "answer_gold": "May 2023."}
+{"id": "ex503", "task": "simpleqa", "query": "Within plus or minus one minute, when was Marquinhos given a yellow card in the 2022 World Cup quarterfinals?", "answer_gold": "77"}
+{"id": "ex53", "task": "simpleqa", "query": "On what day, month, and year was the Dogra Art Museum (Jammu) inaugurated by the first President of India, Dr. Rajendra Prasad?", "answer_gold": "18th of April, 1954"}
+{"id": "ex289", "task": "simpleqa", "query": "What system did Thomas Edison begin to develop in 1874?", "answer_gold": "Multiplex telegraphic system"}
+{"id": "ex797", "task": "simpleqa", "query": "What was the original air date of \"The Rules of Luton\" in Series 2 of *Space: 1999*?", "answer_gold": "October 23, 1976"}
+{"id": "ex107", "task": "simpleqa", "query": "How many original artworks were shown in the Society of Illustrators' first \"Annual Exhibition\"?", "answer_gold": "350"}
+{"id": "ex788", "task": "simpleqa", "query": "In which school did Ghana's former minister Kwadwo Baah-Wiredu start his secondary education in 1967?", "answer_gold": "Kumasi High School"}
+{"id": "ex787", "task": "simpleqa", "query": "What is the British-American kickboxer Andrew Tate's kickboxing name?", "answer_gold": "King cobra"}
+{"id": "ex941", "task": "simpleqa", "query": "What element has the electron configuration [Ar]4s2 3d10 4p1?", "answer_gold": "Gallium"}
+{"id": "ex624", "task": "simpleqa", "query": "Charles Saatchi had his first \"Young British Art\" show during what year?", "answer_gold": "1992"}
+{"id": "ex21", "task": "simpleqa", "query": "In the 2020 census, what was the population of Boliney, Abra, Philippines?", "answer_gold": "4,551"}
+{"id": "ex790", "task": "simpleqa", "query": "Which interstate is located near Ramby Avenue, where the KTCZ-FM transmitter on the KMSP Tower is located?", "answer_gold": "Interstate 694"}
+{"id": "ex191", "task": "simpleqa", "query": "Who won the International Photography Awards' \"International Photographer of the Year\" award in 2003?", "answer_gold": "Chris Frazer Smith"}
+{"id": "ex514", "task": "simpleqa", "query": "What was the first and last name of the third director of the Metropolitan Museum of Art?", "answer_gold": "Edward Robinson"}
+{"id": "ex710", "task": "simpleqa", "query": "How many licenses to sell liquor did the council of Paris, Ontario, grant in 1850 when seven tavern keepers applied but were met with backlash from over 100 abolitionist villagers?", "answer_gold": "3"}
+{"id": "ex720", "task": "simpleqa", "query": "Who developed Japan’s first arc lamp?", "answer_gold": "Ichisuke Fujioka"}
+{"id": "ex228", "task": "simpleqa", "query": "Armsia petasus is endemic to which country?", "answer_gold": "United States of America"}
+{"id": "ex804", "task": "simpleqa", "query": "What is the exact number of first-class appearances that Neil Priestley, the former English cricketer, made for Northamptonshire against the touring Sri Lankans in 1981?", "answer_gold": "1"}
+{"id": "ex162", "task": "simpleqa", "query": "Who was the winner of the Leslie Fox Prize for Numerical Analysis in 1995?", "answer_gold": "Adrian Hill"}
+{"id": "ex536", "task": "simpleqa", "query": "On The Flintstones, what is the name of the character that delivers newspapers?", "answer_gold": "Arnold"}
+{"id": "ex752", "task": "simpleqa", "query": "What was the name of the winner of the 1992 Scandinavian Masters golf tournament?", "answer_gold": "Nick Faldo"}
+{"id": "ex91", "task": "simpleqa", "query": "What was the name of the journal that Gloria Niemeyer Francke was the associate editor of from 1944 to 1964?", "answer_gold": "American Journal of Hospital Pharmacy"}
+{"id": "ex194", "task": "simpleqa", "query": "What day, month, and year did Knud Nellemose, the Danish sculptor, pass away?", "answer_gold": "14 January 1997"}
+{"id": "ex973", "task": "simpleqa", "query": "What year was Thomas Edison's equipment removed from the Columbia steamer?", "answer_gold": "1895."}
+{"id": "ex667", "task": "simpleqa", "query": "Who founded the municipality of El Santuario, Antioquia, Colombia?", "answer_gold": "Captain Antonio Gómez de Castro"}
+{"id": "ex195", "task": "simpleqa", "query": "Who did Jun Takahashi open his first store with?", "answer_gold": "Nigo"}
+{"id": "ex189", "task": "simpleqa", "query": "What was the name of the active volcano Mascarin Peak on Marion Island prior to 2003 when it was renamed?", "answer_gold": "State President Swart Peak"}
+{"id": "ex770", "task": "simpleqa", "query": "For how many days was Frida Kahlo's first solo exhibit held?", "answer_gold": "15"}
+{"id": "ex908", "task": "simpleqa", "query": "From which university did computer scientist Jeanne Clare Adams receive her B.S. degree in Economics in 1943?", "answer_gold": "The University of Michigan."}
+{"id": "ex178", "task": "simpleqa", "query": "Who was the rector of Hacettepe University in 2006?", "answer_gold": "Prof. Dr. Tunçalp ÖZGEN"}
+{"id": "ex870", "task": "simpleqa", "query": "Within plus or minus one minute, when was Müller substituted in the 2014 Champions League semi-final Real Madrid vs. Bayern match?", "answer_gold": "74"}
+{"id": "ex407", "task": "simpleqa", "query": "What was the occupation of Harry Belafonte's mother?", "answer_gold": "Housekeeper"}
+{"id": "ex432", "task": "simpleqa", "query": "At which art institute did Cornelia Parker have her first solo museum exhibition?", "answer_gold": "Institute of Contemporary Art Boston"}
+{"id": "ex447", "task": "simpleqa", "query": "In what year was Leonora Neuffer Bilger awarded the Francis P. Garvan–John M. Olin Medal?", "answer_gold": "1953"}
+{"id": "ex384", "task": "simpleqa", "query": "Specify the dates when the first 1994 Norwegian European Union membership referendum was held.", "answer_gold": "27 and 28 November 1994"}
+{"id": "ex848", "task": "simpleqa", "query": "In TWD Season 11, Episode 10, we learn that Connie got whose uncle kicked out of Congress before the apocalypse?", "answer_gold": "Pamela Milton's uncle"}
+{"id": "ex92", "task": "simpleqa", "query": "What is the fifth track on Alec Benjamin's album, \"(Un)Commentary\"?", "answer_gold": "speakers"}
+{"id": "ex836", "task": "simpleqa", "query": "On what day, month, and year did the 2nd ASEM Transport Ministers' Meeting begin?", "answer_gold": "24 October 2011"}
+{"id": "ex939", "task": "simpleqa", "query": "What year was the third edition of the Yale Bright Star Catalogue published?", "answer_gold": "1964"}
+{"id": "ex14", "task": "simpleqa", "query": "In the late 1950s, Lygia Pape created a new type of performance named what?", "answer_gold": "Ballet Neoconcreto"}
+{"id": "ex331", "task": "simpleqa", "query": "What was the main rotor diameter of the Agusta A.106 rotorcraft in meters?", "answer_gold": "9.50 m"}
+{"id": "ex40", "task": "simpleqa", "query": "On what day, month, and year was Mustafa Adebayo Balogun (Nigeria's former Inspector General of Police) released from jail after serving his sentence for corruption charges brought against him by the EFCC?", "answer_gold": "February 9, 2006"}
+{"id": "ex381", "task": "simpleqa", "query": "From which university did Soraya Sherif, the Egyptian mathematician, get her Ph.D.?", "answer_gold": "University of Birmingham"}
+{"id": "ex498", "task": "simpleqa", "query": "Who lent Salvador Dalí a villa for several months in 1938 so he could work?", "answer_gold": "Gabrielle Coco Chanel"}
+{"id": "ex921", "task": "simpleqa", "query": "In which year did Amrita Sher-Gil's (a Hungarian-Indian painter) family move to Summer Hill, Shimla, India?", "answer_gold": "1921"}
+{"id": "ex425", "task": "simpleqa", "query": "Which high school did Carl Gordon (1931-2002), the Scottish journalist and columnist, attend?", "answer_gold": "Greenock High School"}
+{"id": "ex8", "task": "simpleqa", "query": "What is the name of the sculptor who created the c. 1680 sculpture depicting Ceres in the Belvoir Castle Sculpture Garden in Leicestershire, England?", "answer_gold": "Caius Gabriel Cibber"}
+{"id": "ex837", "task": "simpleqa", "query": "In which competition did Ken Kesey place second in his weight class in 1957?", "answer_gold": "Pacific Coast intercollegiate competition"}
+{"id": "ex294", "task": "simpleqa", "query": "Which district in Orissa is famous for Kaala Jeera rice?", "answer_gold": "Koraput district"}
+{"id": "ex576", "task": "simpleqa", "query": "Who was the 3rd umpire in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?", "answer_gold": "Nigel Llong"}
+{"id": "ex874", "task": "simpleqa", "query": "How many minutes and seconds is the length of Sidhu Moose Wala's song \"Bitch I'm Back\"?", "answer_gold": "3:50"}
+{"id": "ex286", "task": "simpleqa", "query": "In which year was the ensemble officially named the A.V. Alexandrov Twice Red-bannered and Red-starred Song and Dance Ensemble of the Soviet Army?", "answer_gold": "1949."}
+{"id": "ex408", "task": "simpleqa", "query": "What was the name of George T. Fulford's son-in-law who was sworn into the Privy Council on July 31, 1930?", "answer_gold": "Arthur Charles Hardy"}
+{"id": "ex118", "task": "simpleqa", "query": "In what month and year was Rachid Lousteque named interim manager of Olympique de Khouribga?", "answer_gold": "December 2019"}
+{"id": "ex683", "task": "simpleqa", "query": "In 1841, which steamer did Captain Shepherd take from Brockville through all the Cornwall and Coteau rapids to Lachine?", "answer_gold": "St David."}
+{"id": "ex977", "task": "simpleqa", "query": "When was Gavi shown a yellow card in the La Liga match between Valencia CF and FC Barcelona that happened on October 29, 2022?", "answer_gold": "89 minutes"}
+{"id": "ex677", "task": "simpleqa", "query": "What were the date, month, and year when Hall-Edwards also became the first to use X-rays in a surgical operation?", "answer_gold": "14 February 1896"}
+{"id": "ex251", "task": "simpleqa", "query": "Who is the first woman officer to be operationally deployed to Kumar Post, Siachen?", "answer_gold": "Captain Shiva Chauhan"}
+{"id": "ex1", "task": "simpleqa", "query": "What were the day, month, and year of release for Aseprite v1.3?", "answer_gold": "27 Nov 2023"}
+{"id": "ex29", "task": "simpleqa", "query": "Prior to 2024, what year was diver Vicki Draves selected for the Most Outstanding Alumnus of the year at City College of San Francisco?", "answer_gold": "2005"}
+{"id": "ex754", "task": "simpleqa", "query": "What is the second song on Side Two of the album Rewind by Johnny Rivers?", "answer_gold": "\"For Emily, Whenever I May Find Her\""}
+{"id": "ex979", "task": "simpleqa", "query": "In what year did Toufiq Hosen Khan, a student of fine arts, engrave a statue of Madhusudan Dey outside today's Madhur Canteen?", "answer_gold": "1995"}
+{"id": "ex280", "task": "simpleqa", "query": "In what year did Knud Nellemose create the marble church statue of Søren Kierkegaard?", "answer_gold": "1972"}
+{"id": "ex370", "task": "simpleqa", "query": "Haddo House, designed by William Adam, contains a collection of 85 paintings by which artist?", "answer_gold": "James Giles"}
+{"id": "ex958", "task": "simpleqa", "query": "Give the full name of Rana Ayyub's father (an Indian journalist).", "answer_gold": "Mohammad Ayyub Waqif"}
+{"id": "ex70", "task": "simpleqa", "query": "Which chief minister ordered the construction of a mosque at the site of a Hindu temple in Jammu in 1986?", "answer_gold": "Gul Shah"}
+{"id": "ex668", "task": "simpleqa", "query": "From which university did W. Gary Ernst receive his Ph.D.?", "answer_gold": "John Hopkins University"}
+{"id": "ex76", "task": "simpleqa", "query": "What is the name of the 11th song on \"The Last Unicorn\" soundtrack album?", "answer_gold": "The Tree"}
+{"id": "ex689", "task": "simpleqa", "query": "What is the scientific name of the first reported sexually dichromatic snake from the Indian subcontinent?", "answer_gold": "Ahaetulla anomala"}
+{"id": "ex485", "task": "simpleqa", "query": "Who won the Paris Kanellakis Theory and Practice Award in 2002?", "answer_gold": "Peter Franaszek"}
+{"id": "ex705", "task": "simpleqa", "query": "What is the PubChem CID of Naproxen, a nonsteroidal anti-inflammatory drug?", "answer_gold": "156391"}
+{"id": "ex565", "task": "simpleqa", "query": "What day, month, and year was Osvaldo Fattoruso, the Uruguayan musician, born?", "answer_gold": "12 May 1948"}
+{"id": "ex740", "task": "simpleqa", "query": "In Season 1 of the American version of \"Big Brother,\" who was the saboteur?", "answer_gold": "Josh Souza"}
+{"id": "ex426", "task": "simpleqa", "query": "What was the title of the mechanical engineer Gang Chen's Ph.D. thesis published in 1993?", "answer_gold": "Microscale thermal phenomena in optical and optoelectronic thin film devices"}
+{"id": "ex233", "task": "simpleqa", "query": "In which year did the United States Defense Health Agency first approve payment for sex reassignment surgery for an active-duty U.S. military service member?", "answer_gold": "2017"}
+{"id": "ex854", "task": "simpleqa", "query": "What type of work did the character Sabrina Costelana Newman's father from \"The Young and the Restless\" series do?", "answer_gold": "Diplomat"}
+{"id": "ex857", "task": "simpleqa", "query": "In which year was the Indian politician S. Chellapandian appointed as Speaker of the Madras Legislative Assembly?", "answer_gold": "1962"}
+{"id": "ex252", "task": "simpleqa", "query": "At which festival did Robert Amirkhanyan win \"Best Song\" in 1973?", "answer_gold": "Berlin City World Youth Festival"}
+{"id": "ex610", "task": "simpleqa", "query": "In what year was British chemist John Shipley Rowlinson appointed a Fellow of the Royal Academy of Engineering?", "answer_gold": "1976"}
+{"id": "ex930", "task": "simpleqa", "query": "Where was singer Ivan Rebroff's father born?", "answer_gold": "Liebenwerda."}
+{"id": "ex415", "task": "simpleqa", "query": "In which year did the top religious body in Saudi Arabia give the green light for codification of Sharia law?", "answer_gold": "2010"}
+{"id": "ex658", "task": "simpleqa", "query": "What is the surname of the individual who won the Marlow Award in 1973?", "answer_gold": "Freed"}
+{"id": "ex564", "task": "simpleqa", "query": "In what month and year did Bakshi Ghulam Mohammad announce his retirement from politics?", "answer_gold": "June 1965"}
+{"id": "ex813", "task": "simpleqa", "query": "On what day, month, and year did Gopalaswami Parthasarathy assume the charge of Vice Chancellor of Jawaharlal Nehru University?", "answer_gold": "April 28, 1969"}
+{"id": "ex954", "task": "simpleqa", "query": "The Arvida Theatre, built in 1927 in Saguenay, Québec, was built according to the plans of which architect?", "answer_gold": "Alfred Lamontagne"}
+{"id": "ex110", "task": "simpleqa", "query": "What day, month, and year was Georgi Ivanov Peev, the Bulgarian former footballer, born?", "answer_gold": "11 March 1979"}
+{"id": "ex914", "task": "simpleqa", "query": "Which city's police won the 2017 FICCI Smart Policing Award?", "answer_gold": "Pune city police"}
+{"id": "ex161", "task": "simpleqa", "query": "What is the surname of the individual who won the Bader Award for Organic Chemistry in 2002?", "answer_gold": "Warren"}
+{"id": "ex199", "task": "simpleqa", "query": "What day, month, and year was an exhibition of Horiyoshi's silk scroll paintings, \"The Art of Horiyoshi III,\" first displayed at Somerset House?", "answer_gold": "March 21, 2012"}
+{"id": "ex676", "task": "simpleqa", "query": "From 1st January 2015 to 5th February 2019, how many hectares of forest land were diverted in Goa for non-forestry purposes under the Forest Conservation Act of 1980 (MoEF&CC, 2019)?", "answer_gold": "42.75"}
+{"id": "ex697", "task": "simpleqa", "query": "How many acres of land did Oprah Winfrey purchase in Rolling Prairie, Indiana, as her weekend refuge in 1998?", "answer_gold": "164"}
+{"id": "ex307", "task": "simpleqa", "query": "According to the 2021 World Bank data, which country has the largest renewable freshwater resources per capita?", "answer_gold": "Iceland"}
+{"id": "ex16", "task": "simpleqa", "query": "What years did Ana Figueroa represent Chile as \"Minister Plenipotentiary\" at the United Nations?", "answer_gold": "1950-52"}
+{"id": "ex84", "task": "simpleqa", "query": "In what year was Pipilotti Rist first awarded the 'St. Galler Kulturpreis der St. Gallischen Kulturstiftung'?", "answer_gold": "2007"}
+{"id": "ex174", "task": "simpleqa", "query": "What is the half-life of radon-224 in hours?", "answer_gold": "1.8"}
+{"id": "ex105", "task": "simpleqa", "query": "To whom was Ida Adamoff married?", "answer_gold": "Claude Bourdet"}
+{"id": "ex646", "task": "simpleqa", "query": "In what city was the Tunisian-born Italian American mathematician Adriano Mario Garsia born?", "answer_gold": "Tunis."}
+{"id": "ex868", "task": "simpleqa", "query": "What year was the municipality of San Mateo, Boyacá, Colombia, founded?", "answer_gold": "1773"}
+{"id": "ex437", "task": "simpleqa", "query": "The superfamily Nematocarcinoidea is part of what infraorder?", "answer_gold": "Caridea"}
+{"id": "ex876", "task": "simpleqa", "query": "In what town is the farm where Frank Beamer grew up located?", "answer_gold": "Fancy Gap, VA"}
+{"id": "ex321", "task": "simpleqa", "query": "What was the name of the man who served as Reeve of North Red Deer, Alberta, between 1924 and 1925?", "answer_gold": "A.M. Donnelly."}
+{"id": "ex789", "task": "simpleqa", "query": "What was the first and last name of the president of the Society of Illustrators from 1929 to 1936?", "answer_gold": "Wallace Morgan"}
+{"id": "ex896", "task": "simpleqa", "query": "Who won the Margaret Oakley Dayhoff Award in 2007?", "answer_gold": "Kalina Hristova"}
+{"id": "ex416", "task": "simpleqa", "query": "What object did Helly use to attempt suicide in Season 1, Episode 4 of Severance?", "answer_gold": "extension cord"}
+{"id": "ex834", "task": "simpleqa", "query": "In what year did the Computer History Museum have its first exhibit?", "answer_gold": "1975"}
+{"id": "ex452", "task": "simpleqa", "query": "Who was the goalkeeper with the most clean sheets in the 2019-2020 Primeira Liga?", "answer_gold": "Agustín Marchesín"}
+{"id": "ex648", "task": "simpleqa", "query": "In which month and year did the mechanical engineer Zhang Xiang begin serving as the 16th and current president and vice-chancellor of the University of Hong Kong?", "answer_gold": "July 2018"}
+{"id": "ex972", "task": "simpleqa", "query": "Who was the person who spoke out against naming a new Imperial Lord Privy Seal, which put him in direct conflict with the regime's de facto prime minister, Émile Ollivier?", "answer_gold": "Léon Gambetta"}
+{"id": "ex664", "task": "simpleqa", "query": "In 1979, who won the Triple Tiara?", "answer_gold": "Davona Dale"}
+{"id": "ex229", "task": "simpleqa", "query": "In what year was Isavel Roche-Kelly named UCT Sportsperson of the Year?", "answer_gold": "1980"}
+{"id": "ex772", "task": "simpleqa", "query": "Which university conducted the 2010 study that suggested cloud seeding with materials like silver iodide and frozen carbon dioxide had little impact on precipitation?", "answer_gold": "Tel Aviv University"}
+{"id": "ex167", "task": "simpleqa", "query": "Who did Joe Gqabi become co-chairman of in the clandestine ANC organization in Johannesburg, known as the Main Machinery?", "answer_gold": "Martin Ramokgadi"}
+{"id": "ex198", "task": "simpleqa", "query": "What is the number of months that Kingda Ka was closed after being struck by lightning in 2009?", "answer_gold": "3"}
+{"id": "ex180", "task": "simpleqa", "query": "In what month and year did Pan-Atlantic University launch the Virtual Museum of Modern Nigerian Art?", "answer_gold": "September 2011"}
+{"id": "ex22", "task": "simpleqa", "query": "From which university did David Hibbett receive his Bachelor of Arts degree?", "answer_gold": "University of Massachusetts Amherst"}
+{"id": "ex940", "task": "simpleqa", "query": "Who were the two people who first described Metformin in scientific literature in 1922?", "answer_gold": "Emil Werner and James Bell."}
+{"id": "ex501", "task": "simpleqa", "query": "What was the name of the school where S. M. Krishna, an Indian politician, finished his high school education?", "answer_gold": "Sri Ramakrishna Vidyashala"}
+{"id": "ex631", "task": "simpleqa", "query": "What year was the municipality of Apartadó, Antioquia, Colombia, founded?", "answer_gold": "1907"}
+{"id": "ex665", "task": "simpleqa", "query": "What man helped FitzGerald secure a pension for Oliver Heaviside in 1896?", "answer_gold": "John Perry"}
+{"id": "ex83", "task": "simpleqa", "query": "According to Karl Küchler, what was the name of the hereditary disease that the House of Wittelsbach had, which would become more pronounced in Empress Elisabeth?", "answer_gold": "Neurasthenia."}
+{"id": "ex478", "task": "simpleqa", "query": "What day, month, and year was John Philip Bughaw born?", "answer_gold": "November 7, 2008."}
+{"id": "ex152", "task": "simpleqa", "query": "How many deaths were caused by an amoebic dysentery outbreak at the Century of Progress World's Fair?", "answer_gold": "98"}
+{"id": "ex153", "task": "simpleqa", "query": "At what age did Welsh scholar Merryl Wyn Davies convert to Islam?", "answer_gold": "31"}
+{"id": "ex17", "task": "simpleqa", "query": "Which day, month, and year did Admiral Charles Philip Snyder get married to Cornelia Lee Wolcott?", "answer_gold": "10 July 1902"}
+{"id": "ex304", "task": "simpleqa", "query": "What was the date, month, and year when the German Defence Minister Peter Struck announced further major changes to the German armed forces? A major part of this announcement was the plan to cut the German fighter fleet from 426 in early 2004 to 265 by 2015.", "answer_gold": "January 13, 2004"}
+{"id": "ex509", "task": "simpleqa", "query": "What was the total number of locations surveyed in all oceans for the study published in 2014 called \"Plastic Pollution in the World's Oceans: More than 5 Trillion Plastic Pieces Weighing Over 250,000 Tons Afloat at Sea\" by Marcus Eriksen, Laurent C. M. Lebreton, Henry S. Carson, Martin Thiel, Charles J. Moore, Jose C. Borerro, Francois Galgani, Peter G. Ryan, and Julia Reisser?", "answer_gold": "1571"}
+{"id": "ex574", "task": "simpleqa", "query": "What is the name of the village in Jammu and Kashmir named after the Sufi saint Baba Payam Uddin Reshi?", "answer_gold": "Babareshi"}
+{"id": "ex791", "task": "simpleqa", "query": "In what year did Tülay Adalı become a Fellow of the American Institute for Medical and Biological Engineering?", "answer_gold": "2008"}
+{"id": "ex928", "task": "simpleqa", "query": "Which mycologist circumscribed Lillicoa?", "answer_gold": "Martha Sherwood"}
+{"id": "ex826", "task": "simpleqa", "query": "On what date, month, and year did Mussolini declare before 60,000 people at the Fascist Congress in Naples, \"Our program is simple: we want to rule Italy\"?", "answer_gold": "October 24, 1922"}
+{"id": "ex688", "task": "simpleqa", "query": "Sir Isaac Julien's installation piece 'Lost Boundaries' is from which year?", "answer_gold": "2003"}
+{"id": "ex606", "task": "simpleqa", "query": "Who finished 14th in the 2021–22 Premier League season?", "answer_gold": "Aston Villa"}
+{"id": "ex967", "task": "simpleqa", "query": "In which year did Maharaj Kishan Bhan (an Indian pediatrician and clinical scientist) receive the Padma Bhushan for civil services?", "answer_gold": "2013"}
+{"id": "ex157", "task": "simpleqa", "query": "What were the names of the two commanders sent by Mughal Emperor Aurangzeb to Sadabad Cantonment in order to suppress the rebellion in Tilpat in 1669?", "answer_gold": "Hasan Ali Khan and Brahmdev Sisodia."}
+{"id": "ex690", "task": "simpleqa", "query": "In what year did the Pittsburgh Bankers of the Western Pennsylvania Hockey League sign William Hodgson \"Hod\" Stuart to a professional contract?", "answer_gold": "1902"}
+{"id": "ex698", "task": "simpleqa", "query": "At the time of his birth, what was the name of the town in which the former Prime Minister of Poland Kazimierz Władysław Bartel was born?", "answer_gold": "Lemberg."}
+{"id": "ex106", "task": "simpleqa", "query": "What is the day, month, and year that the ten venues of the 2010 FIFA World Cup were officially announced?", "answer_gold": "17 March 2006"}
+{"id": "ex594", "task": "simpleqa", "query": "What is the name of the entomologist who described the species Acanthops bidens in 1922?", "answer_gold": "Morgan Hebard"}
+{"id": "ex284", "task": "simpleqa", "query": "What were Eddie Gluskin's last words in the Whistleblower DLC for the 2013 video game Outlast?", "answer_gold": "We could have been beautiful"}
+{"id": "ex337", "task": "simpleqa", "query": "What TV show did Kim Fields announce that she was expecting her second son?", "answer_gold": "The Real"}
+{"id": "ex548", "task": "simpleqa", "query": "What date, month, and year was TCG Yavuz (F240) commissioned?", "answer_gold": "17 July 1987"}
+{"id": "ex365", "task": "simpleqa", "query": "Which day, month, and year did former Vice President of Ghana Kow Nkensen Arkaah die?", "answer_gold": "25 April 2001"}
+{"id": "ex218", "task": "simpleqa", "query": "What were the month and year when it was announced that the EA-200 Tornado had completed operational testing of the AGM-88E AARGM?", "answer_gold": "October 2018"}
+{"id": "ex823", "task": "simpleqa", "query": "Which sculptor designed the Order of the Liberator General San Martín?", "answer_gold": "Ángel Eusebio Ibarra García"}
+{"id": "ex762", "task": "simpleqa", "query": "How many half-siblings did Louis Moreau Gottschalk have?", "answer_gold": "5"}
+{"id": "ex54", "task": "simpleqa", "query": "By which year and month was WhatsApp downloaded by only a handful of Fishman's Russian-speaking friends?", "answer_gold": "June 2009"}
+{"id": "ex309", "task": "simpleqa", "query": "What is the name of King Goodwill Zwelithini's seventh child by his wife, Queen Mantfombi Dlamini?", "answer_gold": "Mandlesizwe Zulu"}
+{"id": "ex249", "task": "simpleqa", "query": "How many wickets did Dwayne Bravo take in the 2015 IPL final?", "answer_gold": "2 wickets"}
+{"id": "ex684", "task": "simpleqa", "query": "In what year did William Randolph Taylor receive the Gilbert Morgan Smith Medal?", "answer_gold": "1979"}
+{"id": "ex117", "task": "simpleqa", "query": "In the 2020s, Kanye West made a song heavily referencing Junya Watanabe. What album is this song from?", "answer_gold": "Donda"}
+{"id": "ex455", "task": "simpleqa", "query": "What player was exempt from being blocked in Episode 10 of Season 3 of the American version of \"The Circle\"?", "answer_gold": "Jacki"}
+{"id": "ex655", "task": "simpleqa", "query": "What is the name of the award that El Anatsui won in 1995 in Japan?", "answer_gold": "Kansai Telecasting Corporation Prize, 3rd Osaka Sculpture Triennale"}
+{"id": "ex201", "task": "simpleqa", "query": "On what day, month, and year was Juan Nogueira, Brazilian amateur heavyweight boxer, born?", "answer_gold": "1 May 1988"}
+{"id": "ex388", "task": "simpleqa", "query": "How many acres did the University of Alabama purchase to expand its campus in 2010?", "answer_gold": "168"}
+{"id": "ex596", "task": "simpleqa", "query": "Who was the recipient of the John Tuzo Wilson Medal in 1986?", "answer_gold": "Mike Rochester"}
+{"id": "ex517", "task": "simpleqa", "query": "In which country did Grace Naledi Mandisa Pandor complete her high school?", "answer_gold": "Botswana"}
+{"id": "ex39", "task": "simpleqa", "query": "In which year was Mascarin Peak, the active volcano on Marion Island, renamed for the first time?", "answer_gold": "2003"}
+{"id": "ex143", "task": "simpleqa", "query": "On what day, month, and year did Mira Sintra-Meleças railway station open for revenue service?", "answer_gold": "29 November 2004"}
+{"id": "ex399", "task": "simpleqa", "query": "Who is the new employee that appears in Episode 1 of Severance?", "answer_gold": "Helly"}
+{"id": "ex952", "task": "simpleqa", "query": "In the show Severance, who is the eighth CEO of Lumon Industries?", "answer_gold": "James Eagan"}
+{"id": "ex888", "task": "simpleqa", "query": "What year was Türksat 2A decommissioned?", "answer_gold": "2016"}
+{"id": "ex504", "task": "simpleqa", "query": "In which year, month, and day was the app Snapchat created?", "answer_gold": "July 8, 2011"}
+{"id": "ex282", "task": "simpleqa", "query": "What is the accession number for Gerhard Emmoser's \"Celestial Globe with Clockwork\" at The Metropolitan Museum of Art?", "answer_gold": "17.190.636"}
+{"id": "ex769", "task": "simpleqa", "query": "What field was Rev. Dr. Lee B. Spitzer awarded a PhD in from Vrije Universiteit Amsterdam and the International Baptist Theological Study Centre?", "answer_gold": "Theology"}
+{"id": "ex351", "task": "simpleqa", "query": "What specific day, month, and year was Beyoncé's album \"Lemonade\" certified platinum by the British Phonographic Industry?", "answer_gold": "9, September 2016"}
+{"id": "ex3", "task": "simpleqa", "query": "What place did the album \"Rolling Papers 2\" by Wiz Khalifa receive on the 2018 US Billboard 200 year-end charts?", "answer_gold": "128th"}
+{"id": "ex711", "task": "simpleqa", "query": "Where did Mohinder Amarnath score his first Test century?", "answer_gold": "Perth at the WACA"}
+{"id": "ex950", "task": "simpleqa", "query": "What profession did the father of Colombian mathematician and politician Sergio Fajardo Valderrama have?", "answer_gold": "Architect"}
+{"id": "ex88", "task": "simpleqa", "query": "What was the nickname of Wiley Lee Griggs III, an American Negro League infielder?", "answer_gold": "Diamond Jim"}
+{"id": "ex859", "task": "simpleqa", "query": "What was the title of the piece of art that was sold in 2016 by a popular American talk show host to an unidentified buyer in China?", "answer_gold": "Portrait of Adele Bloch-Bauer II"}
+{"id": "ex395", "task": "simpleqa", "query": "As of the 2011 India census, what was the population of Sopore, a town in Baramulla district in Kashmir?", "answer_gold": "71,292"}
+{"id": "ex243", "task": "simpleqa", "query": "How many children did Swiss painter Johann Caspar Füssli have with his wife, Elisabeth?", "answer_gold": "18"}
+{"id": "ex882", "task": "simpleqa", "query": "On what day, month, and year did Tara Chand (a politician and a Dalit leader from Jammu and Kashmir) resign from the Indian National Congress in support of Ghulam Nabi Azad?", "answer_gold": "August 30, 2022"}
+{"id": "ex283", "task": "simpleqa", "query": "Which Iranian-Armenian astronomer and physicist is called the \"Mother of Modern Iranian Astronomy\"?", "answer_gold": "Alenoush Terian."}
+{"id": "ex639", "task": "simpleqa", "query": "What ultimate Frisbee team did Marques Brownlee play for in 2017?", "answer_gold": "Philadelphia Phoenix"}
+{"id": "ex148", "task": "simpleqa", "query": "On what date (day/month/year) was the Q-Ship “Salvia” (alias Q-15) struck by a torpedo at Lat. 52.15N, Long. 16.13W?", "answer_gold": "June 20, 1917"}
+{"id": "ex832", "task": "simpleqa", "query": "On Feb. 12, 2018, in what city was Dua Lipa performing when she raised a rainbow flag?", "answer_gold": "Los Angeles"}
+{"id": "ex652", "task": "simpleqa", "query": "Who was the first openly bisexual state official in the USA?", "answer_gold": "Evelyn Mantilla"}
+{"id": "ex389", "task": "simpleqa", "query": "In Episode 8, Season 3 of Breaking Bad, who does Jesse Pinkman see being admitted with four gunshot wounds when leaving the hospital after Hank Schrader's attack on him?", "answer_gold": "Hank."}
+{"id": "ex595", "task": "simpleqa", "query": "In 1993, Vaughan Jones was elected to which academy?", "answer_gold": "American Academy of Arts and Science."}
+{"id": "ex851", "task": "simpleqa", "query": "Who was the first person to be awarded the \"Pillar of Peace\" Award?", "answer_gold": "Otumfuo Osei Tutu II"}
+{"id": "ex313", "task": "simpleqa", "query": "In which city was Marc Julian Bradley, the first black Republican to serve in the Wisconsin Senate and who made his professional wrestling debut in 1999, born?", "answer_gold": "Baltimore, Maryland"}
+{"id": "ex231", "task": "simpleqa", "query": "What is the name of the song which is number 17 on the album YoungstaCpt - 3T?", "answer_gold": "Mothers Child"}
+{"id": "ex368", "task": "simpleqa", "query": "What is the name of the 28th song on the official CD release of Kirby Star Allies: The Original Soundtrack?", "answer_gold": "Reef Resort"}
+{"id": "ex413", "task": "simpleqa", "query": "In what year did Valery Matveevich Panov establish the Ashdod Art Centre in Israel?", "answer_gold": "1993"}
+{"id": "ex323", "task": "simpleqa", "query": "During what year did Isa Genzken divorce Gerhard Richter?", "answer_gold": "In 1993."}
+{"id": "ex560", "task": "simpleqa", "query": "Who was the first cardiologist in Kashmir?", "answer_gold": "Dr Upendra Kaul"}
+{"id": "ex806", "task": "simpleqa", "query": "Undercover's first Paris runway show was named what?", "answer_gold": "Scab"}
+{"id": "ex894", "task": "simpleqa", "query": "What was the only state in 2020 that adopted Juneteenth as a paid holiday for state employees?", "answer_gold": "Texas"}
+{"id": "ex448", "task": "simpleqa", "query": "What year was Guido Fanti elected as City Councilor of Bologna?", "answer_gold": "1957"}
+{"id": "ex657", "task": "simpleqa", "query": "What day, month, and year was Peicho Peev, the Bulgarian chess International Master, born?", "answer_gold": "2 April 1940"}
+{"id": "ex960", "task": "simpleqa", "query": "On what year was the JK Tyre Rotax Max Karting Championship launched in India?", "answer_gold": "2005"}
+{"id": "ex615", "task": "simpleqa", "query": "What was the statement famously made by Thomas Edison during the first public demonstration of the incandescent light bulb at Menlo Park regarding the eventual cost of electricity?", "answer_gold": "\"We will make electricity so cheap that only the rich will burn candles.\""}
+{"id": "ex553", "task": "simpleqa", "query": "What fellowship was Zanele Muholi awarded in 2006?", "answer_gold": "BHP Billiton/Wits University Visual Arts Fellowship"}
+{"id": "ex31", "task": "simpleqa", "query": "At what age did Kichizo Yoshida start learning to craft fine bags?", "answer_gold": "12."}
+{"id": "ex41", "task": "simpleqa", "query": "On what day, month, and year was Canal+ Box Office launched?", "answer_gold": "September 1, 2023"}
+{"id": "ex330", "task": "simpleqa", "query": "What is the signature frequency of a healthy human body in MHz according to Heidi Yellen in 2003?", "answer_gold": "100"}
+{"id": "ex645", "task": "simpleqa", "query": "What record label produced Avenger's 1985 EP containing the song \"Down to the Bone\"?", "answer_gold": "Wishbone Records"}
+{"id": "ex715", "task": "simpleqa", "query": "What town in Gunma Prefecture, Japan, was Kenjiro Shoda born in?", "answer_gold": "Tatebayashi"}
+{"id": "ex637", "task": "simpleqa", "query": "Who taught Cab Calloway how to sing in the scat style?", "answer_gold": "Louis Armstrong."}
+{"id": "ex481", "task": "simpleqa", "query": "What year was an act passed by Congress that allowed Puerto Ricans to elect their own governor?", "answer_gold": "1947."}
+{"id": "ex736", "task": "simpleqa", "query": "Which Tunisian politician received the \"Jamnalal Bajaj Award\" for the year 2016?", "answer_gold": "Rached Ghannouchi"}
+{"id": "ex163", "task": "simpleqa", "query": "In what city was Shirin Neshat's first solo exhibition?", "answer_gold": "New York City"}
+{"id": "ex428", "task": "simpleqa", "query": "In Fire Emblem: Three Houses, which character tells Leonie about a holy weapon hidden at Lake Teutates that doesn't require a crest to wield?", "answer_gold": "Linhardt"}
+{"id": "ex808", "task": "simpleqa", "query": "What is the surname of the individual who won the Bioinorganic Chemistry Award in 2011?", "answer_gold": "Cowan"}
+{"id": "ex782", "task": "simpleqa", "query": "As of the 2020 Census, what was the population of Wheatland, Iowa?", "answer_gold": "775"}
+{"id": "ex200", "task": "simpleqa", "query": "On what month, day, and year did artist Maria Cristina Finucci found The Garbage Patch State at UNESCO, Paris?", "answer_gold": "April 11, 2013"}
+{"id": "ex640", "task": "simpleqa", "query": "How much money in US dollars did Howard Schultz donate to Barack Obama's campaign on October 24, 2008?", "answer_gold": "$2,300"}
+{"id": "ex403", "task": "simpleqa", "query": "What language is represented in Figure 4 of the paper \"Identifying Semantic Role Clusters and Alignment Types via Microrole Coexpression Tendencies\"?", "answer_gold": "Zenzontepec Chatino"}
+{"id": "ex905", "task": "simpleqa", "query": "In inning 4 of Game 1 of the '07 World Series, who hit a double that scored two runs?", "answer_gold": "Jason Varitek"}
+{"id": "ex729", "task": "simpleqa", "query": "In what year was the pink donut with sprinkles sculpture first presented to Springfield, New Zealand?", "answer_gold": "2007"}
+{"id": "ex227", "task": "simpleqa", "query": "What is the length in meters of Abdullah Bridge in Srinagar?", "answer_gold": "390 metres"}
+{"id": "ex164", "task": "simpleqa", "query": "What is the NASA Space Science Data Coordinated Archive (NSSDCA) ID of the spacecraft Foton-M4?", "answer_gold": "2014-041A"}
+{"id": "ex259", "task": "simpleqa", "query": "What Serbian player played in the quarterfinals of the 2018 Madrid Open men's singles?", "answer_gold": "Dušan Lajović"}
+{"id": "ex567", "task": "simpleqa", "query": "How many medals did Ken Skupski win representing England at the 2010 Commonwealth Games in Delhi?", "answer_gold": "two medals."}
+{"id": "ex440", "task": "simpleqa", "query": "How many yellow cards were given to Real Madrid in the UCL semi-final 2nd leg in 2021 between Chelsea and Real Madrid?", "answer_gold": "4"}
+{"id": "ex628", "task": "simpleqa", "query": "What is the number of years that Top Thrill Dragster held the record for the tallest and fastest roller coaster in the world?", "answer_gold": "Two"}
+{"id": "ex402", "task": "simpleqa", "query": "In Hz, what was the sampling rate used for recording EEG signals from the six participants in the 2021 research paper titled \"EEG-Based Driving Fatigue Detection Using a Two-Level Learning Hierarchy Radial Basis Function\" by Ziwu Ren et al.?", "answer_gold": "500"}
+{"id": "ex496", "task": "simpleqa", "query": "What is the UNII of Nivolumab, an anti-cancer medication?", "answer_gold": "31YO63LBSN"}
+{"id": "ex140", "task": "simpleqa", "query": "What was composer Sigrid Ingeborg Henriette Wienecke's mother's name?", "answer_gold": "Anna Bruun Tordenskjold"}
+{"id": "ex852", "task": "simpleqa", "query": "Who (full name) served as Hollins College's president from 1901 to 1933?", "answer_gold": "Martha Louisa Cocke a.k.a Miss Matty Cocke"}
+{"id": "ex892", "task": "simpleqa", "query": "What was the name of the father of two-time Vice Chancellor of the University of Kashmir, Talat Ahmad?", "answer_gold": "Moinuddin Ahmad."}
+{"id": "ex842", "task": "simpleqa", "query": "What is the depth measurement in millimeters of the Nokia 2, released in October 2017?", "answer_gold": "9.3mm"}
+{"id": "ex270", "task": "simpleqa", "query": "What was Tim Wakefield's ERA during the '04 World Series?", "answer_gold": "12.27"}
+{"id": "ex616", "task": "simpleqa", "query": "What is the total number of tracks on the Ys Origin original soundtrack released in 2007?", "answer_gold": "37"}
+{"id": "ex660", "task": "simpleqa", "query": "What month and year was Kristof's album \"The Talkshow\" released?", "answer_gold": "May 2020"}
+{"id": "ex694", "task": "simpleqa", "query": "As of the latest official population estimate in 2015 for the town of Szentes in southeastern Hungary, what is the total population?", "answer_gold": "27,898"}
+{"id": "ex978", "task": "simpleqa", "query": "What was the name of the winner of the 1995 Scandinavian Masters golf tournament?", "answer_gold": "Jesper Parnevik"}
+{"id": "ex361", "task": "simpleqa", "query": "On what day, month, and year was Algerian artist Mohammed Racim born?", "answer_gold": "June 24th, 1896."}
+{"id": "ex214", "task": "simpleqa", "query": "Who was the doctoral advisor of Andreas Speiser?", "answer_gold": "David Hilbert"}
+{"id": "ex71", "task": "simpleqa", "query": "At which university did Jock Hoe give the invited lecture \"Mathematics Education in China\" to the 1989 New Zealand Mathematics Colloquium?", "answer_gold": "Massey"}
+{"id": "ex390", "task": "simpleqa", "query": "Name the Prime Minister who laid the foundation stone of the Government Medical College located in Srinagar, Kashmir, on 13 June 1957?", "answer_gold": "Jawaharlal Nehru"}
+{"id": "ex356", "task": "simpleqa", "query": "What year was LEGO part ID 852 first used?", "answer_gold": "1971"}
+{"id": "ex473", "task": "simpleqa", "query": "Within plus or minus one minute, when did Jorge Miramón score a goal in the La Liga match between Levante UD and Real Sociedad that happened on June 6, 2022?", "answer_gold": "53rd minute"}
+{"id": "ex650", "task": "simpleqa", "query": "What is the Pinyin name of the Mansion that comes after 斗 within the Black Tortoise?", "answer_gold": "牛"}
+{"id": "ex58", "task": "simpleqa", "query": "In which year was the municipality of Murindó, Antioquia, Colombia, founded?", "answer_gold": "1835"}
+{"id": "ex160", "task": "simpleqa", "query": "Who was named the new editor-in-chief of The Manila Bulletin in May 2021, succeeding Dr. Crispulo Icban?", "answer_gold": "Loreto D. Cabañes"}
+{"id": "ex759", "task": "simpleqa", "query": "What day, month, and year was Eyþór Ingólfsson Melsteð born?", "answer_gold": "16 February 1994"}
+{"id": "ex295", "task": "simpleqa", "query": "Which Venetian artist painted the portrait of Maria Theresia Walburga Amalia Christina in 1730?", "answer_gold": "Rosalba Carriera"}
+{"id": "ex441", "task": "simpleqa", "query": "According to \"A Survey of London; Reprinted From the Text of 1603,\" in 1206, 1220, 1224, and 1243, Crown pleas were heard in the Tower of London, with William of York, Richard Passelew, Henry Bathe, and which other justice presiding?", "answer_gold": "Jerome of Saxton."}
+{"id": "ex44", "task": "simpleqa", "query": "On what day, month, and year did Floro Garrido, a Spanish retired footballer, die?", "answer_gold": "9 January 2012"}
+{"id": "ex735", "task": "simpleqa", "query": "In which year was Greta Garbo awarded the Litteris et Artibus royal medal?", "answer_gold": "1937"}
+{"id": "ex621", "task": "simpleqa", "query": "How thick was the sandstone reservoir interval in meters where the gas and condensate column was found in the Akoma-1X well?", "answer_gold": "20 m"}
+{"id": "ex358", "task": "simpleqa", "query": "What's the name of the airport identified with \"SKEJ\"?", "answer_gold": "Yariguies, Barrancabermeja, Colombia"}
+{"id": "ex438", "task": "simpleqa", "query": "Who was the first President of the Supreme Court of Chile?", "answer_gold": "José Gregorio Argomedo Montero"}
+{"id": "ex154", "task": "simpleqa", "query": "On what day, month, and year did the Mayor of Paterson, New Jersey, from 1967 to 1972 and again from 1975 until 1982, die?", "answer_gold": "24 August, 2023."}
+{"id": "ex568", "task": "simpleqa", "query": "How many U.S. patents did Chadwell O'Connor receive in his lifetime?", "answer_gold": "29"}
+{"id": "ex55", "task": "simpleqa", "query": "What were the day, month, and year when Twitter tested a new homepage and phased out the \"Old Twitter\"?", "answer_gold": "April 5, 2011"}
+{"id": "ex260", "task": "simpleqa", "query": "Who won the 2015 Maine State Pumpkin and Squash Weigh-Off, held at the Cumberland Fair?", "answer_gold": "Edwin Pierpont"}
+{"id": "ex554", "task": "simpleqa", "query": "What queen from RPDR is known for saying \"party\" as a reply to things?", "answer_gold": "Adore Delano"}
+{"id": "ex451", "task": "simpleqa", "query": "Between what dates was the Stanford University exhibition titled \"Eamon Ore-Giron: Non Plus Ultra\" on view? Please give me the full dates (month, day, and year).", "answer_gold": "23 September, 2021 to 20 February, 2022"}
+{"id": "ex197", "task": "simpleqa", "query": "What key signature was \"God is Good\" by Don Moen composed in?", "answer_gold": "D"}
+{"id": "ex81", "task": "simpleqa", "query": "In which year did Habiba Ghribi win the junior race of the Pan Arab Cross Country Championships?", "answer_gold": "2002"}
+{"id": "ex840", "task": "simpleqa", "query": "In which year did Sheikh Abdul Rashid, popularly known as Engineer Rashid (a Kashmiri politician), obtain a Bachelor of Science degree?", "answer_gold": "1988"}
+{"id": "ex324", "task": "simpleqa", "query": "What month and year did Green Was Greener release their album \"Love Divine\"?", "answer_gold": "May 2023"}
+{"id": "ex175", "task": "simpleqa", "query": "Who designed the software for the first transistor-based computer, Philco Transac S-2000?", "answer_gold": "Saul Rosen"}
+{"id": "ex61", "task": "simpleqa", "query": "Other than being a choreographer for the TV series In Living Color, what other job did Rosie Perez do on the show?", "answer_gold": "segment producer"}
+{"id": "ex134", "task": "simpleqa", "query": "In which year, on repeated requests from the student community of Ladakh, did Sonam Wangchuk (an Indian engineer, innovator, and education reformist) help launch the New Ladakh Movement (NLM), a social campaign and Ladakh's version of the Green Party, to work for sustainable education, environment, and economy?", "answer_gold": "2013"}
+{"id": "ex726", "task": "simpleqa", "query": "In which Regular Show episode (number, title, and season) does Mordecai see Pops naked?", "answer_gold": "Season 2, Episode 10 \"Brain Eraser\""}
+{"id": "ex934", "task": "simpleqa", "query": "What was the Hampstead, London, street address of art collector Margaret Gardiner's home?", "answer_gold": "35 Downshire Hill"}
+{"id": "ex269", "task": "simpleqa", "query": "Which season and episode of \"Saturday Night Live\" did Susan Lucci host?", "answer_gold": "Season 16, Episode 2"}
+{"id": "ex264", "task": "simpleqa", "query": "Blockhouse Island in Brockville has a statue of Con Darling, a local figure who is pushing a stroller. What is inside the stroller?", "answer_gold": "His pet chicken Myrtle"}
+{"id": "ex661", "task": "simpleqa", "query": "What day, month, and year did the experimental aircraft AirGeep II have its first flight?", "answer_gold": "February 15, 1962"}
+{"id": "ex963", "task": "simpleqa", "query": "Which high school did the architect Eleanor Manning O'Connor attend?", "answer_gold": "Lynn Classical High School"}
+{"id": "ex911", "task": "simpleqa", "query": "What is the effective total pixel count of my Sigma DP1 Quattro?", "answer_gold": "29MP"}
+{"id": "ex572", "task": "simpleqa", "query": "What health crisis did Bob Barker experience on May 30, 2022?", "answer_gold": "Stroke"}
+{"id": "ex753", "task": "simpleqa", "query": "What is the name of the organic compound that William Ramsay first formed in 1876 from acetylene and hydrogen cyanide in an iron tube furnace?", "answer_gold": "Pyridine"}
+{"id": "ex953", "task": "simpleqa", "query": "On what day, month, and year did Alexander Ratushnyak break the record by becoming second with PAQ8HP12, compressing enwik8 to 16,481,655 bytes and winning 1732 euros?", "answer_gold": "May 14, 2007"}
+{"id": "ex747", "task": "simpleqa", "query": "Which high school did the former Archbishop of Cape Town, Njongonkulu Winston Hugh Ndungane, attend when he completed his schooling in December 1958?", "answer_gold": "Lovedale High School"}
+{"id": "ex670", "task": "simpleqa", "query": "Specify the day, month, and year Canon introduced two new UHDgc 2/3-inch Portable Zoom Lenses designed for 4K UHD broadcast cameras.", "answer_gold": "April 2, 2019"}
+{"id": "ex771", "task": "simpleqa", "query": "What year did Jasper Johns commission Richard Serra to make a splash piece?", "answer_gold": "1969"}
+{"id": "ex556", "task": "simpleqa", "query": "What year did the chemist Pauline Gracia Beery Mack publish her work \"Colorfastness of Women's and Children's Wearing-Apparel Fabrics\"?", "answer_gold": "1942"}
+{"id": "ex500", "task": "simpleqa", "query": "How many people won the Arab Creativity Oscar before Mishary Alafasy?", "answer_gold": "0"}
+{"id": "ex535", "task": "simpleqa", "query": "In what year did Jacob Pieter Den Hartog become Professor Emeritus upon his retirement from the Massachusetts Institute of Technology?", "answer_gold": "1967"}
+{"id": "ex825", "task": "simpleqa", "query": "Who was the coach of Eintracht Frankfurt in 1970?", "answer_gold": "Erich Ribbeck"}
+{"id": "ex26", "task": "simpleqa", "query": "Which glacier is known as the \"Third Pole\"?", "answer_gold": "The Siachen Glacier"}
+{"id": "ex467", "task": "simpleqa", "query": "What was the first and last name of the child who won NBC's (National Broadcasting Company) promotional contest in 1950 to find the child who looked the most like TV star puppet Howdy Doody?", "answer_gold": "William Oltman"}
+{"id": "ex598", "task": "simpleqa", "query": "What is the name of the character in the Phantom Manor at Disneyland Paris that beckoned guests to \"hurry back\" before the 2019 renovation?", "answer_gold": "Melanie Ravenswood"}
+{"id": "ex755", "task": "simpleqa", "query": "What were the first, middle, and last names of the second son of Amadeus Mozart?", "answer_gold": "Karl Thomas Mozart."}
+{"id": "ex721", "task": "simpleqa", "query": "Who became the winner of the first-ever women's event in the Nash Cup in Canada?", "answer_gold": "Maria Toorpakai Wazir"}
+{"id": "ex507", "task": "simpleqa", "query": "What actor appears in the playbill of Norman Rockwell's illustration \"Family Night Out\"?", "answer_gold": "Charlie Chaplin"}
+{"id": "ex765", "task": "simpleqa", "query": "Which patch reduced the cost of the Leather Whip from 15 gold to 10 gold in Terraria?", "answer_gold": "1.4.4"}
+{"id": "ex52", "task": "simpleqa", "query": "From what year to what year did the Ethiopian politician Billene Seyoum Woldeyes study International Relations at the University of British Columbia, Vancouver?", "answer_gold": "2004-2008"}
+{"id": "ex679", "task": "simpleqa", "query": "What is the name of the man who became the third Black man to serve as a Portland city commissioner in Oregon?", "answer_gold": "Mingus Ulysses Mapps"}
+{"id": "ex991", "task": "simpleqa", "query": "Who inaugurated the INOX Gold Multiplex in Srinagar, Kashmir?", "answer_gold": "Lieutenant Governor Manoj Sinha"}
+{"id": "ex190", "task": "simpleqa", "query": "What EP did Rosalía release in 2019?", "answer_gold": "Fucking Money Man"}
+{"id": "ex889", "task": "simpleqa", "query": "Who was Savannah Churchill's second husband?", "answer_gold": "Jesse Johnson"}
+{"id": "ex540", "task": "simpleqa", "query": "Who was awarded the Emerging Artist Award from the Women's Caucus for Art in New York in 2022?", "answer_gold": "Ashley January"}
+{"id": "ex542", "task": "simpleqa", "query": "What is the name of the sole survivor of the Busy Bee Congo 2019 crash?", "answer_gold": "Muma Emmanuel"}
+{"id": "ex186", "task": "simpleqa", "query": "Who plays Emmanuel Adamu in Season 2 of \"The Bear\"?", "answer_gold": "Robert Townsend"}
+{"id": "ex627", "task": "simpleqa", "query": "What was the tenth-ranked song on the 2021 Rolling Stone's \"The 500 Greatest Songs of All Time\" list?", "answer_gold": "\"Hey Ya!\" by Outkast"}
+{"id": "ex219", "task": "simpleqa", "query": "What was Janice Burgess put in charge of when she volunteered at the public television station WQED?", "answer_gold": "Craft services"}
+{"id": "ex869", "task": "simpleqa", "query": "On which day, month, and year did Sajood Sailani (a Kashmiri painter) die?", "answer_gold": "17 November 2020."}
+{"id": "ex315", "task": "simpleqa", "query": "At which university did the 24th Chief Justice of India, Lalit Mohan Sharma, study B.A. Hons.?", "answer_gold": "Patna University"}
+{"id": "ex662", "task": "simpleqa", "query": "What day, month, and year did David Spence Thomson (New Zealand politician) pass away?", "answer_gold": "25 October, 1999"}
+{"id": "ex744", "task": "simpleqa", "query": "What was the name of the company that sponsored BraviSEAmo! at Tokyo DisneySea from 2004 to 2010?", "answer_gold": "NTT DoCoMo"}
+{"id": "ex569", "task": "simpleqa", "query": "In what month and year did Eric Xing join the Mohamed bin Zayed University of Artificial Intelligence?", "answer_gold": "January 2021"}
+{"id": "ex795", "task": "simpleqa", "query": "In which season and episode of Peaky Blinders does John get married?", "answer_gold": "Season 1, Episode 1.4"}
+{"id": "ex47", "task": "simpleqa", "query": "What is the name of the man who discovered 37 of the 75 non-prismatic uniform polyhedra in 1878?", "answer_gold": "Albert Badoureau"}
+{"id": "ex563", "task": "simpleqa", "query": "Who was Christopher Hornsrud's Minister of Justice and the Police when he formed his Labour Party cabinet in 1928?", "answer_gold": "Cornelius Holmboe"}
+{"id": "ex235", "task": "simpleqa", "query": "In which season and episode of South Park does Stan ask why dogs have cold noses?", "answer_gold": "Season 2 Episode 3: \"Ike's Wee Wee\""}
+{"id": "ex810", "task": "simpleqa", "query": "In which year did Hossein Baharvand, an Iranian stem cell and developmental biologist, receive the Mustafa Prize?", "answer_gold": "2019"}
+{"id": "ex586", "task": "simpleqa", "query": "In what year did Dr. Paris Pismis found the astrophysics program at the National Autonomous University of Mexico?", "answer_gold": "1955"}
+{"id": "ex443", "task": "simpleqa", "query": "What was the name of the Crayola color with hexadecimal #E58E73?", "answer_gold": "Middle Red"}
+{"id": "ex342", "task": "simpleqa", "query": "What is the name of the Welsh nurse who specializes in palliative care and was elected Fellow of the Learned Society of Wales in 2011?", "answer_gold": "Mari Lloyd-Williams"}
+{"id": "ex626", "task": "simpleqa", "query": "In which three states did members of the storm chasing and spotting communities coordinate a GPS-based tribute to spell out the initials of Tim Samaras, Paul Samaras, and Carl Young on June 2nd, following the 2013 El Reno tornado?", "answer_gold": "North Dakota, South Dakota, Nebraska"}
+{"id": "ex947", "task": "simpleqa", "query": "'The Waters Reglitterized' by Laurie Anderson was exhibited during what year?", "answer_gold": "2005"}
+{"id": "ex13", "task": "simpleqa", "query": "Marc Julian Bradley, the first black Republican to serve in the Wisconsin Senate and only the second black Republican to serve in the Wisconsin Legislature, was born in 1981 and graduated from which high school?", "answer_gold": "La Crosse Central High School"}
+{"id": "ex945", "task": "simpleqa", "query": "Where was the first \"All-India Ijtema of Jamaat-e-Islami\" held?", "answer_gold": "Pathankot"}
+{"id": "ex583", "task": "simpleqa", "query": "Who was the 14th Chief Justice of Kenya?", "answer_gold": "David Kenani Maraga"}
+{"id": "ex818", "task": "simpleqa", "query": "What is the surname of the individual who won the Gibson-Fawcett Award in 2020?", "answer_gold": "Casiraghi"}
+{"id": "ex768", "task": "simpleqa", "query": "Under what name did FontSite release a digital version of Sabon?", "answer_gold": "Savoy"}
+{"id": "ex464", "task": "simpleqa", "query": "What was the length of Amal Kumar Sarkar's tenure as Chief Justice of India in days?", "answer_gold": "105 days"}
+{"id": "ex917", "task": "simpleqa", "query": "During which years did Pedro Antonio de Aragón serve as Viceroy of Catalonia?", "answer_gold": "1642-1644"}
+{"id": "ex292", "task": "simpleqa", "query": "What is the duo name of the singers that Clint Ballard Jr. discovered in 1957 and became their manager?", "answer_gold": "Kalin Twins"}
+{"id": "ex108", "task": "simpleqa", "query": "What is the wheel diameter of the British Rail Class 92 in meters?", "answer_gold": "1.14 m"}
+{"id": "ex918", "task": "simpleqa", "query": "In what year did Tom Limoncelli and Christine Hogan win the LISA Outstanding Achievement Award from USENIX?", "answer_gold": "2005"}
+{"id": "ex202", "task": "simpleqa", "query": "How many biological children did Isadora Duncan have?", "answer_gold": "3"}
+{"id": "ex971", "task": "simpleqa", "query": "In which month and year was Indira Sundaram, the younger sister of Amrita Sher-Gil (a Hungarian-Indian painter), born?", "answer_gold": "March 1914"}
+{"id": "ex18", "task": "simpleqa", "query": "On what day in 2022 was the Ministry of Culture and Equality (Norway) established?", "answer_gold": "1st January"}
+{"id": "ex692", "task": "simpleqa", "query": "What song's music video did Metal Injection rank at number 9 on the list of Top 15 Metal Viral Videos of the Year on December 8, 2011?", "answer_gold": "ド・キ・ド・キ☆モーニング[ Doki Doki☆Morning ] by BABYMETAL"}
+{"id": "ex56", "task": "simpleqa", "query": "What song is playing at the beginning of \"Full Leather Jacket\" of The Sopranos?", "answer_gold": "\"Baker Street\" by Gerry Rafferty"}
+{"id": "ex635", "task": "simpleqa", "query": "What day, month, and year was Carrie Underwood's album \"Cry Pretty\" certified Gold by the RIAA?", "answer_gold": "October 23, 2018"}
+{"id": "ex924", "task": "simpleqa", "query": "Which female chemist was awarded the Garvan–Olin Medal in 1952?", "answer_gold": "Gladys A. Emerson"}
+{"id": "ex669", "task": "simpleqa", "query": "What month and year did the New Brighton Pier in Christchurch, New Zealand, reopen following earthquake repairs in 2017?", "answer_gold": "May 2018"}
+{"id": "ex418", "task": "simpleqa", "query": "In what year was Philippe Flajolet awarded the Grand Prix Scientifique by the Union des Assurances de Paris?", "answer_gold": "1986"}
+{"id": "ex74", "task": "simpleqa", "query": "In which city did Pakistan hockey’s icon Brig. (r) Abdul Hamid Hamidi take his last breath?", "answer_gold": "Rawalpindi"}
+{"id": "ex45", "task": "simpleqa", "query": "On what day, month, and year was the actor and singer Corbin Bleu's portrait added to the Broadway Wall of Fame at Tony's Di Napoli restaurant in New York?", "answer_gold": "March 16, 2010"}
+{"id": "ex793", "task": "simpleqa", "query": "By whom was Rabab, a famous musical instrument, introduced in Kashmir?", "answer_gold": "Zain-ul-Abidin"}
+{"id": "ex592", "task": "simpleqa", "query": "How many bottles and glasses are depicted in \"The Day After,\" Munch's painting in number of each?", "answer_gold": "2 glasses and 2 bottles"}
+{"id": "ex634", "task": "simpleqa", "query": "What was the crater on Mercury named after Kurt Vonnegut referred to in scientific literature prior to its naming?", "answer_gold": "e5"}
+{"id": "ex539", "task": "simpleqa", "query": "In which city was John Gilbert Layton raised?", "answer_gold": "Hudson"}
+{"id": "ex654", "task": "simpleqa", "query": "Who set the world record for the longest time spent in a snow globe in 2007?", "answer_gold": "Ben Eckerson"}
+{"id": "ex69", "task": "simpleqa", "query": "Until what month and year did Gerald Ford serve as the Honorary Grand Master of the International Supreme Council, Order of DeMolay?", "answer_gold": "January 1977"}
+{"id": "ex561", "task": "simpleqa", "query": "Who was the commencement speaker at the Massachusetts Institute of Technology (MIT) in 1994?", "answer_gold": "His Highness Karim Aga Khan IV"}
+{"id": "ex206", "task": "simpleqa", "query": "Which art and cultural movement was Edward Frank James a passionate supporter of?", "answer_gold": "Surrealism"}
+{"id": "ex824", "task": "simpleqa", "query": "What year did the International School of Athens get renamed from TASIS?", "answer_gold": "2004"}
+{"id": "ex272", "task": "simpleqa", "query": "What is the title in French of Dame Margot's debate song (jeu parti) in which she debates Dame Maroie?", "answer_gold": "\"Je vous pri, dame Maroie\""}
+{"id": "ex618", "task": "simpleqa", "query": "What is the boiling point of the element dysprosium in Fahrenheit?", "answer_gold": "4,653 °F"}
+{"id": "ex469", "task": "simpleqa", "query": "Who performed the theme song for the 1989 Leeds International Film Festival opener *Shirley Valentine*?", "answer_gold": "Patti Austin"}
+{"id": "ex620", "task": "simpleqa", "query": "In which Tokyo venue was P-Model's live album *Pause* recorded?", "answer_gold": "Hibiya Open-Air Concert Hall"}
+{"id": "ex938", "task": "simpleqa", "query": "Who originally recorded the scientific name of the white-headed duck as *Anas leucocephala* in 1769?", "answer_gold": "Giovanni Antonio Scopoli"}
+{"id": "ex708", "task": "simpleqa", "query": "Who won the Kalinga Prize for the Popularization of Science in 1987?", "answer_gold": "Marcel Roche"}
+{"id": "ex696", "task": "simpleqa", "query": "On what day, month, and year was Leon R. Rohde, a German road and track cyclist, born?", "answer_gold": "10 May 1995"}
+{"id": "ex322", "task": "simpleqa", "query": "What day, month, and year did the actor Dylan Sprouse marry Barbara Palvin?", "answer_gold": "15 of July of 2023"}
+{"id": "ex873", "task": "simpleqa", "query": "In which year did Anil Biswas (an Indian communist politician) join the Krishnagar Government College, come under the influence of Marxist leaders like Harinarayan Adhikari and Dinesh Mazumdar, and also become an active member of the Students' Federation of India?", "answer_gold": "1961"}
+{"id": "ex815", "task": "simpleqa", "query": "What is the name of the ballet Valery Matveevich Panov created for the Istanbul Devlet Ballet in 1988?", "answer_gold": "Cléopâtre"}
+{"id": "ex176", "task": "simpleqa", "query": "How far (in km) is Karbala from Baghdad?", "answer_gold": "88 kilometers"}
+{"id": "ex253", "task": "simpleqa", "query": "What year was Kara Walker elected to be an Honorary Royal Academician at the Royal Academy of Arts in London?", "answer_gold": "2019"}
+{"id": "ex472", "task": "simpleqa", "query": "How many spider monkeys escaped their enclosure at Orana Park in Christchurch, New Zealand, in November 2014?", "answer_gold": "5"}
+{"id": "ex122", "task": "simpleqa", "query": "What school was Aleister Crowley first sent to at the age of 8?", "answer_gold": "H. T. Habershon's evangelical Christian boarding school"}
+{"id": "ex609", "task": "simpleqa", "query": "What year was the municipality of Cómbita, Boyacá, Colombia, founded?", "answer_gold": "1586"}
+{"id": "ex362", "task": "simpleqa", "query": "At what age did Natalia Dmitriyevna Shpiller pass away?", "answer_gold": "85"}
+{"id": "ex853", "task": "simpleqa", "query": "During what year did Tatsuo Miyajima have his first solo exhibition?", "answer_gold": "1983"}
+{"id": "ex19", "task": "simpleqa", "query": "Which scientist received the William Henry Twenhofel Medal in 1978?", "answer_gold": "Carl Owen Dunbar"}
+{"id": "ex680", "task": "simpleqa", "query": "What is the name of the naturalist who first described the sharpbill under the binomial name *Oxyrhuncus cristatus* in 1821?", "answer_gold": "William John Swainson"}
+{"id": "ex319", "task": "simpleqa", "query": "As a child, at what temple did Sesshū Tōyō enter the Buddhist community?", "answer_gold": "Hofukuji temple"}
+{"id": "ex820", "task": "simpleqa", "query": "During which period did William Butts Ittner serve as the President of the St. Louis Chapter of the American Institute of Architects?", "answer_gold": "1893 to 1895"}
+{"id": "ex756", "task": "simpleqa", "query": "What river is the Kokosing River a tributary of?", "answer_gold": "Walhonding River"}
+{"id": "ex821", "task": "simpleqa", "query": "What character did Chip Fields play in \"J.J.'s New Career, Part 2\" on Good Times?", "answer_gold": "Rochelle"}
+{"id": "ex962", "task": "simpleqa", "query": "On what day, month, and year was William Hodgson \"Hod\" Stuart suspended from the league before the start of the 1905–06 season?", "answer_gold": "11 December 1905"}
+{"id": "ex414", "task": "simpleqa", "query": "When, as in day, month, and year, was \"Stolen Mic's Dumb Kid\" released?", "answer_gold": "Dec 8, 2020"}
+{"id": "ex910", "task": "simpleqa", "query": "What month, day, and year did Ciara perform at the Joy Theater in New Orleans for her Jackie Tour?", "answer_gold": "May 19, 2015"}
+{"id": "ex357", "task": "simpleqa", "query": "What were the month and year when the then-British Prime Minister David Cameron visited Infosys HQ in Bangalore and addressed Infosys employees?", "answer_gold": "July 2010"}
+{"id": "ex685", "task": "simpleqa", "query": "What is the name of the chemist who fully developed the aquarium principle in 1850, explaining that plants added to water in a container would give off enough oxygen to support animals, as long as the number of animals did not grow too large?", "answer_gold": "Robert Warington"}
+{"id": "ex716", "task": "simpleqa", "query": "What is the name of the multituberculate mammal of early Paleocene (Puercan 3) age from the Western Interior of North America, discovered in 2021 in Denver Basin, Colorado?", "answer_gold": "Taeniolabis taoensis"}
+{"id": "ex518", "task": "simpleqa", "query": "Who was the father of the Russian stage actress and singer \"Baroness Olga Vadimovna von Root?\"", "answer_gold": "Baron Vadim Nikolayevich von Root"}
+{"id": "ex67", "task": "simpleqa", "query": "How many corners did Barcelona take in the Champions League semi-final match between Barcelona and Milan on April 27, 2006?", "answer_gold": "3"}
+{"id": "ex922", "task": "simpleqa", "query": "The song \"The Hawk of Lebanon\" is about which Hezbollah leader?", "answer_gold": "Hassan Nasrallah"}
+{"id": "ex409", "task": "simpleqa", "query": "During which year of the International São Paulo Biennial in Brazil was Kara Walker the United States representative?", "answer_gold": "2002"}
+{"id": "ex987", "task": "simpleqa", "query": "In which Rhode Island town was Shaker musician Ruth Mildred Barker born?", "answer_gold": "Providence"}
+{"id": "ex841", "task": "simpleqa", "query": "In which NYC borough was pharmacist David Morris Kern born?", "answer_gold": "Manhattan"}
+{"id": "ex436", "task": "simpleqa", "query": "Who classified the Golden Temple as being a synthesis of Islamic and Hindu architectural styles, but also observed that the structure has its unique characteristics and inventions?", "answer_gold": "Percy Brown"}
+{"id": "ex112", "task": "simpleqa", "query": "In which version of React was the switch from using the id attribute to data-reactid to track DOM nodes implemented?", "answer_gold": "v0.4.0"}
+{"id": "ex374", "task": "simpleqa", "query": "What is the population of Honda, a town and municipality in the Tolima department of Colombia, as of the 2018 census?", "answer_gold": "24,693"}
+{"id": "ex935", "task": "simpleqa", "query": "What title did the Royal Academy of Arts appoint to Cornelia Parker in 2010?", "answer_gold": "Officer of the Order of the British Empire (OBE)"}
+{"id": "ex885", "task": "simpleqa", "query": "Which valley is known as the \"Golden Crown of Kashmir\"?", "answer_gold": "Breng Valley"}
+{"id": "ex673", "task": "simpleqa", "query": "In what year did Pipilotti Rist receive the 'Renta Preis of the Kunsthalle Nürnberg' for the first time?", "answer_gold": "1997"}
+{"id": "ex780", "task": "simpleqa", "query": "Who was the first entomologist to describe _Amata leucacma_?", "answer_gold": "Edward Meyrick"}
+{"id": "ex210", "task": "simpleqa", "query": "Who was Mehta Basti Ram's great-granddaughter who went on to become the first woman member of parliament from Jammu and Kashmir?", "answer_gold": "Krishna Mehta"}
+{"id": "ex714", "task": "simpleqa", "query": "Which district court in Norway was politician Nikolai Christian Grove Prebensen a deputy judge from 1878 to 1881?", "answer_gold": "Romsdal District Court"}
+{"id": "ex401", "task": "simpleqa", "query": "Which year did the architect Mary Almy work on Garland Junior College?", "answer_gold": "1937"}
+{"id": "ex316", "task": "simpleqa", "query": "Who was declared the first winner of the Hutter Prize and awarded 3,416 euros?", "answer_gold": "Alexander Ratushnyak"}
+{"id": "ex944", "task": "simpleqa", "query": "In Season 7 of RPDR, what song did Katya lip sync to on the episode she was eliminated?", "answer_gold": "\"Roar\" by Katy Perry"}
+{"id": "ex369", "task": "simpleqa", "query": "What was the name of the company that gave a second analysis of the photo with a presumed Tara Calico and a young boy?", "answer_gold": "The Los Alamos National Laboratory"}
+{"id": "ex809", "task": "simpleqa", "query": "What were the year and month when Instagram also began to pilot the removal of the \"Following\" tab from the app, which had allowed users to view a feed of the likes and comments made by users they follow?", "answer_gold": "August 2019"}
+{"id": "ex651", "task": "simpleqa", "query": "On what day, month, and year was Kommunistisk Forbund founded?", "answer_gold": "21 January 1973"}
+{"id": "ex393", "task": "simpleqa", "query": "In which month and year did Apollo 14 pilot Edgar Mitchell and Apollo 17 geologist Harrison Schmitt, among other noted Mars exploration advocates, publish an anthology of Mars-to-Stay architectures titled \"A One Way Mission to Mars: Colonizing the Red Planet\"?", "answer_gold": "March 2011"}
+{"id": "ex341", "task": "simpleqa", "query": "What are the year and month when Europe approved nirsevimab?", "answer_gold": "November 2022"}
+{"id": "ex845", "task": "simpleqa", "query": "What were the names of the three announcers of the radio show \"The American Album of Familiar Music\"?", "answer_gold": "André Baruch, Howard Claney, and Roger Krupp."}
+{"id": "ex794", "task": "simpleqa", "query": "What was the cause of death for Tom Van Meter, a former member of the Ohio General Assembly?", "answer_gold": "Cancer"}
+{"id": "ex170", "task": "simpleqa", "query": "What are the season number, episode number, and title of the animated series \"Avatar: The Last Airbender\" in which the history of the city Omashu is explained?", "answer_gold": "Season 2 Episode 2 The Cave of Two Lovers"}
+{"id": "ex750", "task": "simpleqa", "query": "How many minutes and seconds is Karan Aujla's song \"It Ain't Legal\"?", "answer_gold": "3:34"}
+{"id": "ex600", "task": "simpleqa", "query": "What year did Elizabeth Esteve-Coll become the first female director of the University of Surrey Library?", "answer_gold": "1982"}
+{"id": "ex585", "task": "simpleqa", "query": "What is the name of Swarat Chaudhuri's thesis that won the 2007 John C. Reynolds Doctoral Dissertation Award?", "answer_gold": "Logics and Algorithms for Software Model Checking"}
+{"id": "ex375", "task": "simpleqa", "query": "What award did El Anatsui receive in 2008?", "answer_gold": "Visionaries Award, Museum of Arts and Design"}
+{"id": "ex727", "task": "simpleqa", "query": "What years did John Edward Broadbent serve as the vice-president of Socialist International?", "answer_gold": "Between 1979 – 1989"}
+{"id": "ex547", "task": "simpleqa", "query": "What was the name of the location where the stone came from to replace the 199 wooden steps at Whitby Abbey in 1774?", "answer_gold": "Sneaton"}
+{"id": "ex948", "task": "simpleqa", "query": "Who was known professionally as Lord Hummingbird?", "answer_gold": "Albert Ribeiro"}
+{"id": "ex633", "task": "simpleqa", "query": "What was Manny Ramirez's OBP during the '04 World Series?", "answer_gold": ".500"}

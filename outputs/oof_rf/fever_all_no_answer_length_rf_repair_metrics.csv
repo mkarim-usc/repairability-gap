@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+fever,repair,rf,all_no_answer_length,3000,646,0.21533333333333332,0.5575938196232748,0.5314726639041645,0.5829038769820601,0.27730559628231183,0.24990412078370108,0.3083202004041011,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw|u_sc|u_judge|u_logprob|u_content|u_length|cost_tokens|latency_ms

@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+simpleqa,repair,logistic,all_no_answer_length,3000,595,0.19833333333333333,0.5290120372473313,0.5035699701870973,0.5544166889936252,0.20710563773382412,0.18825082961571513,0.22935914293401444,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw|u_sc|u_judge|u_logprob|u_content|u_length|cost_tokens|latency_ms

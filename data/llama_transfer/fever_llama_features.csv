@@ -1,0 +1,2377 @@
+id,dataset,task,query,answer_gold,answer_gold_norm,baseline_prediction,baseline_prediction_norm,strong_prediction_norm,baseline_correct,strong_correct,repair,hurt,net_gain,net_gain_positive,strong_candidate_count,baseline_answer_length,vote_share,vote_margin,entropy,disagreement_flag,n_unique_answers,n_total_candidates,p_err_raw,u_sc,u_judge,u_logprob,u_content,u_length,cost_tokens,latency_ms
+134188,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Dolmayan was born in 1973.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+144386,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Papua was formerly a dead body.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+181210,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw's writer was Kurt Sutter.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2389,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times is a newspaper.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13504,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Tim McGraw acted alongside Reese Witherspoon.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+56893,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Omar Khadr was declared innocent.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4351,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kendall Jenner is a person.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+159706,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edgar Wright is a person.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+23081,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Exit the King is a show.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9718,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Leonard Nimoy narrated a computer game.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+111170,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: One of the founders of San Diego Comic-Con was Chevron.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+118126,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michigan is a U.S. currency.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+145465,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Greek language is spoken in the Mediterranean.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+121847,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Internet access is the ability to connect to the internet.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+68743,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Frusciante is a Christian.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+182289,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Saturn Corporation is a registered trademark in Tokyo.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+187321,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Diana, Princess of Wales got married on August 28, 1996.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+178168,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The World Trade Center is still standing.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+116404,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bengal tiger was subordinated by someone other than R. I. Pocock.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+211289,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Closer's final season was its most-watched season.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+79366,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount is related to an Abrahamic religion.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+185174,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Only Live Twice is a Bond film.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+528,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Musala is 2,925 meters.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,NOT ENOUGH INFO,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+109612,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stomp the Yard features Columbus Short in a leading role.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+211275,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Closer was a cable drama.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+49848,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Magic Johnson played for the Lakers.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+116709,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bank of America has daycare centers.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+53367,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trouble with the Curve is only a podcast.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+43411,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Independent Spirit Awards are held on a day of the week.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113786,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kate Walsh was on an ABC television drama in 1999.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+123544,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: David Packouz was born in 1981.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,0,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+13085,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Paul is a two-time Olympic gold winner.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+104632,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: EA Black Box was a coach.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+107589,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kenny Chesney is involved in music.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+136928,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Big Country is a 1984 film.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+124277,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Love Club EP is by Lorde.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+73404,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hinduism has a epistemological view of the universe.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+185184,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Only Live Twice is the first Bond movie with the director Lewis Gilbert.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+42072,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Belong with Me is an album.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+69462,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths is English and Scottish.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+185727,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mani Ratnam makes films.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+73329,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Muscarinic acetylcholine receptors exist in the cell membranes of other cells.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+190657,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alan White was an Ambassador from California to Boston.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+171647,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dave Gibbons is an Indian comic book artist.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+185417,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: CHiPs is a film.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+58416,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ludwig van Beethoven was part of the 1969 Yankees.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+80970,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Aristotle never visited Athens.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+60819,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Andrew Kevin Walker was shunned by the BAFTA for his screenwriting.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+29953,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A Milli is a song by a jazz recording artist.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+116159,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kerplunk was Green Day's third album with Tré Cool as their drummer.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+102285,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Lithuanians are a power group.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+32162,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sebastian Vettel has a cat.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+190171,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Oscar de la Hoya retired from fighting in 1990.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+34032,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A. P. J. Abdul Kalam was given money by the Bharatiya Janata Party.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+55259,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Elizabeth of York married the queen.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+23742,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: I Kissed a Girl is part of Katy Perry's second studio jazz album.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+88910,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Beguiled is based on a novel from 1987.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+58918,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Apple Inc. designed the IPhone 4.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+138910,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Yugoslavia existed.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+172090,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Selena Gomez & the Scene's first record was put out in September.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+189861,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Augustus Prew's father was a photographer.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+194187,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jeb Bush's maternal parent is Barbara Bush.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+99706,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jonah Hill made $16 million dollars in France.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+174871,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Alfred P. Murrah Federal Building was located in Downtown Oklahoma City, Oklahoma.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+130946,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rabies is a foodborne illness.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+103084,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Zoe Saldana died in 1958.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+170004,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Brat Pack is a nickname for dogs.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9532,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Younger premiered in 2015.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+212314,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mary-Kate Olsen and Ashley Olsen are designers.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+86645,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Noel Fisher portrayed Harry Potter.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+211869,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: See.SZA.Run incorporates contemporary urban political concerns.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+220972,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Group of 15 includes Argentina.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+187390,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rob McElhenney plays the character Mac on It's Always Sunny in Philadelphia.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+64770,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Phoenix, Arizona is a Canadian province.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+117695,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Fidel Castro transferred his responsibilities to his sister.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+91135,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Uranium-235 was discovered by a Canadian-American squid.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+172467,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Matteo Renzi was born on January 11th, 1975 in a log cabin.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+148211,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gamal Abdel Nasser's only funeral was in Britain.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+89707,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There is a 2007 film called P.S I Love You (film).
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+223352,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Disaster Artist (film) is 8 years old.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+96878,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: IMDb is not a website.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+90639,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Macklemore is a baseball fan.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+215126,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Private Lives is a comedy by an American playwright.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+120185,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bones is produced by Dick Wolf.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7419,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Faroe Islands existed.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+164103,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Annie is a only a painting.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,NOT ENOUGH INFO,1,0,0,1,-1,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+66075,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Saw franchise is a collection of bugs.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,0,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+128709,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Coeliac disease may not result in increased risk of early death.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+161568,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Baz Luhrmann has a 2008 film mainly about monkeys.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+1931,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Team Fortress 2 development was led by John Cook.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+131670,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael Hutchence has yet to die.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+32779,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Life is American.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+213955,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gray Matter Interactive Studios, Inc. was a computer game developer founded in 1995.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+158244,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The 2003 NCAA Division I Men's basketball Tournament involved only one school.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+86913,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Television series were produced by Ekta Kapoor.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+23961,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Creedence Clearwater Revival had John Fogerty as lead vocalist and guitarist.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+204457,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Brad Wilk died before starting his career as a drummer.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7286,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Croatia is incapable of rendering services.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+173675,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Moesia excluded Romanian Dobrudja.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,0.3333333333333333,0.0,1.0986122886651097,1.0,3.0,3.0,0.6666666666666667,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+92801,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hinduism has a cosmological view that the universe is in a cycle of creation and destruction.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+102312,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Daenerys Targaryen's older brother and only living relative is named Viserys.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+80205,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Reign Over Me was released in 2017.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+144429,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Riverdale is a revival.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+93082,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edmund H. North was an American citizen.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+128843,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Petyr Baelish is not a real character.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,0,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+83197,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Martin Van Buren was exclusively unelected.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+177160,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Invasion literature was influential in Britain.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+135627,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alberto Contador was found guilty of a doping offense in 2012.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+195234,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kevin Bacon was in a film directed by Patty Jenkins.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+94920,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Mighty Ducks was produced by an American film director.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+68375,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Robinson Crusoe on Mars was distributed by Paramount Pictures in 2007.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+198421,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Arthur Schopenhauer died in 1788.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+89156,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Doxycycline may cause teeth to change color in children.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+109024,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Damian Lewis plays Nicholas Brody.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+211771,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rian Johnson wrote Brick (film).
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+151333,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Caroline Kennedy is a person.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+181195,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw was released in 2015 by Lionsgate.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59979,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Gettysburg Address was delivered by someone who was assassinated.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+122190,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ian Gillan is a jazz songwriter.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+88763,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ares is not an Olympian.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+144018,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: On June 1, 2007, Knocked Up was released.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+93339,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Hindu Kush refers only to a strain of marijuana.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+215209,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Gatins starred in Dreamer (2005 film).
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+34249,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: ASAP Rocky is a music video director.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+15913,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sheryl Lee reprised her role of Laura Palmer.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+172325,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Scream 2 is a German film.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+195837,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jeong Hyeong-don is Japanese.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+159694,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edgar Wright is an actor.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+185228,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Home for the Holidays stars a producer.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+201079,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Regina King has received an award nomination.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+164986,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Polar bears are classified as endangered.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+182279,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Saturn Corporation was established in April.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+50939,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Independent Spirit Awards are held in California.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+114659,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jack Falahee has a middle name.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+67189,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Blue Jasmine is a film.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+31105,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Therasia is a recipe.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+34111,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A Dravidian language is what Fidaa is in.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+77730,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bob Ross was not a painter.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18835,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rhythm Nation was covered by an American singer, and songwriter Crystal Kay.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+90792,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alcoholic drink is one of the most widely used recreational drugs in the rope.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+10450,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: David Attenborough served as the program director for BBC Television.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+119580,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John DiMaggio has yet to do any voice-over work.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+154989,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Poldark has three series.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,NOT ENOUGH INFO,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+54077,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Hundred Years' War includes the Civil War.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,SUPPORTS,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+160054,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Levoamphetamine changes concentration.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+133303,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: French Indochina was in a subregion.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+151483,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Roberto Orci worked with others.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+125577,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ron Dennis is unemployed.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+139365,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ron Dennis is the owner of Absolute Taste.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+23496,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Netscape Navigator was a web browser.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+14367,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael Hutchence died on November 12th, 1997.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+37827,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Doxycycline may cause teeth to augment color.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18086,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Red is by Little Mix.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+132352,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths was born in an inner city area of Boston.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+131650,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Nottingham Forest F.C. refuse to play soccer.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+207317,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There is a form of strategically spreading false or misleading information called military deception.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+75554,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Homo sapiens are considered of most concern on the IUCN Red List.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+121757,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Roberto Orci was uninvolved with the writing of Star Trek Into Darkness.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48328,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Antigua is an airport.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+79881,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Castlevania is a video game.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+63093,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Charles de Gaulle was a leader.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+69699,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Deighton was healthy his entire life.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7419,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Faroe Islands existed.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+136131,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times has been printed since 1785.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6916,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Underdog features the voice talents of Angelina Jolie.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+217193,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A monk practices a lifestyle characterized by abstinence from worldly pleasures.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+55279,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Helmand Province contains a city.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+37234,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A View to a Kill is a title.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20317,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths was born in an inner metropolis area.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113505,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bahamas is a city.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113748,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Amancio Ortega is a politician.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113724,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Cordilleran Ice Sheet periodically covered large parts of Africa.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+166847,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Drake Bell released an extended play in 2011.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+116464,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Watertown, Massachusetts is a city in Suffolk County.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+171615,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dave Gibbons was born on April 14.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+90469,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jenna Jameson has only been in newspaper advertising.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+95159,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ricardo Montalbán was Mexican politician.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+181620,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: WGBH-TV is an American television station.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+201450,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A dynamic web page is generated by a computer application.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+182919,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The cinematography of Far from the Madding Crowd was by an Italian cinematographer.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+105953,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Joe Walsh was written on the official roster of an organization in 1998.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,NOT ENOUGH INFO,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+11665,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A near-Earth object is not a dwarf planet.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,1,0,0,1,-1,0,1,3,0.3333333333333333,0.0,1.0986122886651097,1.0,3.0,3.0,0.6666666666666667,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+206453,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Uta Hagan passed away on June 12th, 1919.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+194222,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mike Friedrich is only German.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+105298,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bonobos live north of the river.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+98406,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gin derives its main flavour from snow.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+29534,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount has nothing to do with an Abrahamic religion.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+107503,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Harold Macmillan avoided political involvement.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+225295,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michaela Watkins full name is Michaela Suzanne Watkins.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+19111,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Justin Chatwin is an actor.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+215854,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jerome Flynn's legal middle name is Patrick.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7757,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ragtime is the final film appearance of James Cagney.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+156222,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The SpongeBob SquarePants Movie only stars Donald Trump.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+170414,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael Vick has only ever played the sport of golf.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+64400,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Uranium-235 was discovered by at least one physicist.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+63976,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Little Dorrit was originally published in Guam.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+21722,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kareem Abdul-Jabbar is a Virginian.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+183459,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: King Henry III of France was assassinated by a Catholic fanatic.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+198034,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The New York City Landmarks Preservation Commission consists of 11 commissioners, including three architects.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7757,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ragtime is the final film appearance of James Cagney.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+99039,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Ellen Show was created by an Australian comedian.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+58735,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Robert Palmer (writer) has yet to write for a newspaper.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+129558,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mandy Moore is not a musician.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+138832,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Melancholia was directed solely by an American gymnast.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+224195,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The 66th Primetime Emmy Awards was hosted by the host of a show.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+78244,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There is a drama film called Jackie (2016 film).
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+190153,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: In 1995 Oscar de la Hoya was named Fighter of the Year.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+41935,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trollhunters was created by Ron Howard.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+126747,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Keegan-Michael Key played a character.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+42709,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Duff McKagan refused to ever be a musician.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+44605,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Zoe Saldana has always been unemployed.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+181205,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw is only a sports drama book.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+221132,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ted Cruz is from the United States.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+17374,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John DiMaggio had a role on Teen Titans.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+75629,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Seohyun acts.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+174580,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Artpop only sold about 100,000 copies.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+37400,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: General Motors had non-automotive brands.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+110276,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stanley Williams is currently a college student in 2017.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+154142,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Garden State was at a festival that takes place in Honolulu, Hawaii.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+39185,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Love Club EP isn't long enough to qualify as an album.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,SUPPORTS,0,0,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+99370,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Little Dorrit is a short story by Charles Dickens.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+195011,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Girl is by Beyonce.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+60425,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Salman Rushdie was a winner of the Booker Prize.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+130325,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dark matter is different from neutrinos.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+163804,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ukrainian Soviet Socialist Republic was in the show Scandal.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+80479,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Aleister Crowley engaged in occultism.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+174874,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Alfred P. Murrah Federal Building was located in a constitutional federal republic in 2000.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+55732,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A near-Earth object is abbreviated as NEO.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+45085,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Bosh was incapable of winning his first NBA Finals title in 2012.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+146912,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: James Earl Jones is known for his live-action roles.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+225874,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Revolver topped America's Billboard Top LP's list for only two weeks.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+128760,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stan Beeman is in a show on CBS.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+182051,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Fly was first released in 1999.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+29064,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Barbarella is science fiction.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+134387,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: 2016 Tour de France was not won by Chris Froome.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+202297,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The New Jersey Turnpike has shoulders.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+108734,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Manchester by the Sea is a film that was premiered at the Sundance Film Festival.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+108208,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times is a publication.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+119884,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Eva Green did not make her film debut in a film directed by Bernardo Bertolucci.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+68001,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kleshas are part of Hinduism.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+112242,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The world's largest economy by purchasing power parity is China.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+149869,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Seohyun is a director.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+54623,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Joe Rogan had an acting career.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+92383,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jonah Hill did not star in 21 Jump Street.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+144173,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Reanimation is by American rock band Linkin Park.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+101845,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Richard Kuklinski is a innocent man.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+99060,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Belong with Me isn't a song.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+144682,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Knocked Up only grossed $19 million worldwide.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+222888,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: An all-seater stadium is solely a stadium meant for competitive emotional activity.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113754,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Columbia River is totally uncontrolled by man-made devices.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7702,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: An American directed One True Thing.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+92415,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Clueless (film) was followed by a spin-off film.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+78282,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: PacSun barely sells products designed for teens.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+58607,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hourglass was James Taylor's first album in 6 years.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+66351,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gin is not a spirit.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+200285,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Original scriptwriter Quentin Tarantino received story credit for Natural Born Killers.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+103697,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sidse Babett Knudsen works in California.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+23141,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Johann Wolfgang von Goethe published The Bible.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,REFUTES,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+18088,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Python features automatic memory management and is very usable.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+104365,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jason Bourne is a famous army general.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+180697,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Cary Elwes is English.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+179305,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Franchising is regulated in at least one country.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+186320,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Hunchback of Notre Dame is based off of a book.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+129698,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kerplunk was released through online sale only.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+101183,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Camden, New Jersey is a country.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+89911,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jed Whedon is a flutist.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+45226,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Harold Macmillan was from Great Britain.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20115,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Simon Cowell burns down charities.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,1,0,0,1,-1,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+184073,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kenneth Lonergan is the director of Pacific Rim.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+85873,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Creedence Clearwater Revival was not a rock band.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+109941,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Connie Nielsen acted in a Fox American television series.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+36650,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The first inauguration of Bill Clinton was in Washington, D.C. at noon.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+28754,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Blue Dog Coalition was formed in 1997.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+113247,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael B. Jordan died in 1987.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+100938,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Margaret Thatcher was active in politics.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+125056,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Benjamin Franklin was a poet.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+60350,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Shinji Mikami is a director.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+106668,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sean Penn has acted in 13 films.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+181190,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw is an American hero.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+88345,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mars is in the Solar System, closer to the sun than Earth.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+132093,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Prescott, Arizona is outside of the United States.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59956,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There are currently 15,882,417 Mormon members as of April 2017.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+140691,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Vietnam is a place.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+34454,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Arjit Singh is male.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+58585,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Floyd Mayweather Jr. is a professional beat boxer.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+90476,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kevin Costner has been a television actor.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+104178,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: House of Balloons is a mixtape.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,REFUTES,1,0,0,1,-1,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+27640,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jewell refused to ever be a singer.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,REFUTES,NOT ENOUGH INFO,0,1,1,0,1,1,1,1,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+77993,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Virginia's largest export by monetary value is oranges.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+162202,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ding Yanyuhang plays basketball professionally.
+
+Answer with only the label.",SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,SUPPORTS,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+143288,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Julie Bowen is Canadian.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,REFUTES,0,1,1,0,1,1,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+172762,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Beach is an adventure drama novel.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,SUPPORTS,0,0,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+73080,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.
+
+Answer with only the label.",REFUTES,REFUTES,SUPPORTS,SUPPORTS,REFUTES,0,1,1,0,1,1,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+64822,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Shut Up is by hell yeah.
+
+Answer with only the label.",REFUTES,REFUTES,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,0,0,0,0,0,0,1,3,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+90409,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Eubank Jr. died in 1989.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+30715,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Spider-Man 2 was directed by Steven Spielberg.
+
+Answer with only the label.",REFUTES,REFUTES,REFUTES,REFUTES,REFUTES,1,1,0,0,0,0,1,1,1.0,1.0,-1.000088900581841e-12,0.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+38263,FEVER_Llama,FEVER_Llama,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Marjorie Gross wrote for the New York Times.
+
+Answer with only the label.",NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,NOT ENOUGH INFO,1,1,0,0,0,0,1,3,0.6666666666666666,0.3333333333333333,0.6365141682928128,1.0,2.0,3.0,0.33333333333333337,0.0,0.0,0.0,0.0,0.0,0.0,0.0

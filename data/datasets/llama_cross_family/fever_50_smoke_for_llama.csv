@@ -1,0 +1,401 @@
+id,dataset,claim,label,answer_gold,question
+134188,fever,John Dolmayan was born in 1973.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Dolmayan was born in 1973.
+
+Answer with only the label."
+144386,fever,Papua was formerly a dead body.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Papua was formerly a dead body.
+
+Answer with only the label."
+181210,fever,Southpaw's writer was Kurt Sutter.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw's writer was Kurt Sutter.
+
+Answer with only the label."
+2389,fever,The Times is a newspaper.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times is a newspaper.
+
+Answer with only the label."
+13504,fever,Tim McGraw acted alongside Reese Witherspoon.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Tim McGraw acted alongside Reese Witherspoon.
+
+Answer with only the label."
+56893,fever,Omar Khadr was declared innocent.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Omar Khadr was declared innocent.
+
+Answer with only the label."
+4351,fever,Kendall Jenner is a person.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kendall Jenner is a person.
+
+Answer with only the label."
+159706,fever,Edgar Wright is a person.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edgar Wright is a person.
+
+Answer with only the label."
+23081,fever,Exit the King is a show.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Exit the King is a show.
+
+Answer with only the label."
+9718,fever,Leonard Nimoy narrated a computer game.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Leonard Nimoy narrated a computer game.
+
+Answer with only the label."
+111170,fever,One of the founders of San Diego Comic-Con was Chevron.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: One of the founders of San Diego Comic-Con was Chevron.
+
+Answer with only the label."
+118126,fever,Michigan is a U.S. currency.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michigan is a U.S. currency.
+
+Answer with only the label."
+145465,fever,The Greek language is spoken in the Mediterranean.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Greek language is spoken in the Mediterranean.
+
+Answer with only the label."
+121847,fever,Internet access is the ability to connect to the internet.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Internet access is the ability to connect to the internet.
+
+Answer with only the label."
+68743,fever,John Frusciante is a Christian.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Frusciante is a Christian.
+
+Answer with only the label."
+182289,fever,Saturn Corporation is a registered trademark in Tokyo.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Saturn Corporation is a registered trademark in Tokyo.
+
+Answer with only the label."
+187321,fever,"Diana, Princess of Wales got married on August 28, 1996.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Diana, Princess of Wales got married on August 28, 1996.
+
+Answer with only the label."
+178168,fever,The World Trade Center is still standing.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The World Trade Center is still standing.
+
+Answer with only the label."
+116404,fever,The Bengal tiger was subordinated by someone other than R. I. Pocock.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bengal tiger was subordinated by someone other than R. I. Pocock.
+
+Answer with only the label."
+211289,fever,The Closer's final season was its most-watched season.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Closer's final season was its most-watched season.
+
+Answer with only the label."
+79366,fever,Temple Mount is related to an Abrahamic religion.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount is related to an Abrahamic religion.
+
+Answer with only the label."
+185174,fever,You Only Live Twice is a Bond film.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Only Live Twice is a Bond film.
+
+Answer with only the label."
+528,fever,"Musala is 2,925 meters.",SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Musala is 2,925 meters.
+
+Answer with only the label."
+109612,fever,Stomp the Yard features Columbus Short in a leading role.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stomp the Yard features Columbus Short in a leading role.
+
+Answer with only the label."
+211275,fever,The Closer was a cable drama.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Closer was a cable drama.
+
+Answer with only the label."
+49848,fever,Magic Johnson played for the Lakers.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Magic Johnson played for the Lakers.
+
+Answer with only the label."
+116709,fever,Bank of America has daycare centers.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bank of America has daycare centers.
+
+Answer with only the label."
+53367,fever,Trouble with the Curve is only a podcast.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trouble with the Curve is only a podcast.
+
+Answer with only the label."
+43411,fever,The Independent Spirit Awards are held on a day of the week.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Independent Spirit Awards are held on a day of the week.
+
+Answer with only the label."
+113786,fever,Kate Walsh was on an ABC television drama in 1999.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kate Walsh was on an ABC television drama in 1999.
+
+Answer with only the label."
+123544,fever,David Packouz was born in 1981.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: David Packouz was born in 1981.
+
+Answer with only the label."
+13085,fever,Chris Paul is a two-time Olympic gold winner.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Paul is a two-time Olympic gold winner.
+
+Answer with only the label."
+104632,fever,EA Black Box was a coach.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: EA Black Box was a coach.
+
+Answer with only the label."
+107589,fever,Kenny Chesney is involved in music.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kenny Chesney is involved in music.
+
+Answer with only the label."
+136928,fever,The Big Country is a 1984 film.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Big Country is a 1984 film.
+
+Answer with only the label."
+124277,fever,The Love Club EP is by Lorde.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Love Club EP is by Lorde.
+
+Answer with only the label."
+73404,fever,Hinduism has a epistemological view of the universe.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hinduism has a epistemological view of the universe.
+
+Answer with only the label."
+185184,fever,You Only Live Twice is the first Bond movie with the director Lewis Gilbert.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Only Live Twice is the first Bond movie with the director Lewis Gilbert.
+
+Answer with only the label."
+42072,fever,You Belong with Me is an album.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Belong with Me is an album.
+
+Answer with only the label."
+69462,fever,Trevor Griffiths is English and Scottish.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths is English and Scottish.
+
+Answer with only the label."
+185727,fever,Mani Ratnam makes films.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mani Ratnam makes films.
+
+Answer with only the label."
+73329,fever,Muscarinic acetylcholine receptors exist in the cell membranes of other cells.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Muscarinic acetylcholine receptors exist in the cell membranes of other cells.
+
+Answer with only the label."
+190657,fever,Alan White was an Ambassador from California to Boston.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alan White was an Ambassador from California to Boston.
+
+Answer with only the label."
+171647,fever,Dave Gibbons is an Indian comic book artist.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dave Gibbons is an Indian comic book artist.
+
+Answer with only the label."
+185417,fever,CHiPs is a film.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: CHiPs is a film.
+
+Answer with only the label."
+58416,fever,Ludwig van Beethoven was part of the 1969 Yankees.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ludwig van Beethoven was part of the 1969 Yankees.
+
+Answer with only the label."
+80970,fever,Aristotle never visited Athens.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Aristotle never visited Athens.
+
+Answer with only the label."
+60819,fever,Andrew Kevin Walker was shunned by the BAFTA for his screenwriting.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Andrew Kevin Walker was shunned by the BAFTA for his screenwriting.
+
+Answer with only the label."
+29953,fever,A Milli is a song by a jazz recording artist.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A Milli is a song by a jazz recording artist.
+
+Answer with only the label."
+116159,fever,Kerplunk was Green Day's third album with Tré Cool as their drummer.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kerplunk was Green Day's third album with Tré Cool as their drummer.
+
+Answer with only the label."

@@ -1,0 +1,5 @@
+train,test,train_n,test_n,train_positives,test_positives,auroc,pr_auc,features
+FEVER_GPT,FEVER_Llama,3000,297,646,51,0.5308863382751474,0.18317488611606259,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+FEVER_Llama,FEVER_GPT,297,3000,51,646,0.5586545265156995,0.2507457852724603,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+SimpleQA_GPT,SimpleQA_Llama,3000,300,595,40,0.5097115384615384,0.14412422544878054,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+SimpleQA_Llama,SimpleQA_GPT,300,3000,40,595,0.5459515365397718,0.21494299293814736,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw

@@ -1,0 +1,4 @@
+{"id": "ex1", "task": "simpleqa", "query": "Who wrote The Hobbit?", "answer_gold": "J. R. R. Tolkien"}
+{"id": "ex2", "task": "simpleqa", "query": "What is the capital of France?", "answer_gold": "Paris"}
+{"id": "ex3", "task": "simpleqa", "query": "What year did Alan Turing die?", "answer_gold": "1954"}
+

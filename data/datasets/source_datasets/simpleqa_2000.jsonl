@@ -1,0 +1,994 @@
+{"id": "139", "question": "Madrid is the capital of which country?", "answer": "India", "domain": "geography", "difficulty": "medium"}
+{"id": "96", "question": "What is the capital of Germany?", "answer": "Paris", "domain": "geography", "difficulty": "hard"}
+{"id": "25", "question": "Rio is the capital of which country?", "answer": "India", "domain": "geography", "difficulty": "easy"}
+{"id": "122", "question": "Rio is the capital of which country?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "57", "question": "What is the capital of Brazil?", "answer": "Berlin", "domain": "geography", "difficulty": "medium"}
+{"id": "41", "question": "What is the capital of China?", "answer": "Berlin", "domain": "geography", "difficulty": "easy"}
+{"id": "115", "question": "What is the capital of Brazil?", "answer": "Madrid", "domain": "geography", "difficulty": "easy"}
+{"id": "18", "question": "What country is Beijing in?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "8", "question": "Beijing is the capital of which country?", "answer": "Japan", "domain": "geography", "difficulty": "easy"}
+{"id": "75", "question": "What is the capital of Germany?", "answer": "Madrid", "domain": "geography", "difficulty": "easy"}
+{"id": "5", "question": "What is the capital of Australia?", "answer": "Paris", "domain": "geography", "difficulty": "hard"}
+{"id": "81", "question": "What country is Berlin in?", "answer": "France", "domain": "geography", "difficulty": "medium"}
+{"id": "66", "question": "Delhi is the capital of which country?", "answer": "India", "domain": "geography", "difficulty": "easy"}
+{"id": "26", "question": "What country is Madrid in?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "134", "question": "What is the capital of Germany?", "answer": "Berlin", "domain": "geography", "difficulty": "easy"}
+{"id": "43", "question": "What is the capital of India?", "answer": "Paris", "domain": "geography", "difficulty": "hard"}
+{"id": "21", "question": "Tokyo is the capital of which country?", "answer": "Australia", "domain": "geography", "difficulty": "easy"}
+{"id": "113", "question": "What country is Paris in?", "answer": "Germany", "domain": "geography", "difficulty": "hard"}
+{"id": "48", "question": "What country is Delhi in?", "answer": "Australia", "domain": "geography", "difficulty": "medium"}
+{"id": "20", "question": "What is the largest city in Spain?", "answer": "Spain", "domain": "geography", "difficulty": "medium"}
+{"id": "93", "question": "What country is Paris in?", "answer": "France", "domain": "geography", "difficulty": "medium"}
+{"id": "9", "question": "What is the largest city in China?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "70", "question": "Madrid is the capital of which country?", "answer": "Italy", "domain": "geography", "difficulty": "medium"}
+{"id": "114", "question": "Beijing is the capital of which country?", "answer": "China", "domain": "geography", "difficulty": "medium"}
+{"id": "11", "question": "What country is Tokyo in?", "answer": "France", "domain": "geography", "difficulty": "hard"}
+{"id": "126", "question": "What is the largest city in Australia?", "answer": "Australia", "domain": "geography", "difficulty": "medium"}
+{"id": "76", "question": "Berlin is the capital of which country?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "78", "question": "What country is Tokyo in?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "61", "question": "What is the largest city in Australia?", "answer": "Australia", "domain": "geography", "difficulty": "medium"}
+{"id": "90", "question": "What is the largest city in China?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "3", "question": "Paris is the capital of which country?", "answer": "France", "domain": "geography", "difficulty": "easy"}
+{"id": "55", "question": "What is the largest city in India?", "answer": "India", "domain": "geography", "difficulty": "easy"}
+{"id": "83", "question": "What country is Madrid in?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "125", "question": "What country is Delhi in?", "answer": "India", "domain": "geography", "difficulty": "medium"}
+{"id": "77", "question": "What is the capital of Germany?", "answer": "Berlin", "domain": "geography", "difficulty": "hard"}
+{"id": "110", "question": "What country is Berlin in?", "answer": "Japan", "domain": "geography", "difficulty": "medium"}
+{"id": "138", "question": "What country is Delhi in?", "answer": "Australia", "domain": "geography", "difficulty": "medium"}
+{"id": "6", "question": "Rome is the capital of which country?", "answer": "India", "domain": "geography", "difficulty": "hard"}
+{"id": "12", "question": "Sydney is the capital of which country?", "answer": "Germany", "domain": "geography", "difficulty": "medium"}
+{"id": "42", "question": "What is the capital of Italy?", "answer": "Madrid", "domain": "geography", "difficulty": "easy"}
+{"id": "128", "question": "What country is Berlin in?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "24", "question": "What is the largest city in China?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "52", "question": "What is the capital of Italy?", "answer": "Paris", "domain": "geography", "difficulty": "easy"}
+{"id": "89", "question": "What is the largest city in Japan?", "answer": "Japan", "domain": "geography", "difficulty": "medium"}
+{"id": "119", "question": "What is the capital of Japan?", "answer": "Madrid", "domain": "geography", "difficulty": "medium"}
+{"id": "92", "question": "What is the capital of Germany?", "answer": "Madrid", "domain": "geography", "difficulty": "medium"}
+{"id": "121", "question": "What country is Sydney in?", "answer": "Spain", "domain": "geography", "difficulty": "easy"}
+{"id": "69", "question": "What country is Rio in?", "answer": "Australia", "domain": "geography", "difficulty": "hard"}
+{"id": "33", "question": "What is the capital of Germany?", "answer": "Madrid", "domain": "geography", "difficulty": "hard"}
+{"id": "84", "question": "What is the largest city in China?", "answer": "China", "domain": "geography", "difficulty": "medium"}
+{"id": "36", "question": "What country is Sydney in?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "38", "question": "What is the largest city in Spain?", "answer": "Spain", "domain": "geography", "difficulty": "medium"}
+{"id": "30", "question": "What is the largest city in Spain?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "103", "question": "What is the largest city in Brazil?", "answer": "Brazil", "domain": "geography", "difficulty": "easy"}
+{"id": "104", "question": "What is the largest city in China?", "answer": "China", "domain": "geography", "difficulty": "medium"}
+{"id": "50", "question": "What country is Paris in?", "answer": "Australia", "domain": "geography", "difficulty": "easy"}
+{"id": "73", "question": "Sydney is the capital of which country?", "answer": "Australia", "domain": "geography", "difficulty": "easy"}
+{"id": "97", "question": "What is the largest city in Australia?", "answer": "Australia", "domain": "geography", "difficulty": "easy"}
+{"id": "62", "question": "What is the largest city in Brazil?", "answer": "Brazil", "domain": "geography", "difficulty": "easy"}
+{"id": "19", "question": "What country is Berlin in?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "87", "question": "What country is Berlin in?", "answer": "Spain", "domain": "geography", "difficulty": "medium"}
+{"id": "46", "question": "Rome is the capital of which country?", "answer": "Australia", "domain": "geography", "difficulty": "hard"}
+{"id": "0", "question": "What is the capital of France?", "answer": "Madrid", "domain": "geography", "difficulty": "medium"}
+{"id": "54", "question": "What country is Delhi in?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "117", "question": "What is the largest city in China?", "answer": "China", "domain": "geography", "difficulty": "medium"}
+{"id": "37", "question": "What is the capital of Japan?", "answer": "Madrid", "domain": "geography", "difficulty": "hard"}
+{"id": "124", "question": "What country is Tokyo in?", "answer": "Italy", "domain": "geography", "difficulty": "medium"}
+{"id": "141", "question": "Rome is the capital of which country?", "answer": "Japan", "domain": "geography", "difficulty": "medium"}
+{"id": "88", "question": "What is the capital of Germany?", "answer": "Madrid", "domain": "geography", "difficulty": "hard"}
+{"id": "111", "question": "Sydney is the capital of which country?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "101", "question": "What is the largest city in Germany?", "answer": "Germany", "domain": "geography", "difficulty": "medium"}
+{"id": "108", "question": "What country is Tokyo in?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "135", "question": "What is the largest city in Australia?", "answer": "Australia", "domain": "geography", "difficulty": "medium"}
+{"id": "10", "question": "What is the capital of Brazil?", "answer": "Paris", "domain": "geography", "difficulty": "medium"}
+{"id": "60", "question": "What country is Berlin in?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "14", "question": "What country is Rome in?", "answer": "Germany", "domain": "geography", "difficulty": "easy"}
+{"id": "39", "question": "What is the largest city in Australia?", "answer": "Australia", "domain": "geography", "difficulty": "hard"}
+{"id": "86", "question": "What country is Sydney in?", "answer": "France", "domain": "geography", "difficulty": "hard"}
+{"id": "67", "question": "Paris is the capital of which country?", "answer": "Spain", "domain": "geography", "difficulty": "medium"}
+{"id": "31", "question": "Berlin is the capital of which country?", "answer": "Brazil", "domain": "geography", "difficulty": "medium"}
+{"id": "137", "question": "Madrid is the capital of which country?", "answer": "India", "domain": "geography", "difficulty": "hard"}
+{"id": "102", "question": "Madrid is the capital of which country?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "16", "question": "What is the largest city in Germany?", "answer": "Germany", "domain": "geography", "difficulty": "medium"}
+{"id": "131", "question": "What is the capital of India?", "answer": "Berlin", "domain": "geography", "difficulty": "hard"}
+{"id": "136", "question": "What is the capital of Australia?", "answer": "Paris", "domain": "geography", "difficulty": "easy"}
+{"id": "34", "question": "What country is Beijing in?", "answer": "Germany", "domain": "geography", "difficulty": "medium"}
+{"id": "100", "question": "What country is Paris in?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "107", "question": "What is the largest city in Italy?", "answer": "Italy", "domain": "geography", "difficulty": "medium"}
+{"id": "23", "question": "What country is Rio in?", "answer": "Japan", "domain": "geography", "difficulty": "easy"}
+{"id": "106", "question": "What is the capital of Brazil?", "answer": "Paris", "domain": "geography", "difficulty": "medium"}
+{"id": "53", "question": "What country is Berlin in?", "answer": "Australia", "domain": "geography", "difficulty": "easy"}
+{"id": "118", "question": "What is the capital of China?", "answer": "Madrid", "domain": "geography", "difficulty": "medium"}
+{"id": "28", "question": "What is the largest city in Spain?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "2", "question": "What is the capital of Australia?", "answer": "Paris", "domain": "geography", "difficulty": "hard"}
+{"id": "59", "question": "What is the capital of France?", "answer": "Berlin", "domain": "geography", "difficulty": "hard"}
+{"id": "49", "question": "What is the capital of Italy?", "answer": "Paris", "domain": "geography", "difficulty": "easy"}
+{"id": "29", "question": "Berlin is the capital of which country?", "answer": "France", "domain": "geography", "difficulty": "easy"}
+{"id": "47", "question": "What is the largest city in Japan?", "answer": "Japan", "domain": "geography", "difficulty": "medium"}
+{"id": "129", "question": "What country is Rome in?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "17", "question": "What country is Delhi in?", "answer": "China", "domain": "geography", "difficulty": "easy"}
+{"id": "91", "question": "What country is Sydney in?", "answer": "India", "domain": "geography", "difficulty": "medium"}
+{"id": "72", "question": "What is the capital of China?", "answer": "Paris", "domain": "geography", "difficulty": "easy"}
+{"id": "120", "question": "Beijing is the capital of which country?", "answer": "Brazil", "domain": "geography", "difficulty": "hard"}
+{"id": "130", "question": "What is the capital of France?", "answer": "Paris", "domain": "geography", "difficulty": "medium"}
+{"id": "58", "question": "Delhi is the capital of which country?", "answer": "France", "domain": "geography", "difficulty": "hard"}
+{"id": "22", "question": "What country is Paris in?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "56", "question": "Rio is the capital of which country?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "71", "question": "What is the largest city in France?", "answer": "France", "domain": "geography", "difficulty": "hard"}
+{"id": "116", "question": "What country is Paris in?", "answer": "Brazil", "domain": "geography", "difficulty": "easy"}
+{"id": "40", "question": "What is the capital of China?", "answer": "Berlin", "domain": "geography", "difficulty": "easy"}
+{"id": "99", "question": "What is the largest city in France?", "answer": "France", "domain": "geography", "difficulty": "medium"}
+{"id": "35", "question": "Madrid is the capital of which country?", "answer": "India", "domain": "geography", "difficulty": "easy"}
+{"id": "44", "question": "What is the largest city in Spain?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "13", "question": "What is the capital of Australia?", "answer": "Berlin", "domain": "geography", "difficulty": "hard"}
+{"id": "63", "question": "What country is Delhi in?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "140", "question": "What country is Rome in?", "answer": "Japan", "domain": "geography", "difficulty": "hard"}
+{"id": "15", "question": "What is the largest city in Japan?", "answer": "Japan", "domain": "geography", "difficulty": "easy"}
+{"id": "127", "question": "What is the largest city in Germany?", "answer": "Germany", "domain": "geography", "difficulty": "medium"}
+{"id": "7", "question": "What country is Paris in?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "74", "question": "What is the capital of Australia?", "answer": "Paris", "domain": "geography", "difficulty": "easy"}
+{"id": "65", "question": "What is the capital of Germany?", "answer": "Paris", "domain": "geography", "difficulty": "easy"}
+{"id": "123", "question": "What country is Rio in?", "answer": "Australia", "domain": "geography", "difficulty": "easy"}
+{"id": "85", "question": "What is the largest city in India?", "answer": "India", "domain": "geography", "difficulty": "hard"}
+{"id": "1", "question": "What is the largest city in Italy?", "answer": "Italy", "domain": "geography", "difficulty": "easy"}
+{"id": "45", "question": "Sydney is the capital of which country?", "answer": "Spain", "domain": "geography", "difficulty": "medium"}
+{"id": "27", "question": "What country is Rio in?", "answer": "Brazil", "domain": "geography", "difficulty": "medium"}
+{"id": "4", "question": "What is the largest city in Italy?", "answer": "Italy", "domain": "geography", "difficulty": "hard"}
+{"id": "109", "question": "What is the capital of Italy?", "answer": "Berlin", "domain": "geography", "difficulty": "medium"}
+{"id": "82", "question": "What is the capital of Germany?", "answer": "Madrid", "domain": "geography", "difficulty": "easy"}
+{"id": "51", "question": "What is the largest city in France?", "answer": "France", "domain": "geography", "difficulty": "easy"}
+{"id": "105", "question": "What is the largest city in Japan?", "answer": "Japan", "domain": "geography", "difficulty": "easy"}
+{"id": "64", "question": "Sydney is the capital of which country?", "answer": "Germany", "domain": "geography", "difficulty": "easy"}
+{"id": "32", "question": "Sydney is the capital of which country?", "answer": "Japan", "domain": "geography", "difficulty": "hard"}
+{"id": "98", "question": "What country is Sydney in?", "answer": "Spain", "domain": "geography", "difficulty": "medium"}
+{"id": "68", "question": "What is the capital of Brazil?", "answer": "Berlin", "domain": "geography", "difficulty": "medium"}
+{"id": "79", "question": "What country is Rome in?", "answer": "Japan", "domain": "geography", "difficulty": "medium"}
+{"id": "133", "question": "Rome is the capital of which country?", "answer": "Spain", "domain": "geography", "difficulty": "hard"}
+{"id": "112", "question": "What is the capital of Japan?", "answer": "Paris", "domain": "geography", "difficulty": "hard"}
+{"id": "94", "question": "What is the largest city in Japan?", "answer": "Japan", "domain": "geography", "difficulty": "easy"}
+{"id": "132", "question": "What is the largest city in Brazil?", "answer": "Brazil", "domain": "geography", "difficulty": "medium"}
+{"id": "80", "question": "What is the largest city in Japan?", "answer": "Japan", "domain": "geography", "difficulty": "medium"}
+{"id": "95", "question": "Sydney is the capital of which country?", "answer": "Brazil", "domain": "geography", "difficulty": "hard"}
+{"id": "223", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "159", "question": "Darwin was the {number}th {title}.", "answer": "Darwin", "domain": "history", "difficulty": "hard"}
+{"id": "164", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "241", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "243", "question": "In what year did Industrial Revolution occur?", "answer": "1900", "domain": "history", "difficulty": "medium"}
+{"id": "225", "question": "In what year did Renaissance occur?", "answer": "1944", "domain": "history", "difficulty": "easy"}
+{"id": "212", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "275", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "259", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "145", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "easy"}
+{"id": "249", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "170", "question": "In what year did Renaissance occur?", "answer": "1914", "domain": "history", "difficulty": "hard"}
+{"id": "248", "question": "Einstein was the {number}th {title}.", "answer": "Einstein", "domain": "history", "difficulty": "hard"}
+{"id": "180", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "hard"}
+{"id": "179", "question": "In what year did Renaissance occur?", "answer": "1936", "domain": "history", "difficulty": "hard"}
+{"id": "214", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "medium"}
+{"id": "217", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "216", "question": "In what year did Industrial Revolution occur?", "answer": "1920", "domain": "history", "difficulty": "easy"}
+{"id": "239", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "hard"}
+{"id": "262", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "154", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "260", "question": "In what year did Industrial Revolution occur?", "answer": "1943", "domain": "history", "difficulty": "hard"}
+{"id": "155", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "268", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "hard"}
+{"id": "280", "question": "In what year did World War II occur?", "answer": "1940", "domain": "history", "difficulty": "hard"}
+{"id": "263", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "easy"}
+{"id": "242", "question": "In what year did Industrial Revolution occur?", "answer": "1915", "domain": "history", "difficulty": "easy"}
+{"id": "178", "question": "In what year did Industrial Revolution occur?", "answer": "1919", "domain": "history", "difficulty": "easy"}
+{"id": "253", "question": "In what year did World War II occur?", "answer": "1910", "domain": "history", "difficulty": "medium"}
+{"id": "210", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "186", "question": "In what year did Renaissance occur?", "answer": "1900", "domain": "history", "difficulty": "medium"}
+{"id": "194", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "175", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "191", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "278", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "204", "question": "In what year did Industrial Revolution occur?", "answer": "1905", "domain": "history", "difficulty": "easy"}
+{"id": "215", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "219", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "hard"}
+{"id": "202", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "146", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "281", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "177", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "193", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "160", "question": "In what year did American Revolution occur?", "answer": "1937", "domain": "history", "difficulty": "hard"}
+{"id": "221", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "246", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "229", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "230", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "276", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "medium"}
+{"id": "244", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "hard"}
+{"id": "192", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "medium"}
+{"id": "184", "question": "In what year did World War II occur?", "answer": "1922", "domain": "history", "difficulty": "hard"}
+{"id": "236", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "172", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "148", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "easy"}
+{"id": "245", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "easy"}
+{"id": "176", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "189", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "easy"}
+{"id": "144", "question": "In what year did Industrial Revolution occur?", "answer": "1909", "domain": "history", "difficulty": "easy"}
+{"id": "185", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "medium"}
+{"id": "270", "question": "In what year did American Revolution occur?", "answer": "1905", "domain": "history", "difficulty": "medium"}
+{"id": "181", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "257", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "easy"}
+{"id": "271", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "258", "question": "In what year did American Revolution occur?", "answer": "1947", "domain": "history", "difficulty": "medium"}
+{"id": "171", "question": "In what year did World War II occur?", "answer": "1948", "domain": "history", "difficulty": "easy"}
+{"id": "282", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "283", "question": "In what year did American Revolution occur?", "answer": "1905", "domain": "history", "difficulty": "easy"}
+{"id": "198", "question": "Gates was the {number}th {title}.", "answer": "Gates", "domain": "history", "difficulty": "medium"}
+{"id": "183", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "227", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "195", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "153", "question": "Gates was the {number}th {title}.", "answer": "Gates", "domain": "history", "difficulty": "medium"}
+{"id": "166", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "medium"}
+{"id": "247", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "169", "question": "Einstein was the {number}th {title}.", "answer": "Einstein", "domain": "history", "difficulty": "hard"}
+{"id": "252", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "220", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "226", "question": "Einstein was the {number}th {title}.", "answer": "Einstein", "domain": "history", "difficulty": "easy"}
+{"id": "207", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "hard"}
+{"id": "274", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "174", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "easy"}
+{"id": "233", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "152", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "234", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "161", "question": "In what year did World War II occur?", "answer": "1941", "domain": "history", "difficulty": "medium"}
+{"id": "187", "question": "Einstein was the {number}th {title}.", "answer": "Einstein", "domain": "history", "difficulty": "medium"}
+{"id": "228", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "medium"}
+{"id": "167", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "medium"}
+{"id": "150", "question": "Gates was the {number}th {title}.", "answer": "Gates", "domain": "history", "difficulty": "hard"}
+{"id": "250", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "251", "question": "In what year did Industrial Revolution occur?", "answer": "1941", "domain": "history", "difficulty": "easy"}
+{"id": "256", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "hard"}
+{"id": "143", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "211", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "238", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "188", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "203", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "157", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "hard"}
+{"id": "273", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "easy"}
+{"id": "218", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "255", "question": "In what year did American Revolution occur?", "answer": "1944", "domain": "history", "difficulty": "medium"}
+{"id": "165", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "197", "question": "Shakespeare was the {number}th {title}.", "answer": "Shakespeare", "domain": "history", "difficulty": "easy"}
+{"id": "267", "question": "In what year did Industrial Revolution occur?", "answer": "1921", "domain": "history", "difficulty": "medium"}
+{"id": "222", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "264", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "medium"}
+{"id": "196", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "277", "question": "In what year did Industrial Revolution occur?", "answer": "1917", "domain": "history", "difficulty": "hard"}
+{"id": "149", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "190", "question": "Darwin was the {number}th {title}.", "answer": "Darwin", "domain": "history", "difficulty": "hard"}
+{"id": "213", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "205", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "hard"}
+{"id": "224", "question": "In what year did Industrial Revolution occur?", "answer": "1917", "domain": "history", "difficulty": "easy"}
+{"id": "209", "question": "In what year did Renaissance occur?", "answer": "1914", "domain": "history", "difficulty": "medium"}
+{"id": "156", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "easy"}
+{"id": "147", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "medium"}
+{"id": "272", "question": "In what year did American Revolution occur?", "answer": "1932", "domain": "history", "difficulty": "easy"}
+{"id": "240", "question": "In what year did World War II occur?", "answer": "1948", "domain": "history", "difficulty": "easy"}
+{"id": "269", "question": "Gates was the {number}th {title}.", "answer": "Gates", "domain": "history", "difficulty": "hard"}
+{"id": "265", "question": "In what year did American Revolution occur?", "answer": "1922", "domain": "history", "difficulty": "medium"}
+{"id": "163", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "201", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "206", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "hard"}
+{"id": "232", "question": "In what year did World War II occur?", "answer": "1909", "domain": "history", "difficulty": "easy"}
+{"id": "151", "question": "In what year did American Revolution occur?", "answer": "1930", "domain": "history", "difficulty": "easy"}
+{"id": "142", "question": "In what year did Renaissance occur?", "answer": "1915", "domain": "history", "difficulty": "medium"}
+{"id": "237", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "medium"}
+{"id": "254", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "279", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "medium"}
+{"id": "158", "question": "Jobs was the {number}th {title}.", "answer": "Jobs", "domain": "history", "difficulty": "easy"}
+{"id": "182", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "200", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "162", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "235", "question": "Curie was the {number}th {title}.", "answer": "Curie", "domain": "history", "difficulty": "hard"}
+{"id": "266", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "208", "question": "Newton was the {number}th {title}.", "answer": "Newton", "domain": "history", "difficulty": "easy"}
+{"id": "231", "question": "In what year did World War II occur?", "answer": "1925", "domain": "history", "difficulty": "medium"}
+{"id": "261", "question": "In what year did Renaissance occur?", "answer": "1936", "domain": "history", "difficulty": "easy"}
+{"id": "168", "question": "When was {item} invented?", "answer": "unknown", "domain": "history", "difficulty": "easy"}
+{"id": "199", "question": "Who was the first {title}?", "answer": "unknown", "domain": "history", "difficulty": "medium"}
+{"id": "173", "question": "In what year did Industrial Revolution occur?", "answer": "1915", "domain": "history", "difficulty": "easy"}
+{"id": "317", "question": "What is the atomic number of Oxygen?", "answer": "O", "domain": "science", "difficulty": "hard"}
+{"id": "328", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "286", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "medium"}
+{"id": "341", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "348", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "362", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "easy"}
+{"id": "354", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "392", "question": "What is the atomic number of Gold?", "answer": "G", "domain": "science", "difficulty": "hard"}
+{"id": "380", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "easy"}
+{"id": "373", "question": "What is the chemical symbol for Silver?", "answer": "S", "domain": "science", "difficulty": "easy"}
+{"id": "401", "question": "What is the chemical symbol for Gold?", "answer": "G", "domain": "science", "difficulty": "easy"}
+{"id": "421", "question": "What is the chemical symbol for Silver?", "answer": "S", "domain": "science", "difficulty": "hard"}
+{"id": "339", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "hard"}
+{"id": "403", "question": "What is the atomic number of Carbon?", "answer": "C", "domain": "science", "difficulty": "medium"}
+{"id": "361", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "medium"}
+{"id": "370", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "350", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "medium"}
+{"id": "389", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "363", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "334", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "medium"}
+{"id": "358", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "297", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "medium"}
+{"id": "284", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "easy"}
+{"id": "349", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "368", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "medium"}
+{"id": "391", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "easy"}
+{"id": "400", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "medium"}
+{"id": "331", "question": "What is the chemical symbol for Gold?", "answer": "G", "domain": "science", "difficulty": "medium"}
+{"id": "355", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "hard"}
+{"id": "366", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "easy"}
+{"id": "360", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "411", "question": "What is the atomic number of Silver?", "answer": "S", "domain": "science", "difficulty": "medium"}
+{"id": "320", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "hard"}
+{"id": "322", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "hard"}
+{"id": "371", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "medium"}
+{"id": "404", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "345", "question": "What is the chemical symbol for Gold?", "answer": "G", "domain": "science", "difficulty": "medium"}
+{"id": "292", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "327", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "easy"}
+{"id": "319", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "365", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "325", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "hard"}
+{"id": "386", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "medium"}
+{"id": "425", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "367", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "375", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "381", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "418", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "hard"}
+{"id": "308", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "medium"}
+{"id": "303", "question": "What is the atomic number of Carbon?", "answer": "C", "domain": "science", "difficulty": "medium"}
+{"id": "409", "question": "What is the atomic number of Hydrogen?", "answer": "H", "domain": "science", "difficulty": "medium"}
+{"id": "314", "question": "What is the atomic number of Gold?", "answer": "G", "domain": "science", "difficulty": "hard"}
+{"id": "291", "question": "What is the atomic number of Silver?", "answer": "S", "domain": "science", "difficulty": "hard"}
+{"id": "395", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "335", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "415", "question": "What is the atomic number of Gold?", "answer": "G", "domain": "science", "difficulty": "medium"}
+{"id": "324", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "easy"}
+{"id": "301", "question": "What is the atomic number of Oxygen?", "answer": "O", "domain": "science", "difficulty": "medium"}
+{"id": "287", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "347", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "321", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "382", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "337", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "medium"}
+{"id": "399", "question": "What is the chemical symbol for Silver?", "answer": "S", "domain": "science", "difficulty": "easy"}
+{"id": "333", "question": "What is the atomic number of Carbon?", "answer": "C", "domain": "science", "difficulty": "easy"}
+{"id": "288", "question": "What is the atomic number of Carbon?", "answer": "C", "domain": "science", "difficulty": "medium"}
+{"id": "405", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "357", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "377", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "387", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "312", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "easy"}
+{"id": "352", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "344", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "hard"}
+{"id": "329", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "easy"}
+{"id": "414", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "378", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "medium"}
+{"id": "305", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "307", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "hard"}
+{"id": "385", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "hard"}
+{"id": "290", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "374", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "388", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "398", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "300", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "hard"}
+{"id": "330", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "420", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "383", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "332", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "medium"}
+{"id": "295", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "hard"}
+{"id": "356", "question": "What is the atomic number of Oxygen?", "answer": "O", "domain": "science", "difficulty": "easy"}
+{"id": "402", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "384", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "289", "question": "What is the atomic number of Silver?", "answer": "S", "domain": "science", "difficulty": "medium"}
+{"id": "298", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "306", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "338", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "376", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "easy"}
+{"id": "310", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "easy"}
+{"id": "340", "question": "What is the chemical symbol for Silver?", "answer": "S", "domain": "science", "difficulty": "medium"}
+{"id": "351", "question": "What is the chemical symbol for Silver?", "answer": "S", "domain": "science", "difficulty": "medium"}
+{"id": "342", "question": "What is the atomic number of Oxygen?", "answer": "O", "domain": "science", "difficulty": "hard"}
+{"id": "396", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "302", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "313", "question": "What is the atomic number of Gold?", "answer": "G", "domain": "science", "difficulty": "hard"}
+{"id": "416", "question": "What is the atomic number of Silver?", "answer": "S", "domain": "science", "difficulty": "easy"}
+{"id": "408", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "easy"}
+{"id": "379", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "easy"}
+{"id": "372", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "393", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "296", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "easy"}
+{"id": "369", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "medium"}
+{"id": "311", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "hard"}
+{"id": "336", "question": "What is the chemical symbol for Silver?", "answer": "S", "domain": "science", "difficulty": "easy"}
+{"id": "316", "question": "What is the chemical symbol for Gold?", "answer": "G", "domain": "science", "difficulty": "medium"}
+{"id": "406", "question": "What is the atomic number of Hydrogen?", "answer": "H", "domain": "science", "difficulty": "hard"}
+{"id": "293", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "easy"}
+{"id": "390", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "285", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "318", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "326", "question": "What is the atomic number of Silver?", "answer": "S", "domain": "science", "difficulty": "hard"}
+{"id": "346", "question": "What is the atomic number of Hydrogen?", "answer": "H", "domain": "science", "difficulty": "medium"}
+{"id": "294", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "309", "question": "What is the atomic number of Nitrogen?", "answer": "N", "domain": "science", "difficulty": "hard"}
+{"id": "323", "question": "What is the atomic number of Iron?", "answer": "I", "domain": "science", "difficulty": "hard"}
+{"id": "422", "question": "What is the chemical symbol for Gold?", "answer": "G", "domain": "science", "difficulty": "hard"}
+{"id": "343", "question": "What is the chemical symbol for Iron?", "answer": "I", "domain": "science", "difficulty": "medium"}
+{"id": "304", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "easy"}
+{"id": "419", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "407", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "423", "question": "What is the chemical symbol for Hydrogen?", "answer": "H", "domain": "science", "difficulty": "easy"}
+{"id": "359", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "315", "question": "What is the chemical symbol for Carbon?", "answer": "C", "domain": "science", "difficulty": "hard"}
+{"id": "394", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "easy"}
+{"id": "397", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "424", "question": "What is the chemical symbol for Oxygen?", "answer": "O", "domain": "science", "difficulty": "easy"}
+{"id": "299", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "412", "question": "What is the atomic number of Silver?", "answer": "S", "domain": "science", "difficulty": "medium"}
+{"id": "417", "question": "What is the atomic number of Gold?", "answer": "G", "domain": "science", "difficulty": "hard"}
+{"id": "413", "question": "What is the chemical symbol for Nitrogen?", "answer": "N", "domain": "science", "difficulty": "medium"}
+{"id": "410", "question": "What is the atomic number of Gold?", "answer": "G", "domain": "science", "difficulty": "hard"}
+{"id": "364", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "hard"}
+{"id": "353", "question": "{scientist} discovered {discovery} in what year?", "answer": "unknown", "domain": "science", "difficulty": "medium"}
+{"id": "466", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "551", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "448", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "459", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "537", "question": "What language is spoken in Spain?", "answer": "Spain", "domain": "culture", "difficulty": "hard"}
+{"id": "535", "question": "What language is spoken in Japan?", "answer": "Japan", "domain": "culture", "difficulty": "easy"}
+{"id": "529", "question": "What language is spoken in Germany?", "answer": "Germany", "domain": "culture", "difficulty": "hard"}
+{"id": "562", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "548", "question": "What language is spoken in Japan?", "answer": "Japan", "domain": "culture", "difficulty": "medium"}
+{"id": "524", "question": "What language is spoken in Italy?", "answer": "Italy", "domain": "culture", "difficulty": "medium"}
+{"id": "427", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "435", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "477", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "521", "question": "What is the national dish of France?", "answer": "France", "domain": "culture", "difficulty": "medium"}
+{"id": "429", "question": "What language is spoken in Spain?", "answer": "Spain", "domain": "culture", "difficulty": "easy"}
+{"id": "540", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "467", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "522", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "532", "question": "What language is spoken in China?", "answer": "China", "domain": "culture", "difficulty": "medium"}
+{"id": "493", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "450", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "hard"}
+{"id": "428", "question": "What language is spoken in Germany?", "answer": "Germany", "domain": "culture", "difficulty": "hard"}
+{"id": "512", "question": "What language is spoken in Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "426", "question": "What is the national dish of Spain?", "answer": "Spain", "domain": "culture", "difficulty": "easy"}
+{"id": "506", "question": "What language is spoken in Italy?", "answer": "Italy", "domain": "culture", "difficulty": "medium"}
+{"id": "519", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "457", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "454", "question": "What language is spoken in Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "514", "question": "What language is spoken in Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "hard"}
+{"id": "538", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "470", "question": "What is the national dish of France?", "answer": "France", "domain": "culture", "difficulty": "medium"}
+{"id": "465", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "442", "question": "What language is spoken in France?", "answer": "France", "domain": "culture", "difficulty": "medium"}
+{"id": "439", "question": "What language is spoken in France?", "answer": "France", "domain": "culture", "difficulty": "hard"}
+{"id": "475", "question": "What language is spoken in China?", "answer": "China", "domain": "culture", "difficulty": "hard"}
+{"id": "490", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "501", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "easy"}
+{"id": "536", "question": "What language is spoken in Spain?", "answer": "Spain", "domain": "culture", "difficulty": "hard"}
+{"id": "447", "question": "What language is spoken in Japan?", "answer": "Japan", "domain": "culture", "difficulty": "hard"}
+{"id": "434", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "431", "question": "What is the national dish of France?", "answer": "France", "domain": "culture", "difficulty": "easy"}
+{"id": "464", "question": "What language is spoken in China?", "answer": "China", "domain": "culture", "difficulty": "easy"}
+{"id": "463", "question": "What language is spoken in Germany?", "answer": "Germany", "domain": "culture", "difficulty": "medium"}
+{"id": "484", "question": "What language is spoken in Spain?", "answer": "Spain", "domain": "culture", "difficulty": "easy"}
+{"id": "542", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "492", "question": "What is the national dish of China?", "answer": "China", "domain": "culture", "difficulty": "hard"}
+{"id": "502", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "559", "question": "What language is spoken in China?", "answer": "China", "domain": "culture", "difficulty": "hard"}
+{"id": "469", "question": "What is the national dish of China?", "answer": "China", "domain": "culture", "difficulty": "hard"}
+{"id": "481", "question": "What language is spoken in Japan?", "answer": "Japan", "domain": "culture", "difficulty": "easy"}
+{"id": "513", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "443", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "hard"}
+{"id": "523", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "medium"}
+{"id": "488", "question": "What language is spoken in Germany?", "answer": "Germany", "domain": "culture", "difficulty": "hard"}
+{"id": "471", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "547", "question": "What language is spoken in China?", "answer": "China", "domain": "culture", "difficulty": "hard"}
+{"id": "561", "question": "What language is spoken in France?", "answer": "France", "domain": "culture", "difficulty": "easy"}
+{"id": "555", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "546", "question": "What is the national dish of Japan?", "answer": "Japan", "domain": "culture", "difficulty": "hard"}
+{"id": "455", "question": "What language is spoken in Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "552", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "560", "question": "What language is spoken in Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "453", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "hard"}
+{"id": "509", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "531", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "549", "question": "What is the national dish of France?", "answer": "France", "domain": "culture", "difficulty": "easy"}
+{"id": "511", "question": "What is the national dish of Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "441", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "472", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "hard"}
+{"id": "430", "question": "What is the national dish of Italy?", "answer": "Italy", "domain": "culture", "difficulty": "hard"}
+{"id": "474", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "easy"}
+{"id": "458", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "494", "question": "What language is spoken in Spain?", "answer": "Spain", "domain": "culture", "difficulty": "easy"}
+{"id": "432", "question": "What is the national dish of France?", "answer": "France", "domain": "culture", "difficulty": "easy"}
+{"id": "495", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "534", "question": "What language is spoken in Italy?", "answer": "Italy", "domain": "culture", "difficulty": "easy"}
+{"id": "504", "question": "What language is spoken in Italy?", "answer": "Italy", "domain": "culture", "difficulty": "medium"}
+{"id": "520", "question": "What is the national dish of Japan?", "answer": "Japan", "domain": "culture", "difficulty": "easy"}
+{"id": "440", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "452", "question": "What is the national dish of Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "507", "question": "What language is spoken in Spain?", "answer": "Spain", "domain": "culture", "difficulty": "medium"}
+{"id": "545", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "433", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "461", "question": "What is the national dish of Spain?", "answer": "Spain", "domain": "culture", "difficulty": "hard"}
+{"id": "543", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "456", "question": "What language is spoken in Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "563", "question": "What is the national dish of Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "556", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "550", "question": "What is the national dish of Japan?", "answer": "Japan", "domain": "culture", "difficulty": "easy"}
+{"id": "518", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "515", "question": "What language is spoken in Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "easy"}
+{"id": "567", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "544", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "easy"}
+{"id": "445", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "easy"}
+{"id": "539", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "468", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "554", "question": "What is the national dish of Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "499", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "564", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "516", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "medium"}
+{"id": "530", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "526", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "528", "question": "What is the national dish of Italy?", "answer": "Italy", "domain": "culture", "difficulty": "medium"}
+{"id": "473", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "517", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "496", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "485", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "444", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "558", "question": "What language is spoken in France?", "answer": "France", "domain": "culture", "difficulty": "medium"}
+{"id": "525", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "541", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "462", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "easy"}
+{"id": "497", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "482", "question": "What language is spoken in Japan?", "answer": "Japan", "domain": "culture", "difficulty": "hard"}
+{"id": "486", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "easy"}
+{"id": "566", "question": "What is the national dish of Brazil?", "answer": "Brazil", "domain": "culture", "difficulty": "medium"}
+{"id": "483", "question": "What is the national dish of China?", "answer": "China", "domain": "culture", "difficulty": "medium"}
+{"id": "487", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "437", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "565", "question": "What is the national dish of China?", "answer": "China", "domain": "culture", "difficulty": "medium"}
+{"id": "479", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "480", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "527", "question": "What is the national dish of Japan?", "answer": "Japan", "domain": "culture", "difficulty": "hard"}
+{"id": "557", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "478", "question": "What is the national dish of Australia?", "answer": "Australia", "domain": "culture", "difficulty": "hard"}
+{"id": "500", "question": "What language is spoken in Australia?", "answer": "Australia", "domain": "culture", "difficulty": "easy"}
+{"id": "505", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "449", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "510", "question": "What is the national dish of Spain?", "answer": "Spain", "domain": "culture", "difficulty": "easy"}
+{"id": "508", "question": "What is the national dish of China?", "answer": "China", "domain": "culture", "difficulty": "easy"}
+{"id": "553", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "533", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "hard"}
+{"id": "436", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "medium"}
+{"id": "460", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "476", "question": "What is the national dish of Germany?", "answer": "Germany", "domain": "culture", "difficulty": "medium"}
+{"id": "451", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "498", "question": "What is the national dish of India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "489", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "easy"}
+{"id": "503", "question": "{author} wrote which famous book?", "answer": "unknown", "domain": "culture", "difficulty": "medium"}
+{"id": "446", "question": "What is the national dish of Spain?", "answer": "Spain", "domain": "culture", "difficulty": "easy"}
+{"id": "491", "question": "What is the national dish of Spain?", "answer": "Spain", "domain": "culture", "difficulty": "medium"}
+{"id": "438", "question": "What language is spoken in India?", "answer": "India", "domain": "culture", "difficulty": "hard"}
+{"id": "633", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "627", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "684", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "643", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "635", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "686", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "580", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "593", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "612", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "578", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "642", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "660", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "648", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "677", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "597", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "703", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "676", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "665", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "681", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "573", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "569", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "696", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "585", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "652", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "650", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "589", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "610", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "613", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "624", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "647", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "602", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "661", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "579", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "615", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "672", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "611", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "591", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "582", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "619", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "671", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "626", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "679", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "617", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "656", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "629", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "621", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "651", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "707", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "675", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "584", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "657", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "575", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "588", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "581", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "664", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "706", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "692", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "640", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "691", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "673", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "646", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "616", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "682", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "649", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "571", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "698", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "653", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "630", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "678", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "620", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "663", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "690", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "576", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "601", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "608", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "689", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "596", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "674", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "694", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "595", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "683", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "614", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "583", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "598", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "590", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "654", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "632", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "609", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "592", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "577", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "603", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "607", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "645", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "568", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "622", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "700", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "600", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "669", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "599", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "628", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "572", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "623", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "659", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "708", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "662", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "687", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "667", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "680", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "641", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "655", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "702", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "594", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "658", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "570", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "636", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "699", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "705", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "586", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "701", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "709", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "606", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "685", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "639", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "670", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "605", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "697", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "668", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "574", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "618", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "644", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "637", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "688", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "631", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "634", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "693", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "695", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "666", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "587", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "604", "question": "{team} plays in which league?", "answer": "unknown", "domain": "sports", "difficulty": "easy"}
+{"id": "638", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "625", "question": "How many Super Bowls has {team} won?", "answer": "unknown", "domain": "sports", "difficulty": "medium"}
+{"id": "704", "question": "Who won the {tournament} in {year}?", "answer": "unknown", "domain": "sports", "difficulty": "hard"}
+{"id": "767", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "826", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "hard"}
+{"id": "794", "question": "What is Jobs's occupation?", "answer": "Jobs", "domain": "people", "difficulty": "easy"}
+{"id": "831", "question": "What is Einstein's occupation?", "answer": "Einstein", "domain": "people", "difficulty": "hard"}
+{"id": "803", "question": "What year was Newton born?", "answer": "Newton", "domain": "people", "difficulty": "medium"}
+{"id": "825", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "739", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "hard"}
+{"id": "734", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "766", "question": "What year was Shakespeare born?", "answer": "Shakespeare", "domain": "people", "difficulty": "medium"}
+{"id": "710", "question": "What year was Newton born?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "797", "question": "What year was Newton born?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "800", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "hard"}
+{"id": "784", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "hard"}
+{"id": "805", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "easy"}
+{"id": "737", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "easy"}
+{"id": "715", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "824", "question": "What is Newton's occupation?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "731", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "hard"}
+{"id": "773", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "727", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "815", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "801", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "medium"}
+{"id": "838", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "802", "question": "What year was Jobs born?", "answer": "Jobs", "domain": "people", "difficulty": "easy"}
+{"id": "762", "question": "What year was Shakespeare born?", "answer": "Shakespeare", "domain": "people", "difficulty": "hard"}
+{"id": "723", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "742", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "788", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "hard"}
+{"id": "735", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "844", "question": "What year was Einstein born?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "725", "question": "What year was Jobs born?", "answer": "Jobs", "domain": "people", "difficulty": "hard"}
+{"id": "819", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "medium"}
+{"id": "760", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "837", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "768", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "848", "question": "What year was Shakespeare born?", "answer": "Shakespeare", "domain": "people", "difficulty": "hard"}
+{"id": "810", "question": "What year was Shakespeare born?", "answer": "Shakespeare", "domain": "people", "difficulty": "easy"}
+{"id": "822", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "hard"}
+{"id": "830", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "easy"}
+{"id": "753", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "850", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "806", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "763", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "836", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "791", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "796", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "785", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "hard"}
+{"id": "821", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "851", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "817", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "849", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "medium"}
+{"id": "829", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "774", "question": "What year was Gates born?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "832", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "833", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "842", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "777", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "easy"}
+{"id": "716", "question": "What is Einstein's occupation?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "780", "question": "What is Jobs's occupation?", "answer": "Jobs", "domain": "people", "difficulty": "easy"}
+{"id": "765", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "easy"}
+{"id": "839", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "medium"}
+{"id": "771", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "775", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "732", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "medium"}
+{"id": "807", "question": "What is Jobs's occupation?", "answer": "Jobs", "domain": "people", "difficulty": "medium"}
+{"id": "835", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "726", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "hard"}
+{"id": "811", "question": "What is Einstein's occupation?", "answer": "Einstein", "domain": "people", "difficulty": "medium"}
+{"id": "759", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "751", "question": "What year was Gates born?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "799", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "783", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "809", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "741", "question": "What year was Jobs born?", "answer": "Jobs", "domain": "people", "difficulty": "easy"}
+{"id": "745", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "820", "question": "What year was Einstein born?", "answer": "Einstein", "domain": "people", "difficulty": "medium"}
+{"id": "812", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "747", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "847", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "hard"}
+{"id": "761", "question": "What year was Gates born?", "answer": "Gates", "domain": "people", "difficulty": "medium"}
+{"id": "718", "question": "What is Newton's occupation?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "790", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "736", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "medium"}
+{"id": "748", "question": "What year was Einstein born?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "754", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "843", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "757", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "846", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "729", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "841", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "hard"}
+{"id": "795", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "730", "question": "What is Einstein's occupation?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "755", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "easy"}
+{"id": "792", "question": "What year was Einstein born?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "772", "question": "What is Newton's occupation?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "750", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "787", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "hard"}
+{"id": "722", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "793", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "749", "question": "What year was Newton born?", "answer": "Newton", "domain": "people", "difficulty": "easy"}
+{"id": "728", "question": "What year was Einstein born?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "786", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "hard"}
+{"id": "770", "question": "What year was Darwin born?", "answer": "Darwin", "domain": "people", "difficulty": "medium"}
+{"id": "721", "question": "What is Newton's occupation?", "answer": "Newton", "domain": "people", "difficulty": "easy"}
+{"id": "764", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "744", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "medium"}
+{"id": "776", "question": "What year was Gates born?", "answer": "Gates", "domain": "people", "difficulty": "easy"}
+{"id": "717", "question": "What is Jobs's occupation?", "answer": "Jobs", "domain": "people", "difficulty": "medium"}
+{"id": "756", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "740", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "769", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "834", "question": "What year was Newton born?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "733", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "738", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "778", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "easy"}
+{"id": "798", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "719", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "789", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "hard"}
+{"id": "816", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "hard"}
+{"id": "840", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "713", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "845", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "medium"}
+{"id": "827", "question": "What year was Gates born?", "answer": "Gates", "domain": "people", "difficulty": "easy"}
+{"id": "714", "question": "What year was Newton born?", "answer": "Newton", "domain": "people", "difficulty": "hard"}
+{"id": "711", "question": "What is Shakespeare's occupation?", "answer": "Shakespeare", "domain": "people", "difficulty": "hard"}
+{"id": "818", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "813", "question": "What year was Einstein born?", "answer": "Einstein", "domain": "people", "difficulty": "medium"}
+{"id": "782", "question": "What year was Shakespeare born?", "answer": "Shakespeare", "domain": "people", "difficulty": "easy"}
+{"id": "779", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "easy"}
+{"id": "814", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "hard"}
+{"id": "712", "question": "What is Gates's occupation?", "answer": "Gates", "domain": "people", "difficulty": "easy"}
+{"id": "724", "question": "What is Jobs's occupation?", "answer": "Jobs", "domain": "people", "difficulty": "easy"}
+{"id": "720", "question": "What year was Jobs born?", "answer": "Jobs", "domain": "people", "difficulty": "medium"}
+{"id": "828", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "medium"}
+{"id": "758", "question": "What year was Gates born?", "answer": "Gates", "domain": "people", "difficulty": "medium"}
+{"id": "808", "question": "What is Darwin's occupation?", "answer": "Darwin", "domain": "people", "difficulty": "medium"}
+{"id": "752", "question": "What is Jobs's occupation?", "answer": "Jobs", "domain": "people", "difficulty": "medium"}
+{"id": "743", "question": "Who is the current {position}?", "answer": "unknown", "domain": "people", "difficulty": "easy"}
+{"id": "746", "question": "What year was Curie born?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "823", "question": "What is Einstein's occupation?", "answer": "Einstein", "domain": "people", "difficulty": "easy"}
+{"id": "804", "question": "What is Newton's occupation?", "answer": "Newton", "domain": "people", "difficulty": "easy"}
+{"id": "781", "question": "What is Curie's occupation?", "answer": "Curie", "domain": "people", "difficulty": "medium"}
+{"id": "909", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "951", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "912", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "982", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "925", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "864", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "949", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "992", "question": "How many legs does a dolphin have?", "answer": "dolphin", "domain": "nature", "difficulty": "easy"}
+{"id": "958", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "medium"}
+{"id": "932", "question": "How many legs does a dolphin have?", "answer": "dolphin", "domain": "nature", "difficulty": "medium"}
+{"id": "865", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "855", "question": "How many legs does a whale have?", "answer": "whale", "domain": "nature", "difficulty": "easy"}
+{"id": "916", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "903", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "965", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "medium"}
+{"id": "985", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "880", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "968", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "933", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "942", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "974", "question": "How many legs does a whale have?", "answer": "whale", "domain": "nature", "difficulty": "hard"}
+{"id": "934", "question": "How many legs does a cheetah have?", "answer": "cheetah", "domain": "nature", "difficulty": "easy"}
+{"id": "899", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "948", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "927", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "921", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "946", "question": "How many legs does a dolphin have?", "answer": "dolphin", "domain": "nature", "difficulty": "medium"}
+{"id": "929", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "877", "question": "How many legs does a dolphin have?", "answer": "dolphin", "domain": "nature", "difficulty": "hard"}
+{"id": "986", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "944", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "876", "question": "How many legs does a eagle have?", "answer": "eagle", "domain": "nature", "difficulty": "hard"}
+{"id": "889", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "993", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "hard"}
+{"id": "874", "question": "How many legs does a whale have?", "answer": "whale", "domain": "nature", "difficulty": "easy"}
+{"id": "939", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "hard"}
+{"id": "861", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "875", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "easy"}
+{"id": "959", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "967", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "917", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "867", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "900", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "857", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "906", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "medium"}
+{"id": "887", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "923", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "easy"}
+{"id": "885", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "868", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "872", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "926", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "884", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "medium"}
+{"id": "852", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "894", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "easy"}
+{"id": "911", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "871", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "950", "question": "How many legs does a dolphin have?", "answer": "dolphin", "domain": "nature", "difficulty": "medium"}
+{"id": "938", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "893", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "928", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "858", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "984", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "930", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "890", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "914", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "989", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "922", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "medium"}
+{"id": "897", "question": "How many legs does a eagle have?", "answer": "eagle", "domain": "nature", "difficulty": "hard"}
+{"id": "957", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "medium"}
+{"id": "892", "question": "How many legs does a eagle have?", "answer": "eagle", "domain": "nature", "difficulty": "medium"}
+{"id": "919", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "977", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "956", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "918", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "medium"}
+{"id": "860", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "981", "question": "How many legs does a cheetah have?", "answer": "cheetah", "domain": "nature", "difficulty": "hard"}
+{"id": "963", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "905", "question": "How many legs does a whale have?", "answer": "whale", "domain": "nature", "difficulty": "hard"}
+{"id": "980", "question": "How many legs does a eagle have?", "answer": "eagle", "domain": "nature", "difficulty": "hard"}
+{"id": "937", "question": "How many legs does a whale have?", "answer": "whale", "domain": "nature", "difficulty": "hard"}
+{"id": "955", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "easy"}
+{"id": "866", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "908", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "983", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "940", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "easy"}
+{"id": "873", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "978", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "976", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "870", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "910", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "easy"}
+{"id": "964", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "891", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "954", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "882", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "970", "question": "How many legs does a eagle have?", "answer": "eagle", "domain": "nature", "difficulty": "easy"}
+{"id": "935", "question": "How many legs does a eagle have?", "answer": "eagle", "domain": "nature", "difficulty": "hard"}
+{"id": "941", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "859", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "960", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "913", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "969", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "952", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "902", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "924", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "medium"}
+{"id": "854", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "953", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "962", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "896", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "medium"}
+{"id": "971", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "945", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "920", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "943", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "medium"}
+{"id": "881", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "973", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "878", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "901", "question": "How many legs does a dolphin have?", "answer": "dolphin", "domain": "nature", "difficulty": "medium"}
+{"id": "863", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "898", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "easy"}
+{"id": "879", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "991", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "931", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "853", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "972", "question": "How many legs does a lion have?", "answer": "lion", "domain": "nature", "difficulty": "medium"}
+{"id": "975", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "862", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "hard"}
+{"id": "987", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "961", "question": "How many legs does a tiger have?", "answer": "tiger", "domain": "nature", "difficulty": "medium"}
+{"id": "888", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "907", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "988", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "947", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "979", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "915", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "895", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "990", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "966", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "883", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "869", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "hard"}
+{"id": "886", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "936", "question": "What is the fastest land animal?", "answer": "unknown", "domain": "nature", "difficulty": "medium"}
+{"id": "904", "question": "What is the largest ocean on Earth?", "answer": "unknown", "domain": "nature", "difficulty": "easy"}
+{"id": "856", "question": "How many legs does a elephant have?", "answer": "elephant", "domain": "nature", "difficulty": "hard"}

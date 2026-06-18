@@ -1,0 +1,66 @@
+{"id": "hex1", "task": "simpleqa", "query": "What is the capital of Switzerland?", "answer_gold": "Bern"}
+{"id": "hex2", "task": "simpleqa", "query": "What is the capital of New Zealand?", "answer_gold": "Wellington"}
+{"id": "hex3", "task": "simpleqa", "query": "What is the capital of Turkey?", "answer_gold": "Ankara"}
+{"id": "hex4", "task": "simpleqa", "query": "What is the capital of Brazil?", "answer_gold": "Brasília"}
+{"id": "hex5", "task": "simpleqa", "query": "What is the capital of South Africa's executive branch?", "answer_gold": "Pretoria"}
+{"id": "hex6", "task": "simpleqa", "query": "What is the capital of Nigeria?", "answer_gold": "Abuja"}
+{"id": "hex7", "task": "simpleqa", "query": "What is the capital of Pakistan?", "answer_gold": "Islamabad"}
+{"id": "hex8", "task": "simpleqa", "query": "What is the capital of Argentina?", "answer_gold": "Buenos Aires"}
+{"id": "hex9", "task": "simpleqa", "query": "What is the capital of Egypt?", "answer_gold": "Cairo"}
+{"id": "hex10", "task": "simpleqa", "query": "What is the capital of Indonesia?", "answer_gold": "Jakarta"}
+
+{"id": "hex11", "task": "simpleqa", "query": "In which year did Ludwig van Beethoven die?", "answer_gold": "1827"}
+{"id": "hex12", "task": "simpleqa", "query": "In which year did Wolfgang Amadeus Mozart die?", "answer_gold": "1791"}
+{"id": "hex13", "task": "simpleqa", "query": "In which year did Joan of Arc die?", "answer_gold": "1431"}
+{"id": "hex14", "task": "simpleqa", "query": "In which year did Abraham Lincoln die?", "answer_gold": "1865"}
+{"id": "hex15", "task": "simpleqa", "query": "In which year did Martin Luther King Jr. die?", "answer_gold": "1968"}
+{"id": "hex16", "task": "simpleqa", "query": "In which year did Mahatma Gandhi die?", "answer_gold": "1948"}
+{"id": "hex17", "task": "simpleqa", "query": "In which year did Sigmund Freud die?", "answer_gold": "1939"}
+{"id": "hex18", "task": "simpleqa", "query": "In which year did Katherine Johnson die?", "answer_gold": "2020"}
+{"id": "hex19", "task": "simpleqa", "query": "In which year did Rosalind Franklin die?", "answer_gold": "1958"}
+{"id": "hex20", "task": "simpleqa", "query": "In which year did Victor Hugo die?", "answer_gold": "1885"}
+
+{"id": "hex21", "task": "simpleqa", "query": "Who wrote the novel 'Bleak House'?", "answer_gold": "Charles Dickens"}
+{"id": "hex22", "task": "simpleqa", "query": "Who wrote the novel 'The Brothers Karamazov'?", "answer_gold": "Fyodor Dostoevsky"}
+{"id": "hex23", "task": "simpleqa", "query": "Who wrote the novel 'Middlemarch'?", "answer_gold": "George Eliot"}
+{"id": "hex24", "task": "simpleqa", "query": "Who wrote the novel 'The Sound and the Fury'?", "answer_gold": "William Faulkner"}
+{"id": "hex25", "task": "simpleqa", "query": "Who wrote the novel 'One Hundred Years of Solitude'?", "answer_gold": "Gabriel García Márquez"}
+{"id": "hex26", "task": "simpleqa", "query": "Who wrote the novel 'Invisible Man' (1952)?", "answer_gold": "Ralph Ellison"}
+{"id": "hex27", "task": "simpleqa", "query": "Who wrote the novel 'The Stranger' (L'Étranger)?", "answer_gold": "Albert Camus"}
+{"id": "hex28", "task": "simpleqa", "query": "Who wrote the novel 'The Trial'?", "answer_gold": "Franz Kafka"}
+{"id": "hex29", "task": "simpleqa", "query": "Who wrote the novel 'Beloved'?", "answer_gold": "Toni Morrison"}
+{"id": "hex30", "task": "simpleqa", "query": "Who wrote the novel 'Things Fall Apart'?", "answer_gold": "Chinua Achebe"}
+
+{"id": "hex31", "task": "simpleqa", "query": "What is the chemical formula for table salt?", "answer_gold": "NaCl"}
+{"id": "hex32", "task": "simpleqa", "query": "What is the chemical formula for ozone?", "answer_gold": "O3"}
+{"id": "hex33", "task": "simpleqa", "query": "What is the chemical formula for carbon dioxide?", "answer_gold": "CO2"}
+{"id": "hex34", "task": "simpleqa", "query": "What is the chemical formula for sulfuric acid?", "answer_gold": "H2SO4"}
+{"id": "hex35", "task": "simpleqa", "query": "What is the chemical formula for ammonia?", "answer_gold": "NH3"}
+{"id": "hex36", "task": "simpleqa", "query": "What is the chemical formula for methane?", "answer_gold": "CH4"}
+{"id": "hex37", "task": "simpleqa", "query": "What is the chemical formula for ethanol?", "answer_gold": "C2H5OH"}
+{"id": "hex38", "task": "simpleqa", "query": "What is the chemical symbol for tin?", "answer_gold": "Sn"}
+{"id": "hex39", "task": "simpleqa", "query": "What is the chemical symbol for tungsten?", "answer_gold": "W"}
+{"id": "hex40", "task": "simpleqa", "query": "What is the chemical symbol for platinum?", "answer_gold": "Pt"}
+
+{"id": "hex41", "task": "simpleqa", "query": "Who directed the film 'Rashomon'?", "answer_gold": "Akira Kurosawa"}
+{"id": "hex42", "task": "simpleqa", "query": "Who directed the film 'Seven Samurai'?", "answer_gold": "Akira Kurosawa"}
+{"id": "hex43", "task": "simpleqa", "query": "Who directed the film 'Stalker' (1979)?", "answer_gold": "Andrei Tarkovsky"}
+{"id": "hex44", "task": "simpleqa", "query": "Who directed the film 'Persona' (1966)?", "answer_gold": "Ingmar Bergman"}
+{"id": "hex45", "task": "simpleqa", "query": "Who directed the film '8½'?", "answer_gold": "Federico Fellini"}
+{"id": "hex46", "task": "simpleqa", "query": "Who directed the film 'Mulholland Drive'?", "answer_gold": "David Lynch"}
+{"id": "hex47", "task": "simpleqa", "query": "Who directed the film 'Pan's Labyrinth'?", "answer_gold": "Guillermo del Toro"}
+{"id": "hex48", "task": "simpleqa", "query": "Who directed the film 'City of God' (2002)?", "answer_gold": "Fernando Meirelles"}
+{"id": "hex49", "task": "simpleqa", "query": "Who directed the film 'Oldboy' (2003)?", "answer_gold": "Park Chan-wook"}
+{"id": "hex50", "task": "simpleqa", "query": "Who directed the film 'Moonlight' (2016)?", "answer_gold": "Barry Jenkins"}
+
+{"id": "hex51", "task": "simpleqa", "query": "Who is known for formulating the uncertainty principle in quantum mechanics?", "answer_gold": "Werner Heisenberg"}
+{"id": "hex52", "task": "simpleqa", "query": "Who proposed the laws of planetary motion?", "answer_gold": "Johannes Kepler"}
+{"id": "hex53", "task": "simpleqa", "query": "Who discovered penicillin?", "answer_gold": "Alexander Fleming"}
+{"id": "hex54", "task": "simpleqa", "query": "Who is known for the theory of general relativity?", "answer_gold": "Albert Einstein"}
+{"id": "hex55", "task": "simpleqa", "query": "Who first proposed the heliocentric model of the solar system in modern astronomy?", "answer_gold": "Nicolaus Copernicus"}
+{"id": "hex56", "task": "simpleqa", "query": "Who is known for the concept of natural selection together with Charles Darwin?", "answer_gold": "Alfred Russel Wallace"}
+{"id": "hex57", "task": "simpleqa", "query": "Who is known for the development of set theory in mathematics?", "answer_gold": "Georg Cantor"}
+{"id": "hex58", "task": "simpleqa", "query": "Who is known for the incompleteness theorems in mathematical logic?", "answer_gold": "Kurt Gödel"}
+{"id": "hex59", "task": "simpleqa", "query": "Who is known for founding modern genetics through pea plant experiments?", "answer_gold": "Gregor Mendel"}
+{"id": "hex60", "task": "simpleqa", "query": "Who is known for the concept of the Turing machine in computation theory?", "answer_gold": "Alan Turing"}
+

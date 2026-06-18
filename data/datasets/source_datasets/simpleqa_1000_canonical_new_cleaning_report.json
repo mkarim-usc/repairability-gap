@@ -1,0 +1,15 @@
+{
+  "input_lines_total": 1000,
+  "parsed_non_malformed": 1000,
+  "dropped_malformed": 0,
+  "dedup_enabled": true,
+  "unique_questions_after_dedup": 1000,
+  "duplicate_question_groups_detected": 0,
+  "inconsistent_duplicate_groups_detected": 0,
+  "notes": [
+    "Dedup is based on normalized question text.",
+    "If a question appears multiple times with different answers, one record is kept (best heuristic) and the conflict is logged.",
+    "Answers with '(acceptable range: ...)' are split into gold + meta.acceptable_range."
+  ],
+  "inconsistent_examples_sample": []
+}

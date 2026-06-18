@@ -1,0 +1,41 @@
+{
+  "columns": [
+    "query",
+    "true_answer",
+    "image",
+    "ID"
+  ],
+  "n_rows": 4326,
+  "head": [
+    {
+      "query": "Who received the IEEE Frank Rosenblatt Award in 2010?",
+      "true_answer": "Michio Sugeno",
+      "image": "NA",
+      "ID": 0
+    },
+    {
+      "query": "Who was awarded the Oceanography Society's Jerlov Award in 2018?",
+      "true_answer": "Annick Bricaud",
+      "image": "NA",
+      "ID": 1
+    },
+    {
+      "query": "What's the name of the women's liberal arts college in Cambridge, Massachusetts?",
+      "true_answer": "Radcliffe College",
+      "image": "NA",
+      "ID": 2
+    },
+    {
+      "query": "In whose honor was the Leipzig 1877 tournament organized?",
+      "true_answer": "Adolf Anderssen",
+      "image": "NA",
+      "ID": 3
+    },
+    {
+      "query": "According to Karl K\u00fcchler, what did Empress Elizabeth of Austria's favorite sculpture depict, which was made for her villa Achilleion at Corfu?",
+      "true_answer": "Poet Henrich Heine.",
+      "image": "NA",
+      "ID": 4
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{llrr}
+\toprule
+Train & Test & AUROC & PR-AUC \\
+\midrule
+FEVER & MMLU & 0.574 & 0.154 \\
+FEVER & SimpleQA & 0.454 & 0.179 \\
+FEVER & TruthfulQA & 0.566 & 0.218 \\
+MMLU & FEVER & 0.563 & 0.253 \\
+MMLU & SimpleQA & 0.449 & 0.178 \\
+MMLU & TruthfulQA & 0.562 & 0.187 \\
+SimpleQA & FEVER & 0.507 & 0.240 \\
+SimpleQA & MMLU & 0.468 & 0.117 \\
+SimpleQA & TruthfulQA & 0.537 & 0.205 \\
+TruthfulQA & FEVER & 0.566 & 0.270 \\
+TruthfulQA & MMLU & 0.574 & 0.153 \\
+TruthfulQA & SimpleQA & 0.473 & 0.194 \\
+\bottomrule
+\end{tabular}
+\caption{Cross-dataset transfer of repairability predictors using canonical GPT feature files. Transfer is asymmetric and generally weak, indicating that repairability is not a universal dataset-independent property.}
+\label{tab:cross_dataset_transfer}
+\end{table}

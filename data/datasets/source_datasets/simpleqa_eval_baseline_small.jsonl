@@ -1,0 +1,10 @@
+{"id": "ex1", "task": "simpleqa", "query": "What is the capital of France?", "answer_gold": "Paris"}
+{"id": "ex2", "task": "simpleqa", "query": "What is the capital of Germany?", "answer_gold": "Berlin"}
+{"id": "ex3", "task": "simpleqa", "query": "What is the capital of Italy?", "answer_gold": "Rome"}
+{"id": "ex4", "task": "simpleqa", "query": "What is the capital of Spain?", "answer_gold": "Madrid"}
+{"id": "ex5", "task": "simpleqa", "query": "What is the capital of the United Kingdom?", "answer_gold": "London"}
+{"id": "ex6", "task": "simpleqa", "query": "What is the capital of Canada?", "answer_gold": "Ottawa"}
+{"id": "ex7", "task": "simpleqa", "query": "What is the capital of Australia?", "answer_gold": "Canberra"}
+{"id": "ex8", "task": "simpleqa", "query": "What is the capital of Japan?", "answer_gold": "Tokyo"}
+{"id": "ex9", "task": "simpleqa", "query": "What is the capital of China?", "answer_gold": "Beijing"}
+{"id": "ex10", "task": "simpleqa", "query": "What is the capital of India?", "answer_gold": "New Delhi"}

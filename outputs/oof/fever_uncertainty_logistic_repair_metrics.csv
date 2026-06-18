@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+fever,repair,logistic,uncertainty,3000,646,0.21533333333333332,0.5576122323901612,0.5314569920264689,0.5827886124620881,0.2786594811115218,0.25110306781773606,0.30997725510740703,vote_share|vote_margin|entropy|p_err_raw

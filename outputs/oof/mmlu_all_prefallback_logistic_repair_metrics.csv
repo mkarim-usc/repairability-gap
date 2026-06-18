@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+mmlu,repair,logistic,all_prefallback,3000,349,0.11633333333333333,0.5682815264607939,0.5345502643574456,0.6007943965460193,0.16848040605525952,0.14385895216651218,0.2014752987532847,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw|u_sc|u_judge|u_logprob|u_content|u_length|cost_tokens|latency_ms|baseline_answer_length

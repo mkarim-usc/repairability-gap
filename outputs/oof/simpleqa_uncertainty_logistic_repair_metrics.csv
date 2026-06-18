@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+simpleqa,repair,logistic,uncertainty,3000,595,0.19833333333333333,0.53114589702825,0.5056796829537685,0.5562521834419043,0.20706484608574283,0.18833848388134578,0.22905330155759168,vote_share|vote_margin|entropy|p_err_raw

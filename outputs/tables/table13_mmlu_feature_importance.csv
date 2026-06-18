@@ -1,0 +1,15 @@
+feature,display_feature,importance
+vote_share,vote share,0.18757285949549246
+entropy,entropy,0.18637701018339933
+n_unique_answers,number of unique answers,0.17465010772653447
+vote_margin,vote margin,0.16407216716639017
+p_err_raw,raw error proxy,0.16366009761690872
+disagreement_flag,disagreement flag,0.12366775781127463
+n_total_candidates,number of candidates,0.0
+u_sc,self-consistency uncertainty,0.0
+u_judge,judge uncertainty,0.0
+u_logprob,log-probability uncertainty,0.0
+u_content,content uncertainty,0.0
+u_length,length uncertainty,0.0
+cost_tokens,cost tokens,0.0
+latency_ms,latency,0.0

@@ -1,0 +1,13 @@
+train,test,train_n,test_n,train_positives,test_positives,auroc,pr_auc,features
+FEVER,MMLU,3000,3000,646,349,0.5737943945032365,0.15375116579583123,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+FEVER,SimpleQA,3000,3000,646,595,0.4542951484127954,0.1794250086411039,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+FEVER,TruthfulQA,3000,684,646,107,0.565517744051572,0.21786675252852888,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+MMLU,FEVER,3000,3000,349,646,0.5634648618647924,0.25272721911731194,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+MMLU,SimpleQA,3000,3000,349,595,0.4492157445098621,0.17812687274938768,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+MMLU,TruthfulQA,3000,684,349,107,0.5623268922399133,0.18650888289353612,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+SimpleQA,FEVER,3000,3000,595,646,0.507401932288365,0.23997132491539921,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+SimpleQA,MMLU,3000,3000,595,349,0.46824088655521673,0.1168147269984761,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+SimpleQA,TruthfulQA,3000,684,595,107,0.5373588817441164,0.2045628105599342,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+TruthfulQA,FEVER,684,3000,107,646,0.5656559811242835,0.27021775259881725,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+TruthfulQA,MMLU,684,3000,107,349,0.5737257606201476,0.1525695291249288,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw
+TruthfulQA,SimpleQA,684,3000,107,595,0.473209874386345,0.19404351567429703,vote_share|vote_margin|entropy|disagreement_flag|n_unique_answers|n_total_candidates|p_err_raw

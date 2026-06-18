@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Transfer & AUROC & PR-AUC \\
+\midrule
+GPT FEVER $\rightarrow$ Llama FEVER & 0.531 & 0.183 \\
+Llama FEVER $\rightarrow$ GPT FEVER & 0.559 & 0.251 \\
+GPT SimpleQA $\rightarrow$ Llama SimpleQA & 0.510 & 0.144 \\
+Llama SimpleQA $\rightarrow$ GPT SimpleQA & 0.546 & 0.215 \\
+\bottomrule
+\end{tabular}
+\caption{Cross-model transfer of repairability predictors using canonical GPT features and available Llama feature files. The experiment is limited to FEVER and SimpleQA because these are the datasets with generated Llama repairability features. Transfer remains weak, suggesting that repairability patterns are model-family specific.}
+\label{tab:cross_model_transfer}
+\end{table}

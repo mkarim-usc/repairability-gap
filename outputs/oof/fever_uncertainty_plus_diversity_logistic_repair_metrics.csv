@@ -1,0 +1,2 @@
+dataset,target,model,feature_group,n,positives,positive_rate,auroc,auroc_ci_low,auroc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,features
+fever,repair,logistic,uncertainty_plus_diversity,3000,646,0.21533333333333332,0.5575786948504751,0.5314001883274078,0.5827518655971401,0.27814636948571214,0.25064405992355093,0.30943012547215554,vote_share|vote_margin|entropy|p_err_raw|disagreement_flag|n_unique_answers|n_total_candidates

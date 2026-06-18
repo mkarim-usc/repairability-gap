@@ -1,0 +1,66 @@
+{"id": "ex1", "task": "simpleqa", "query": "What is the capital of France?", "answer_gold": "Paris"}
+{"id": "ex2", "task": "simpleqa", "query": "What is the capital of Germany?", "answer_gold": "Berlin"}
+{"id": "ex3", "task": "simpleqa", "query": "What is the capital of Italy?", "answer_gold": "Rome"}
+{"id": "ex4", "task": "simpleqa", "query": "What is the capital of Spain?", "answer_gold": "Madrid"}
+{"id": "ex5", "task": "simpleqa", "query": "What is the capital of the United Kingdom?", "answer_gold": "London"}
+{"id": "ex6", "task": "simpleqa", "query": "What is the capital of Canada?", "answer_gold": "Ottawa"}
+{"id": "ex7", "task": "simpleqa", "query": "What is the capital of Australia?", "answer_gold": "Canberra"}
+{"id": "ex8", "task": "simpleqa", "query": "What is the capital of Japan?", "answer_gold": "Tokyo"}
+{"id": "ex9", "task": "simpleqa", "query": "What is the capital of China?", "answer_gold": "Beijing"}
+{"id": "ex10", "task": "simpleqa", "query": "What is the capital of India?", "answer_gold": "New Delhi"}
+
+{"id": "ex11", "task": "simpleqa", "query": "In which year did Alan Turing die?", "answer_gold": "1954"}
+{"id": "ex12", "task": "simpleqa", "query": "In which year did Albert Einstein die?", "answer_gold": "1955"}
+{"id": "ex13", "task": "simpleqa", "query": "In which year did Isaac Newton die?", "answer_gold": "1727"}
+{"id": "ex14", "task": "simpleqa", "query": "In which year did Leonardo da Vinci die?", "answer_gold": "1519"}
+{"id": "ex15", "task": "simpleqa", "query": "In which year did Marie Curie die?", "answer_gold": "1934"}
+{"id": "ex16", "task": "simpleqa", "query": "In which year did Ada Lovelace die?", "answer_gold": "1852"}
+{"id": "ex17", "task": "simpleqa", "query": "In which year did Charles Darwin die?", "answer_gold": "1882"}
+{"id": "ex18", "task": "simpleqa", "query": "In which year did Nikola Tesla die?", "answer_gold": "1943"}
+{"id": "ex19", "task": "simpleqa", "query": "In which year did Galileo Galilei die?", "answer_gold": "1642"}
+{"id": "ex20", "task": "simpleqa", "query": "In which year did Pablo Picasso die?", "answer_gold": "1973"}
+
+{"id": "ex21", "task": "simpleqa", "query": "Who wrote the novel '1984'?", "answer_gold": "George Orwell"}
+{"id": "ex22", "task": "simpleqa", "query": "Who wrote 'Pride and Prejudice'?", "answer_gold": "Jane Austen"}
+{"id": "ex23", "task": "simpleqa", "query": "Who wrote 'The Hobbit'?", "answer_gold": "J. R. R. Tolkien"}
+{"id": "ex24", "task": "simpleqa", "query": "Who wrote 'Moby-Dick'?", "answer_gold": "Herman Melville"}
+{"id": "ex25", "task": "simpleqa", "query": "Who wrote 'To Kill a Mockingbird'?", "answer_gold": "Harper Lee"}
+{"id": "ex26", "task": "simpleqa", "query": "Who wrote the play 'Hamlet'?", "answer_gold": "William Shakespeare"}
+{"id": "ex27", "task": "simpleqa", "query": "Who wrote 'The Catcher in the Rye'?", "answer_gold": "J. D. Salinger"}
+{"id": "ex28", "task": "simpleqa", "query": "Who wrote 'Crime and Punishment'?", "answer_gold": "Fyodor Dostoevsky"}
+{"id": "ex29", "task": "simpleqa", "query": "Who wrote 'The Divine Comedy'?", "answer_gold": "Dante Alighieri"}
+{"id": "ex30", "task": "simpleqa", "query": "Who wrote 'Brave New World'?", "answer_gold": "Aldous Huxley"}
+
+{"id": "ex31", "task": "simpleqa", "query": "What is the chemical symbol for water?", "answer_gold": "H2O"}
+{"id": "ex32", "task": "simpleqa", "query": "What is the chemical symbol for gold?", "answer_gold": "Au"}
+{"id": "ex33", "task": "simpleqa", "query": "What is the chemical symbol for sodium?", "answer_gold": "Na"}
+{"id": "ex34", "task": "simpleqa", "query": "What is the chemical symbol for iron?", "answer_gold": "Fe"}
+{"id": "ex35", "task": "simpleqa", "query": "What is the chemical symbol for oxygen?", "answer_gold": "O"}
+{"id": "ex36", "task": "simpleqa", "query": "What is the chemical symbol for carbon?", "answer_gold": "C"}
+{"id": "ex37", "task": "simpleqa", "query": "What is the chemical symbol for silver?", "answer_gold": "Ag"}
+{"id": "ex38", "task": "simpleqa", "query": "What is the chemical symbol for potassium?", "answer_gold": "K"}
+{"id": "ex39", "task": "simpleqa", "query": "What is the chemical symbol for lead?", "answer_gold": "Pb"}
+{"id": "ex40", "task": "simpleqa", "query": "What is the chemical symbol for mercury?", "answer_gold": "Hg"}
+
+{"id": "ex41", "task": "simpleqa", "query": "Who directed the film 'Inception'?", "answer_gold": "Christopher Nolan"}
+{"id": "ex42", "task": "simpleqa", "query": "Who directed the film 'Pulp Fiction'?", "answer_gold": "Quentin Tarantino"}
+{"id": "ex43", "task": "simpleqa", "query": "Who directed the film 'Jurassic Park'?", "answer_gold": "Steven Spielberg"}
+{"id": "ex44", "task": "simpleqa", "query": "Who directed the film 'Titanic'?", "answer_gold": "James Cameron"}
+{"id": "ex45", "task": "simpleqa", "query": "Who directed the film 'The Godfather'?", "answer_gold": "Francis Ford Coppola"}
+{"id": "ex46", "task": "simpleqa", "query": "Who directed the film 'Fight Club'?", "answer_gold": "David Fincher"}
+{"id": "ex47", "task": "simpleqa", "query": "Who directed the film 'The Matrix'?", "answer_gold": "Lana Wachowski"}
+{"id": "ex48", "task": "simpleqa", "query": "Who directed the film 'The Lord of the Rings: The Fellowship of the Ring'?", "answer_gold": "Peter Jackson"}
+{"id": "ex49", "task": "simpleqa", "query": "Who directed the film 'Spirited Away'?", "answer_gold": "Hayao Miyazaki"}
+{"id": "ex50", "task": "simpleqa", "query": "Who directed the film 'Citizen Kane'?", "answer_gold": "Orson Welles"}
+
+{"id": "ex51", "task": "simpleqa", "query": "Who is known as the father of computers?", "answer_gold": "Charles Babbage"}
+{"id": "ex52", "task": "simpleqa", "query": "Who is known as the father of modern physics?", "answer_gold": "Albert Einstein"}
+{"id": "ex53", "task": "simpleqa", "query": "Who is known as the father of evolution?", "answer_gold": "Charles Darwin"}
+{"id": "ex54", "task": "simpleqa", "query": "Who is known as the father of geometry?", "answer_gold": "Euclid"}
+{"id": "ex55", "task": "simpleqa", "query": "Who is known as the father of modern chemistry?", "answer_gold": "Antoine Lavoisier"}
+{"id": "ex56", "task": "simpleqa", "query": "Who is known as the father of the World Wide Web?", "answer_gold": "Tim Berners-Lee"}
+{"id": "ex57", "task": "simpleqa", "query": "Who painted the Mona Lisa?", "answer_gold": "Leonardo da Vinci"}
+{"id": "ex58", "task": "simpleqa", "query": "Who painted The Starry Night?", "answer_gold": "Vincent van Gogh"}
+{"id": "ex59", "task": "simpleqa", "query": "Who painted Guernica?", "answer_gold": "Pablo Picasso"}
+{"id": "ex60", "task": "simpleqa", "query": "Who painted The Persistence of Memory?", "answer_gold": "Salvador Dalí"}
+

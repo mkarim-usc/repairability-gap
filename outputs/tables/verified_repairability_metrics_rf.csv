@@ -1,0 +1,5 @@
+file,n,repairs,auroc,pr_auc
+/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/oof_rf/fever_all_no_answer_length_rf_repair_oof.csv,3000,646,0.557594,0.277306
+/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/oof_rf/mmlu_all_no_answer_length_rf_repair_oof.csv,3000,349,0.568553,0.169003
+/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/oof_rf/simpleqa_all_no_answer_length_rf_repair_oof.csv,3000,595,0.525003,0.206327
+/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/oof_rf/truthfulqa_all_no_answer_length_rf_repair_oof.csv,684,107,0.538525,0.208281

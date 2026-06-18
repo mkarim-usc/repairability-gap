@@ -1,0 +1,7 @@
+kind,name,path,rows,repairs,sha256
+gpt,FEVER,/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/features/fever_features.csv,3000,646,12f5cbc39251bdd7ae5ae073cbd2605eee1bace9082c304b248bd02fac4e8194
+gpt,SimpleQA,/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/features/simpleqa_features.csv,3000,595,ddb20669266837f152f44d6016bfd771cf2ee924baa1833ee75c1d47ea07d729
+gpt,TruthfulQA,/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/features/truthfulqa_features.csv,684,107,87d9bda581c75232bcdd9d119affd61fa55488c358265947627a1f61c0afc3e8
+gpt,MMLU,/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/outputs/features/mmlu_features.csv,3000,349,7305a85ba5528721b2393b3a63f937337146710ef06066e9217371694921e75c
+llama,FEVER_Llama,/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/data/llama_transfer/fever_llama_features.csv,297,51,b9d273d88ca3f4f2fa9f3c4f79c2e4420c3caf03de2facf5d8ead68458b62551
+llama,SimpleQA_Llama,/Users/mohammedkarim/Documents/PHD/Research/repairability-gap/data/llama_transfer/simpleqa_llama_features.csv,300,40,197eaf64b54a9c89deba500b47fb131d001e1bc94af2d646459aff5457897830

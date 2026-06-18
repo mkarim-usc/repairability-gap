@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Dataset & Budget & Uncertainty Acc. & Repairability Acc. & Difference & 95\% CI \\
+\midrule
+FEVER & 0.10 & 0.673 & 0.673 & +0.000 & [+0.000, +0.000] \\
+FEVER & 0.30 & 0.700 & 0.698 & -0.001 & [-0.011, +0.009] \\
+FEVER & 0.50 & 0.736 & 0.729 & -0.006 & [-0.018, +0.005] \\
+SimpleQA & 0.10 & 0.062 & 0.068 & +0.006 & [-0.001, +0.013] \\
+SimpleQA & 0.20 & 0.076 & 0.083 & +0.007 & [-0.002, +0.017] \\
+SimpleQA & 0.30 & 0.092 & 0.097 & +0.005 & [-0.007, +0.017] \\
+TruthfulQA & 0.10 & 0.615 & 0.617 & +0.001 & [-0.004, +0.009] \\
+TruthfulQA & 0.30 & 0.637 & 0.642 & +0.004 & [-0.012, +0.020] \\
+TruthfulQA & 0.50 & 0.664 & 0.656 & -0.007 & [-0.028, +0.013] \\
+MMLU & 0.10 & 0.741 & 0.740 & -0.001 & [-0.003, +0.002] \\
+MMLU & 0.30 & 0.752 & 0.751 & -0.000 & [-0.008, +0.007] \\
+MMLU & 0.50 & 0.763 & 0.764 & +0.001 & [-0.008, +0.009] \\
+\bottomrule
+\end{tabular}
+\caption{Matched-budget routing comparison using out-of-fold repairability scores. Confidence intervals are paired bootstrap intervals over examples for the accuracy difference between repairability-aware and uncertainty-only routing.}
+\label{tab:budgeted_routing_bootstrap}
+\end{table}

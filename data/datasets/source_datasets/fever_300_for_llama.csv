@@ -1,0 +1,2401 @@
+id,dataset,claim,label,answer_gold,question
+134188,fever,John Dolmayan was born in 1973.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Dolmayan was born in 1973.
+
+Answer with only the label."
+144386,fever,Papua was formerly a dead body.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Papua was formerly a dead body.
+
+Answer with only the label."
+181210,fever,Southpaw's writer was Kurt Sutter.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw's writer was Kurt Sutter.
+
+Answer with only the label."
+2389,fever,The Times is a newspaper.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times is a newspaper.
+
+Answer with only the label."
+13504,fever,Tim McGraw acted alongside Reese Witherspoon.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Tim McGraw acted alongside Reese Witherspoon.
+
+Answer with only the label."
+56893,fever,Omar Khadr was declared innocent.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Omar Khadr was declared innocent.
+
+Answer with only the label."
+4351,fever,Kendall Jenner is a person.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kendall Jenner is a person.
+
+Answer with only the label."
+159706,fever,Edgar Wright is a person.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edgar Wright is a person.
+
+Answer with only the label."
+23081,fever,Exit the King is a show.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Exit the King is a show.
+
+Answer with only the label."
+9718,fever,Leonard Nimoy narrated a computer game.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Leonard Nimoy narrated a computer game.
+
+Answer with only the label."
+111170,fever,One of the founders of San Diego Comic-Con was Chevron.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: One of the founders of San Diego Comic-Con was Chevron.
+
+Answer with only the label."
+118126,fever,Michigan is a U.S. currency.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michigan is a U.S. currency.
+
+Answer with only the label."
+145465,fever,The Greek language is spoken in the Mediterranean.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Greek language is spoken in the Mediterranean.
+
+Answer with only the label."
+121847,fever,Internet access is the ability to connect to the internet.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Internet access is the ability to connect to the internet.
+
+Answer with only the label."
+68743,fever,John Frusciante is a Christian.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Frusciante is a Christian.
+
+Answer with only the label."
+182289,fever,Saturn Corporation is a registered trademark in Tokyo.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Saturn Corporation is a registered trademark in Tokyo.
+
+Answer with only the label."
+187321,fever,"Diana, Princess of Wales got married on August 28, 1996.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Diana, Princess of Wales got married on August 28, 1996.
+
+Answer with only the label."
+178168,fever,The World Trade Center is still standing.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The World Trade Center is still standing.
+
+Answer with only the label."
+116404,fever,The Bengal tiger was subordinated by someone other than R. I. Pocock.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bengal tiger was subordinated by someone other than R. I. Pocock.
+
+Answer with only the label."
+211289,fever,The Closer's final season was its most-watched season.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Closer's final season was its most-watched season.
+
+Answer with only the label."
+79366,fever,Temple Mount is related to an Abrahamic religion.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount is related to an Abrahamic religion.
+
+Answer with only the label."
+185174,fever,You Only Live Twice is a Bond film.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Only Live Twice is a Bond film.
+
+Answer with only the label."
+528,fever,"Musala is 2,925 meters.",SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Musala is 2,925 meters.
+
+Answer with only the label."
+109612,fever,Stomp the Yard features Columbus Short in a leading role.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stomp the Yard features Columbus Short in a leading role.
+
+Answer with only the label."
+211275,fever,The Closer was a cable drama.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Closer was a cable drama.
+
+Answer with only the label."
+49848,fever,Magic Johnson played for the Lakers.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Magic Johnson played for the Lakers.
+
+Answer with only the label."
+116709,fever,Bank of America has daycare centers.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bank of America has daycare centers.
+
+Answer with only the label."
+53367,fever,Trouble with the Curve is only a podcast.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trouble with the Curve is only a podcast.
+
+Answer with only the label."
+43411,fever,The Independent Spirit Awards are held on a day of the week.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Independent Spirit Awards are held on a day of the week.
+
+Answer with only the label."
+113786,fever,Kate Walsh was on an ABC television drama in 1999.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kate Walsh was on an ABC television drama in 1999.
+
+Answer with only the label."
+123544,fever,David Packouz was born in 1981.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: David Packouz was born in 1981.
+
+Answer with only the label."
+13085,fever,Chris Paul is a two-time Olympic gold winner.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Paul is a two-time Olympic gold winner.
+
+Answer with only the label."
+104632,fever,EA Black Box was a coach.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: EA Black Box was a coach.
+
+Answer with only the label."
+107589,fever,Kenny Chesney is involved in music.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kenny Chesney is involved in music.
+
+Answer with only the label."
+136928,fever,The Big Country is a 1984 film.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Big Country is a 1984 film.
+
+Answer with only the label."
+124277,fever,The Love Club EP is by Lorde.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Love Club EP is by Lorde.
+
+Answer with only the label."
+73404,fever,Hinduism has a epistemological view of the universe.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hinduism has a epistemological view of the universe.
+
+Answer with only the label."
+185184,fever,You Only Live Twice is the first Bond movie with the director Lewis Gilbert.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Only Live Twice is the first Bond movie with the director Lewis Gilbert.
+
+Answer with only the label."
+42072,fever,You Belong with Me is an album.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Belong with Me is an album.
+
+Answer with only the label."
+69462,fever,Trevor Griffiths is English and Scottish.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths is English and Scottish.
+
+Answer with only the label."
+185727,fever,Mani Ratnam makes films.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mani Ratnam makes films.
+
+Answer with only the label."
+73329,fever,Muscarinic acetylcholine receptors exist in the cell membranes of other cells.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Muscarinic acetylcholine receptors exist in the cell membranes of other cells.
+
+Answer with only the label."
+190657,fever,Alan White was an Ambassador from California to Boston.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alan White was an Ambassador from California to Boston.
+
+Answer with only the label."
+171647,fever,Dave Gibbons is an Indian comic book artist.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dave Gibbons is an Indian comic book artist.
+
+Answer with only the label."
+185417,fever,CHiPs is a film.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: CHiPs is a film.
+
+Answer with only the label."
+58416,fever,Ludwig van Beethoven was part of the 1969 Yankees.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ludwig van Beethoven was part of the 1969 Yankees.
+
+Answer with only the label."
+80970,fever,Aristotle never visited Athens.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Aristotle never visited Athens.
+
+Answer with only the label."
+60819,fever,Andrew Kevin Walker was shunned by the BAFTA for his screenwriting.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Andrew Kevin Walker was shunned by the BAFTA for his screenwriting.
+
+Answer with only the label."
+29953,fever,A Milli is a song by a jazz recording artist.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A Milli is a song by a jazz recording artist.
+
+Answer with only the label."
+116159,fever,Kerplunk was Green Day's third album with Tré Cool as their drummer.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kerplunk was Green Day's third album with Tré Cool as their drummer.
+
+Answer with only the label."
+102285,fever,Lithuanians are a power group.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Lithuanians are a power group.
+
+Answer with only the label."
+32162,fever,Sebastian Vettel has a cat.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sebastian Vettel has a cat.
+
+Answer with only the label."
+190171,fever,Oscar de la Hoya retired from fighting in 1990.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Oscar de la Hoya retired from fighting in 1990.
+
+Answer with only the label."
+34032,fever,A. P. J. Abdul Kalam was given money by the Bharatiya Janata Party.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A. P. J. Abdul Kalam was given money by the Bharatiya Janata Party.
+
+Answer with only the label."
+55259,fever,Elizabeth of York married the queen.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Elizabeth of York married the queen.
+
+Answer with only the label."
+23742,fever,I Kissed a Girl is part of Katy Perry's second studio jazz album.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: I Kissed a Girl is part of Katy Perry's second studio jazz album.
+
+Answer with only the label."
+88910,fever,The Beguiled is based on a novel from 1987.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Beguiled is based on a novel from 1987.
+
+Answer with only the label."
+58918,fever,Apple Inc. designed the IPhone 4.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Apple Inc. designed the IPhone 4.
+
+Answer with only the label."
+138910,fever,Yugoslavia existed.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Yugoslavia existed.
+
+Answer with only the label."
+172090,fever,Selena Gomez & the Scene's first record was put out in September.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Selena Gomez & the Scene's first record was put out in September.
+
+Answer with only the label."
+189861,fever,Augustus Prew's father was a photographer.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Augustus Prew's father was a photographer.
+
+Answer with only the label."
+194187,fever,Jeb Bush's maternal parent is Barbara Bush.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jeb Bush's maternal parent is Barbara Bush.
+
+Answer with only the label."
+2389,fever,The Times is a newspaper.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times is a newspaper.
+
+Answer with only the label."
+99706,fever,Jonah Hill made $16 million dollars in France.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jonah Hill made $16 million dollars in France.
+
+Answer with only the label."
+174871,fever,"The Alfred P. Murrah Federal Building was located in Downtown Oklahoma City, Oklahoma.",SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Alfred P. Murrah Federal Building was located in Downtown Oklahoma City, Oklahoma.
+
+Answer with only the label."
+130946,fever,Rabies is a foodborne illness.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rabies is a foodborne illness.
+
+Answer with only the label."
+103084,fever,Zoe Saldana died in 1958.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Zoe Saldana died in 1958.
+
+Answer with only the label."
+170004,fever,The Brat Pack is a nickname for dogs.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Brat Pack is a nickname for dogs.
+
+Answer with only the label."
+9532,fever,Younger premiered in 2015.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Younger premiered in 2015.
+
+Answer with only the label."
+212314,fever,Mary-Kate Olsen and Ashley Olsen are designers.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mary-Kate Olsen and Ashley Olsen are designers.
+
+Answer with only the label."
+86645,fever,Noel Fisher portrayed Harry Potter.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Noel Fisher portrayed Harry Potter.
+
+Answer with only the label."
+211869,fever,See.SZA.Run incorporates contemporary urban political concerns.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: See.SZA.Run incorporates contemporary urban political concerns.
+
+Answer with only the label."
+220972,fever,The Group of 15 includes Argentina.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Group of 15 includes Argentina.
+
+Answer with only the label."
+187390,fever,Rob McElhenney plays the character Mac on It's Always Sunny in Philadelphia.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rob McElhenney plays the character Mac on It's Always Sunny in Philadelphia.
+
+Answer with only the label."
+64770,fever,"Phoenix, Arizona is a Canadian province.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Phoenix, Arizona is a Canadian province.
+
+Answer with only the label."
+117695,fever,Fidel Castro transferred his responsibilities to his sister.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Fidel Castro transferred his responsibilities to his sister.
+
+Answer with only the label."
+91135,fever,Uranium-235 was discovered by a Canadian-American squid.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Uranium-235 was discovered by a Canadian-American squid.
+
+Answer with only the label."
+172467,fever,"Matteo Renzi was born on January 11th, 1975 in a log cabin.",NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Matteo Renzi was born on January 11th, 1975 in a log cabin.
+
+Answer with only the label."
+148211,fever,Gamal Abdel Nasser's only funeral was in Britain.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gamal Abdel Nasser's only funeral was in Britain.
+
+Answer with only the label."
+89707,fever,There is a 2007 film called P.S I Love You (film).,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There is a 2007 film called P.S I Love You (film).
+
+Answer with only the label."
+223352,fever,The Disaster Artist (film) is 8 years old.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Disaster Artist (film) is 8 years old.
+
+Answer with only the label."
+96878,fever,IMDb is not a website.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: IMDb is not a website.
+
+Answer with only the label."
+90639,fever,Macklemore is a baseball fan.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Macklemore is a baseball fan.
+
+Answer with only the label."
+215126,fever,Private Lives is a comedy by an American playwright.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Private Lives is a comedy by an American playwright.
+
+Answer with only the label."
+120185,fever,Bones is produced by Dick Wolf.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bones is produced by Dick Wolf.
+
+Answer with only the label."
+7419,fever,The Faroe Islands existed.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Faroe Islands existed.
+
+Answer with only the label."
+164103,fever,Annie is a only a painting.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Annie is a only a painting.
+
+Answer with only the label."
+66075,fever,The Saw franchise is a collection of bugs.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Saw franchise is a collection of bugs.
+
+Answer with only the label."
+128709,fever,Coeliac disease may not result in increased risk of early death.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Coeliac disease may not result in increased risk of early death.
+
+Answer with only the label."
+161568,fever,Baz Luhrmann has a 2008 film mainly about monkeys.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Baz Luhrmann has a 2008 film mainly about monkeys.
+
+Answer with only the label."
+1931,fever,Team Fortress 2 development was led by John Cook.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Team Fortress 2 development was led by John Cook.
+
+Answer with only the label."
+131670,fever,Michael Hutchence has yet to die.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael Hutchence has yet to die.
+
+Answer with only the label."
+32779,fever,Life is American.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Life is American.
+
+Answer with only the label."
+213955,fever,"Gray Matter Interactive Studios, Inc. was a computer game developer founded in 1995.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gray Matter Interactive Studios, Inc. was a computer game developer founded in 1995.
+
+Answer with only the label."
+158244,fever,The 2003 NCAA Division I Men's basketball Tournament involved only one school.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The 2003 NCAA Division I Men's basketball Tournament involved only one school.
+
+Answer with only the label."
+86913,fever,Television series were produced by Ekta Kapoor.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Television series were produced by Ekta Kapoor.
+
+Answer with only the label."
+23961,fever,Creedence Clearwater Revival had John Fogerty as lead vocalist and guitarist.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Creedence Clearwater Revival had John Fogerty as lead vocalist and guitarist.
+
+Answer with only the label."
+204457,fever,Brad Wilk died before starting his career as a drummer.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Brad Wilk died before starting his career as a drummer.
+
+Answer with only the label."
+7286,fever,Croatia is incapable of rendering services.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Croatia is incapable of rendering services.
+
+Answer with only the label."
+173675,fever,Moesia excluded Romanian Dobrudja.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Moesia excluded Romanian Dobrudja.
+
+Answer with only the label."
+92801,fever,Hinduism has a cosmological view that the universe is in a cycle of creation and destruction.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hinduism has a cosmological view that the universe is in a cycle of creation and destruction.
+
+Answer with only the label."
+102312,fever,Daenerys Targaryen's older brother and only living relative is named Viserys.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Daenerys Targaryen's older brother and only living relative is named Viserys.
+
+Answer with only the label."
+80205,fever,Reign Over Me was released in 2017.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Reign Over Me was released in 2017.
+
+Answer with only the label."
+144429,fever,Riverdale is a revival.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Riverdale is a revival.
+
+Answer with only the label."
+93082,fever,Edmund H. North was an American citizen.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edmund H. North was an American citizen.
+
+Answer with only the label."
+128843,fever,Petyr Baelish is not a real character.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Petyr Baelish is not a real character.
+
+Answer with only the label."
+83197,fever,Martin Van Buren was exclusively unelected.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Martin Van Buren was exclusively unelected.
+
+Answer with only the label."
+177160,fever,Invasion literature was influential in Britain.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Invasion literature was influential in Britain.
+
+Answer with only the label."
+135627,fever,Alberto Contador was found guilty of a doping offense in 2012.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alberto Contador was found guilty of a doping offense in 2012.
+
+Answer with only the label."
+195234,fever,Kevin Bacon was in a film directed by Patty Jenkins.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kevin Bacon was in a film directed by Patty Jenkins.
+
+Answer with only the label."
+94920,fever,The Mighty Ducks was produced by an American film director.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Mighty Ducks was produced by an American film director.
+
+Answer with only the label."
+68375,fever,Robinson Crusoe on Mars was distributed by Paramount Pictures in 2007.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Robinson Crusoe on Mars was distributed by Paramount Pictures in 2007.
+
+Answer with only the label."
+198421,fever,Arthur Schopenhauer died in 1788.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Arthur Schopenhauer died in 1788.
+
+Answer with only the label."
+89156,fever,Doxycycline may cause teeth to change color in children.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Doxycycline may cause teeth to change color in children.
+
+Answer with only the label."
+109024,fever,Damian Lewis plays Nicholas Brody.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Damian Lewis plays Nicholas Brody.
+
+Answer with only the label."
+211771,fever,Rian Johnson wrote Brick (film).,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rian Johnson wrote Brick (film).
+
+Answer with only the label."
+151333,fever,Caroline Kennedy is a person.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Caroline Kennedy is a person.
+
+Answer with only the label."
+181195,fever,Southpaw was released in 2015 by Lionsgate.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw was released in 2015 by Lionsgate.
+
+Answer with only the label."
+59979,fever,The Gettysburg Address was delivered by someone who was assassinated.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Gettysburg Address was delivered by someone who was assassinated.
+
+Answer with only the label."
+122190,fever,Ian Gillan is a jazz songwriter.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ian Gillan is a jazz songwriter.
+
+Answer with only the label."
+88763,fever,Ares is not an Olympian.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ares is not an Olympian.
+
+Answer with only the label."
+144018,fever,"On June 1, 2007, Knocked Up was released.",SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: On June 1, 2007, Knocked Up was released.
+
+Answer with only the label."
+93339,fever,The Hindu Kush refers only to a strain of marijuana.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Hindu Kush refers only to a strain of marijuana.
+
+Answer with only the label."
+215209,fever,John Gatins starred in Dreamer (2005 film).,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Gatins starred in Dreamer (2005 film).
+
+Answer with only the label."
+34249,fever,ASAP Rocky is a music video director.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: ASAP Rocky is a music video director.
+
+Answer with only the label."
+15913,fever,Sheryl Lee reprised her role of Laura Palmer.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sheryl Lee reprised her role of Laura Palmer.
+
+Answer with only the label."
+172325,fever,Scream 2 is a German film.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Scream 2 is a German film.
+
+Answer with only the label."
+195837,fever,Jeong Hyeong-don is Japanese.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jeong Hyeong-don is Japanese.
+
+Answer with only the label."
+159694,fever,Edgar Wright is an actor.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Edgar Wright is an actor.
+
+Answer with only the label."
+185228,fever,Home for the Holidays stars a producer.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Home for the Holidays stars a producer.
+
+Answer with only the label."
+201079,fever,Regina King has received an award nomination.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Regina King has received an award nomination.
+
+Answer with only the label."
+164986,fever,Polar bears are classified as endangered.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Polar bears are classified as endangered.
+
+Answer with only the label."
+182279,fever,Saturn Corporation was established in April.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Saturn Corporation was established in April.
+
+Answer with only the label."
+50939,fever,The Independent Spirit Awards are held in California.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Independent Spirit Awards are held in California.
+
+Answer with only the label."
+114659,fever,Jack Falahee has a middle name.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jack Falahee has a middle name.
+
+Answer with only the label."
+67189,fever,Blue Jasmine is a film.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Blue Jasmine is a film.
+
+Answer with only the label."
+31105,fever,Therasia is a recipe.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Therasia is a recipe.
+
+Answer with only the label."
+34111,fever,A Dravidian language is what Fidaa is in.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A Dravidian language is what Fidaa is in.
+
+Answer with only the label."
+79366,fever,Temple Mount is related to an Abrahamic religion.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount is related to an Abrahamic religion.
+
+Answer with only the label."
+77730,fever,Bob Ross was not a painter.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bob Ross was not a painter.
+
+Answer with only the label."
+18835,fever,"Rhythm Nation was covered by an American singer, and songwriter Crystal Kay.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Rhythm Nation was covered by an American singer, and songwriter Crystal Kay.
+
+Answer with only the label."
+90792,fever,Alcoholic drink is one of the most widely used recreational drugs in the rope.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Alcoholic drink is one of the most widely used recreational drugs in the rope.
+
+Answer with only the label."
+10450,fever,David Attenborough served as the program director for BBC Television.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: David Attenborough served as the program director for BBC Television.
+
+Answer with only the label."
+119580,fever,John DiMaggio has yet to do any voice-over work.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John DiMaggio has yet to do any voice-over work.
+
+Answer with only the label."
+154989,fever,Poldark has three series.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Poldark has three series.
+
+Answer with only the label."
+54077,fever,The Hundred Years' War includes the Civil War.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Hundred Years' War includes the Civil War.
+
+Answer with only the label."
+160054,fever,Levoamphetamine changes concentration.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Levoamphetamine changes concentration.
+
+Answer with only the label."
+133303,fever,French Indochina was in a subregion.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: French Indochina was in a subregion.
+
+Answer with only the label."
+151483,fever,Roberto Orci worked with others.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Roberto Orci worked with others.
+
+Answer with only the label."
+125577,fever,Ron Dennis is unemployed.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ron Dennis is unemployed.
+
+Answer with only the label."
+139365,fever,Ron Dennis is the owner of Absolute Taste.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ron Dennis is the owner of Absolute Taste.
+
+Answer with only the label."
+23496,fever,Netscape Navigator was a web browser.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Netscape Navigator was a web browser.
+
+Answer with only the label."
+14367,fever,"Michael Hutchence died on November 12th, 1997.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael Hutchence died on November 12th, 1997.
+
+Answer with only the label."
+37827,fever,Doxycycline may cause teeth to augment color.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Doxycycline may cause teeth to augment color.
+
+Answer with only the label."
+18086,fever,Red is by Little Mix.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Red is by Little Mix.
+
+Answer with only the label."
+132352,fever,Trevor Griffiths was born in an inner city area of Boston.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths was born in an inner city area of Boston.
+
+Answer with only the label."
+131650,fever,The Nottingham Forest F.C. refuse to play soccer.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Nottingham Forest F.C. refuse to play soccer.
+
+Answer with only the label."
+207317,fever,There is a form of strategically spreading false or misleading information called military deception.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There is a form of strategically spreading false or misleading information called military deception.
+
+Answer with only the label."
+75554,fever,Homo sapiens are considered of most concern on the IUCN Red List.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Homo sapiens are considered of most concern on the IUCN Red List.
+
+Answer with only the label."
+121757,fever,Roberto Orci was uninvolved with the writing of Star Trek Into Darkness.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Roberto Orci was uninvolved with the writing of Star Trek Into Darkness.
+
+Answer with only the label."
+48328,fever,Antigua is an airport.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Antigua is an airport.
+
+Answer with only the label."
+79881,fever,Castlevania is a video game.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Castlevania is a video game.
+
+Answer with only the label."
+63093,fever,Charles de Gaulle was a leader.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Charles de Gaulle was a leader.
+
+Answer with only the label."
+69699,fever,John Deighton was healthy his entire life.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John Deighton was healthy his entire life.
+
+Answer with only the label."
+7419,fever,The Faroe Islands existed.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Faroe Islands existed.
+
+Answer with only the label."
+136131,fever,The Times has been printed since 1785.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times has been printed since 1785.
+
+Answer with only the label."
+6916,fever,Underdog features the voice talents of Angelina Jolie.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Underdog features the voice talents of Angelina Jolie.
+
+Answer with only the label."
+217193,fever,A monk practices a lifestyle characterized by abstinence from worldly pleasures.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A monk practices a lifestyle characterized by abstinence from worldly pleasures.
+
+Answer with only the label."
+55279,fever,Helmand Province contains a city.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Helmand Province contains a city.
+
+Answer with only the label."
+37234,fever,A View to a Kill is a title.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A View to a Kill is a title.
+
+Answer with only the label."
+20317,fever,Trevor Griffiths was born in an inner metropolis area.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trevor Griffiths was born in an inner metropolis area.
+
+Answer with only the label."
+113505,fever,The Bahamas is a city.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bahamas is a city.
+
+Answer with only the label."
+113748,fever,Amancio Ortega is a politician.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Amancio Ortega is a politician.
+
+Answer with only the label."
+113724,fever,Cordilleran Ice Sheet periodically covered large parts of Africa.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Cordilleran Ice Sheet periodically covered large parts of Africa.
+
+Answer with only the label."
+166847,fever,Drake Bell released an extended play in 2011.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Drake Bell released an extended play in 2011.
+
+Answer with only the label."
+116464,fever,"Watertown, Massachusetts is a city in Suffolk County.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Watertown, Massachusetts is a city in Suffolk County.
+
+Answer with only the label."
+171615,fever,Dave Gibbons was born on April 14.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dave Gibbons was born on April 14.
+
+Answer with only the label."
+90469,fever,Jenna Jameson has only been in newspaper advertising.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jenna Jameson has only been in newspaper advertising.
+
+Answer with only the label."
+95159,fever,Ricardo Montalbán was Mexican politician.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ricardo Montalbán was Mexican politician.
+
+Answer with only the label."
+181620,fever,WGBH-TV is an American television station.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: WGBH-TV is an American television station.
+
+Answer with only the label."
+201450,fever,A dynamic web page is generated by a computer application.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A dynamic web page is generated by a computer application.
+
+Answer with only the label."
+182919,fever,The cinematography of Far from the Madding Crowd was by an Italian cinematographer.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The cinematography of Far from the Madding Crowd was by an Italian cinematographer.
+
+Answer with only the label."
+105953,fever,Joe Walsh was written on the official roster of an organization in 1998.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Joe Walsh was written on the official roster of an organization in 1998.
+
+Answer with only the label."
+11665,fever,A near-Earth object is not a dwarf planet.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A near-Earth object is not a dwarf planet.
+
+Answer with only the label."
+206453,fever,"Uta Hagan passed away on June 12th, 1919.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Uta Hagan passed away on June 12th, 1919.
+
+Answer with only the label."
+194222,fever,Mike Friedrich is only German.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mike Friedrich is only German.
+
+Answer with only the label."
+105298,fever,Bonobos live north of the river.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Bonobos live north of the river.
+
+Answer with only the label."
+98406,fever,Gin derives its main flavour from snow.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gin derives its main flavour from snow.
+
+Answer with only the label."
+29534,fever,Temple Mount has nothing to do with an Abrahamic religion.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount has nothing to do with an Abrahamic religion.
+
+Answer with only the label."
+107503,fever,Harold Macmillan avoided political involvement.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Harold Macmillan avoided political involvement.
+
+Answer with only the label."
+225295,fever,Michaela Watkins full name is Michaela Suzanne Watkins.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michaela Watkins full name is Michaela Suzanne Watkins.
+
+Answer with only the label."
+19111,fever,Justin Chatwin is an actor.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Justin Chatwin is an actor.
+
+Answer with only the label."
+215854,fever,Jerome Flynn's legal middle name is Patrick.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jerome Flynn's legal middle name is Patrick.
+
+Answer with only the label."
+7757,fever,Ragtime is the final film appearance of James Cagney.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ragtime is the final film appearance of James Cagney.
+
+Answer with only the label."
+156222,fever,The SpongeBob SquarePants Movie only stars Donald Trump.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The SpongeBob SquarePants Movie only stars Donald Trump.
+
+Answer with only the label."
+170414,fever,Michael Vick has only ever played the sport of golf.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael Vick has only ever played the sport of golf.
+
+Answer with only the label."
+64400,fever,Uranium-235 was discovered by at least one physicist.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Uranium-235 was discovered by at least one physicist.
+
+Answer with only the label."
+63976,fever,Little Dorrit was originally published in Guam.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Little Dorrit was originally published in Guam.
+
+Answer with only the label."
+21722,fever,Kareem Abdul-Jabbar is a Virginian.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kareem Abdul-Jabbar is a Virginian.
+
+Answer with only the label."
+183459,fever,King Henry III of France was assassinated by a Catholic fanatic.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: King Henry III of France was assassinated by a Catholic fanatic.
+
+Answer with only the label."
+198034,fever,"The New York City Landmarks Preservation Commission consists of 11 commissioners, including three architects.",NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The New York City Landmarks Preservation Commission consists of 11 commissioners, including three architects.
+
+Answer with only the label."
+7757,fever,Ragtime is the final film appearance of James Cagney.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ragtime is the final film appearance of James Cagney.
+
+Answer with only the label."
+99039,fever,The Ellen Show was created by an Australian comedian.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Ellen Show was created by an Australian comedian.
+
+Answer with only the label."
+58735,fever,Robert Palmer (writer) has yet to write for a newspaper.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Robert Palmer (writer) has yet to write for a newspaper.
+
+Answer with only the label."
+129558,fever,Mandy Moore is not a musician.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mandy Moore is not a musician.
+
+Answer with only the label."
+138832,fever,Melancholia was directed solely by an American gymnast.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Melancholia was directed solely by an American gymnast.
+
+Answer with only the label."
+224195,fever,The 66th Primetime Emmy Awards was hosted by the host of a show.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The 66th Primetime Emmy Awards was hosted by the host of a show.
+
+Answer with only the label."
+78244,fever,There is a drama film called Jackie (2016 film).,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There is a drama film called Jackie (2016 film).
+
+Answer with only the label."
+190153,fever,In 1995 Oscar de la Hoya was named Fighter of the Year.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: In 1995 Oscar de la Hoya was named Fighter of the Year.
+
+Answer with only the label."
+41935,fever,Trollhunters was created by Ron Howard.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Trollhunters was created by Ron Howard.
+
+Answer with only the label."
+126747,fever,Keegan-Michael Key played a character.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Keegan-Michael Key played a character.
+
+Answer with only the label."
+42709,fever,Duff McKagan refused to ever be a musician.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Duff McKagan refused to ever be a musician.
+
+Answer with only the label."
+44605,fever,Zoe Saldana has always been unemployed.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Zoe Saldana has always been unemployed.
+
+Answer with only the label."
+181205,fever,Southpaw is only a sports drama book.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw is only a sports drama book.
+
+Answer with only the label."
+221132,fever,Ted Cruz is from the United States.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ted Cruz is from the United States.
+
+Answer with only the label."
+17374,fever,John DiMaggio had a role on Teen Titans.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: John DiMaggio had a role on Teen Titans.
+
+Answer with only the label."
+75629,fever,Seohyun acts.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Seohyun acts.
+
+Answer with only the label."
+174580,fever,"Artpop only sold about 100,000 copies.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Artpop only sold about 100,000 copies.
+
+Answer with only the label."
+37400,fever,General Motors had non-automotive brands.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: General Motors had non-automotive brands.
+
+Answer with only the label."
+110276,fever,Stanley Williams is currently a college student in 2017.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stanley Williams is currently a college student in 2017.
+
+Answer with only the label."
+154142,fever,"Garden State was at a festival that takes place in Honolulu, Hawaii.",NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Garden State was at a festival that takes place in Honolulu, Hawaii.
+
+Answer with only the label."
+39185,fever,The Love Club EP isn't long enough to qualify as an album.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Love Club EP isn't long enough to qualify as an album.
+
+Answer with only the label."
+99370,fever,Little Dorrit is a short story by Charles Dickens.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Little Dorrit is a short story by Charles Dickens.
+
+Answer with only the label."
+195011,fever,Girl is by Beyonce.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Girl is by Beyonce.
+
+Answer with only the label."
+60425,fever,Salman Rushdie was a winner of the Booker Prize.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Salman Rushdie was a winner of the Booker Prize.
+
+Answer with only the label."
+79366,fever,Temple Mount is related to an Abrahamic religion.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Temple Mount is related to an Abrahamic religion.
+
+Answer with only the label."
+130325,fever,Dark matter is different from neutrinos.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Dark matter is different from neutrinos.
+
+Answer with only the label."
+163804,fever,Ukrainian Soviet Socialist Republic was in the show Scandal.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ukrainian Soviet Socialist Republic was in the show Scandal.
+
+Answer with only the label."
+80479,fever,Aleister Crowley engaged in occultism.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Aleister Crowley engaged in occultism.
+
+Answer with only the label."
+174874,fever,The Alfred P. Murrah Federal Building was located in a constitutional federal republic in 2000.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Alfred P. Murrah Federal Building was located in a constitutional federal republic in 2000.
+
+Answer with only the label."
+55732,fever,A near-Earth object is abbreviated as NEO.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: A near-Earth object is abbreviated as NEO.
+
+Answer with only the label."
+45085,fever,Chris Bosh was incapable of winning his first NBA Finals title in 2012.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Bosh was incapable of winning his first NBA Finals title in 2012.
+
+Answer with only the label."
+146912,fever,James Earl Jones is known for his live-action roles.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: James Earl Jones is known for his live-action roles.
+
+Answer with only the label."
+225874,fever,Revolver topped America's Billboard Top LP's list for only two weeks.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Revolver topped America's Billboard Top LP's list for only two weeks.
+
+Answer with only the label."
+128760,fever,Stan Beeman is in a show on CBS.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Stan Beeman is in a show on CBS.
+
+Answer with only the label."
+182051,fever,The Fly was first released in 1999.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Fly was first released in 1999.
+
+Answer with only the label."
+29064,fever,Barbarella is science fiction.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Barbarella is science fiction.
+
+Answer with only the label."
+134387,fever,2016 Tour de France was not won by Chris Froome.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: 2016 Tour de France was not won by Chris Froome.
+
+Answer with only the label."
+202297,fever,The New Jersey Turnpike has shoulders.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The New Jersey Turnpike has shoulders.
+
+Answer with only the label."
+108734,fever,Manchester by the Sea is a film that was premiered at the Sundance Film Festival.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Manchester by the Sea is a film that was premiered at the Sundance Film Festival.
+
+Answer with only the label."
+108208,fever,The Times is a publication.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Times is a publication.
+
+Answer with only the label."
+119884,fever,Eva Green did not make her film debut in a film directed by Bernardo Bertolucci.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Eva Green did not make her film debut in a film directed by Bernardo Bertolucci.
+
+Answer with only the label."
+68001,fever,Kleshas are part of Hinduism.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kleshas are part of Hinduism.
+
+Answer with only the label."
+112242,fever,The world's largest economy by purchasing power parity is China.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The world's largest economy by purchasing power parity is China.
+
+Answer with only the label."
+149869,fever,Seohyun is a director.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Seohyun is a director.
+
+Answer with only the label."
+54623,fever,Joe Rogan had an acting career.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Joe Rogan had an acting career.
+
+Answer with only the label."
+92383,fever,Jonah Hill did not star in 21 Jump Street.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jonah Hill did not star in 21 Jump Street.
+
+Answer with only the label."
+144173,fever,Reanimation is by American rock band Linkin Park.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Reanimation is by American rock band Linkin Park.
+
+Answer with only the label."
+101845,fever,Richard Kuklinski is a innocent man.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Richard Kuklinski is a innocent man.
+
+Answer with only the label."
+99060,fever,You Belong with Me isn't a song.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: You Belong with Me isn't a song.
+
+Answer with only the label."
+144682,fever,Knocked Up only grossed $19 million worldwide.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Knocked Up only grossed $19 million worldwide.
+
+Answer with only the label."
+222888,fever,An all-seater stadium is solely a stadium meant for competitive emotional activity.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: An all-seater stadium is solely a stadium meant for competitive emotional activity.
+
+Answer with only the label."
+113754,fever,The Columbia River is totally uncontrolled by man-made devices.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Columbia River is totally uncontrolled by man-made devices.
+
+Answer with only the label."
+7702,fever,An American directed One True Thing.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: An American directed One True Thing.
+
+Answer with only the label."
+92415,fever,Clueless (film) was followed by a spin-off film.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Clueless (film) was followed by a spin-off film.
+
+Answer with only the label."
+78282,fever,PacSun barely sells products designed for teens.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: PacSun barely sells products designed for teens.
+
+Answer with only the label."
+58607,fever,Hourglass was James Taylor's first album in 6 years.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Hourglass was James Taylor's first album in 6 years.
+
+Answer with only the label."
+66351,fever,Gin is not a spirit.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Gin is not a spirit.
+
+Answer with only the label."
+200285,fever,Original scriptwriter Quentin Tarantino received story credit for Natural Born Killers.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Original scriptwriter Quentin Tarantino received story credit for Natural Born Killers.
+
+Answer with only the label."
+103697,fever,Sidse Babett Knudsen works in California.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sidse Babett Knudsen works in California.
+
+Answer with only the label."
+23141,fever,Johann Wolfgang von Goethe published The Bible.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Johann Wolfgang von Goethe published The Bible.
+
+Answer with only the label."
+18088,fever,Python features automatic memory management and is very usable.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Python features automatic memory management and is very usable.
+
+Answer with only the label."
+104365,fever,Jason Bourne is a famous army general.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jason Bourne is a famous army general.
+
+Answer with only the label."
+180697,fever,Cary Elwes is English.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Cary Elwes is English.
+
+Answer with only the label."
+179305,fever,Franchising is regulated in at least one country.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Franchising is regulated in at least one country.
+
+Answer with only the label."
+186320,fever,The Hunchback of Notre Dame is based off of a book.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Hunchback of Notre Dame is based off of a book.
+
+Answer with only the label."
+129698,fever,Kerplunk was released through online sale only.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kerplunk was released through online sale only.
+
+Answer with only the label."
+101183,fever,"Camden, New Jersey is a country.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Camden, New Jersey is a country.
+
+Answer with only the label."
+89911,fever,Jed Whedon is a flutist.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jed Whedon is a flutist.
+
+Answer with only the label."
+45226,fever,Harold Macmillan was from Great Britain.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Harold Macmillan was from Great Britain.
+
+Answer with only the label."
+20115,fever,Simon Cowell burns down charities.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Simon Cowell burns down charities.
+
+Answer with only the label."
+184073,fever,Kenneth Lonergan is the director of Pacific Rim.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kenneth Lonergan is the director of Pacific Rim.
+
+Answer with only the label."
+85873,fever,Creedence Clearwater Revival was not a rock band.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Creedence Clearwater Revival was not a rock band.
+
+Answer with only the label."
+109941,fever,Connie Nielsen acted in a Fox American television series.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Connie Nielsen acted in a Fox American television series.
+
+Answer with only the label."
+36650,fever,"The first inauguration of Bill Clinton was in Washington, D.C. at noon.",SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The first inauguration of Bill Clinton was in Washington, D.C. at noon.
+
+Answer with only the label."
+28754,fever,The Blue Dog Coalition was formed in 1997.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Blue Dog Coalition was formed in 1997.
+
+Answer with only the label."
+113247,fever,Michael B. Jordan died in 1987.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Michael B. Jordan died in 1987.
+
+Answer with only the label."
+100938,fever,Margaret Thatcher was active in politics.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Margaret Thatcher was active in politics.
+
+Answer with only the label."
+125056,fever,Benjamin Franklin was a poet.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Benjamin Franklin was a poet.
+
+Answer with only the label."
+60350,fever,Shinji Mikami is a director.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Shinji Mikami is a director.
+
+Answer with only the label."
+106668,fever,Sean Penn has acted in 13 films.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Sean Penn has acted in 13 films.
+
+Answer with only the label."
+181190,fever,Southpaw is an American hero.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Southpaw is an American hero.
+
+Answer with only the label."
+88345,fever,"Mars is in the Solar System, closer to the sun than Earth.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Mars is in the Solar System, closer to the sun than Earth.
+
+Answer with only the label."
+132093,fever,"Prescott, Arizona is outside of the United States.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Prescott, Arizona is outside of the United States.
+
+Answer with only the label."
+59956,fever,"There are currently 15,882,417 Mormon members as of April 2017.",NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: There are currently 15,882,417 Mormon members as of April 2017.
+
+Answer with only the label."
+140691,fever,Vietnam is a place.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Vietnam is a place.
+
+Answer with only the label."
+34454,fever,Arjit Singh is male.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Arjit Singh is male.
+
+Answer with only the label."
+58585,fever,Floyd Mayweather Jr. is a professional beat boxer.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Floyd Mayweather Jr. is a professional beat boxer.
+
+Answer with only the label."
+90476,fever,Kevin Costner has been a television actor.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Kevin Costner has been a television actor.
+
+Answer with only the label."
+104178,fever,House of Balloons is a mixtape.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: House of Balloons is a mixtape.
+
+Answer with only the label."
+27640,fever,Jewell refused to ever be a singer.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Jewell refused to ever be a singer.
+
+Answer with only the label."
+77993,fever,Virginia's largest export by monetary value is oranges.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Virginia's largest export by monetary value is oranges.
+
+Answer with only the label."
+162202,fever,Ding Yanyuhang plays basketball professionally.,SUPPORTS,SUPPORTS,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Ding Yanyuhang plays basketball professionally.
+
+Answer with only the label."
+143288,fever,Julie Bowen is Canadian.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Julie Bowen is Canadian.
+
+Answer with only the label."
+172762,fever,The Beach is an adventure drama novel.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Beach is an adventure drama novel.
+
+Answer with only the label."
+73080,fever,"The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.",REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.
+
+Answer with only the label."
+64822,fever,Shut Up is by hell yeah.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Shut Up is by hell yeah.
+
+Answer with only the label."
+90409,fever,Chris Eubank Jr. died in 1989.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Chris Eubank Jr. died in 1989.
+
+Answer with only the label."
+30715,fever,Spider-Man 2 was directed by Steven Spielberg.,REFUTES,REFUTES,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Spider-Man 2 was directed by Steven Spielberg.
+
+Answer with only the label."
+38263,fever,Marjorie Gross wrote for the New York Times.,NOT ENOUGH INFO,NOT ENOUGH INFO,"Classify the following claim as exactly one of:
+SUPPORTS
+REFUTES
+NOT ENOUGH INFO
+
+Claim: Marjorie Gross wrote for the New York Times.
+
+Answer with only the label."
