@@ -47,6 +47,16 @@ for ds in fever simpleqa truthfulqa mmlu; do
   done
 done
 
+
+############################################
+echo "=== 2B. Build rich structural features ==="
+############################################
+
+python "$ROOT/scripts/rich_features/build_rich_features_no_api.py" \
+    --features_dir "$OUT/features" \
+    --raw_dir "$ROOT/data/raw_candidate_pools" \
+    --out_dir "$OUT/rich_features"
+
 echo "=== 3. Train OOF random forest predictors ==="
 
 for ds in fever simpleqa truthfulqa mmlu; do
@@ -62,6 +72,76 @@ for ds in fever simpleqa truthfulqa mmlu; do
       --seed 7
   done
 done
+
+
+############################################
+echo "=== 3B. Strict structural experiments ==="
+############################################
+
+for ds in fever simpleqa truthfulqa mmlu
+do
+
+python "$ROOT/scripts/modeling/train_rich_repairability_oof.py" \
+    --features_csv "$OUT/rich_features/${ds}_rich_features.csv" \
+    --dataset "$ds" \
+    --target repair \
+    --model logistic \
+    --feature_group standard \
+    --out_dir "$OUT/rich_oof_semantic_strict" \
+    --folds 5 \
+    --seed 7
+
+python "$ROOT/scripts/modeling/train_rich_repairability_oof.py" \
+    --features_csv "$OUT/rich_features/${ds}_rich_features.csv" \
+    --dataset "$ds" \
+    --target repair \
+    --model logistic \
+    --feature_group question_only \
+    --out_dir "$OUT/rich_oof_semantic_strict" \
+    --folds 5 \
+    --seed 7
+
+python "$ROOT/scripts/modeling/train_rich_repairability_oof.py" \
+    --features_csv "$OUT/rich_features/${ds}_rich_features.csv" \
+    --dataset "$ds" \
+    --target repair \
+    --model logistic \
+    --feature_group standard_plus_question \
+    --out_dir "$OUT/rich_oof_semantic_strict" \
+    --folds 5 \
+    --seed 7
+
+done
+
+############################################
+echo "=== 3C. Semantic diversity experiments ==="
+############################################
+
+bash "$ROOT/scripts/runners/run_semantic_no_answer_experiments.sh"
+
+############################################
+echo "=== 3D. Summarize semantic experiments ==="
+############################################
+
+python "$ROOT/scripts/analysis/summarize_semantic_no_answer_results.py"
+
+############################################
+echo "=== 3E. Semantic feature importance ==="
+############################################
+
+python "$ROOT/scripts/analysis/inspect_semantic_feature_importance.py"
+
+############################################
+echo "=== 3F. MMLU subject analysis ==="
+############################################
+
+python "$ROOT/scripts/analysis/attach_mmlu_subject_metadata.py"
+
+python "$ROOT/scripts/analysis/mmlu_subject_domain_breakdown.py"
+
+
+
+
 
 echo "=== 4. Verify OOF metrics ==="
 
@@ -112,6 +192,9 @@ for ds in fever simpleqa truthfulqa mmlu; do
     --dataset "$ds" \
     --out_png "$OUT/figures/repairability_reliability_${ds}.png"
 done
+
+
+
 
 echo "=== DONE ==="
 echo "Outputs written to: $OUT"
